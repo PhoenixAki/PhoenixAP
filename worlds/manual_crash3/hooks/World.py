@@ -117,6 +117,14 @@ def before_create_items_all(item_config: dict[str, int|dict], world: World, mult
     # Running Shoes defaults to being progression, but is safe to downgrade to useful (like the other abilities) if no relic checks require it.
     if world.options.gold_relic_checks.value != 1 and world.options.platinum_relic_checks.value != 1:
         item_config["Running Shoes"] = {"useful": 1}
+    
+    # Only 29 Sapphire Relics should be made if colored_gems is disabled, due to Eggipus Rex requiring Yellow Gem.
+    if world.options.sapphire_relics.value == 1 and world.options.colored_gems.value == 0:
+        item_config["Sapphire Relic"] = 29
+
+    # Extra (and hopefully redundant) check to make sure the Eggipus Rex level unlock doesn't get made unless sapphire_relics and colored_gems is on.
+    if not (world.options.sapphire_relics.value == 1 and world.options.colored_gems.value == 1):
+        item_config["Eggipus Rex Unlock"] = 0
             
     return item_config
 
@@ -128,8 +136,66 @@ def before_create_items_place_items(item_pool: list, world: World, multiworld: M
 def before_create_items_starting(item_pool: list, world: World, multiworld: MultiWorld, player: int) -> list:
     return item_pool
 
+# TODO: Crash code here
 # The item pool after starting items are processed but before filler is added, in case you want to see the raw item pool at that stage
 def before_create_items_filler(item_pool: list, world: World, multiworld: MultiWorld, player: int) -> list:
+    # An extra test to ensure that the right location and item count was created for this permutation of options.
+    # This more or less emulates the exact same logic that item_and_location_stats.py uses to calculate each permutation.
+    sapphire_enabled = world.options.sapphire_relics.value == 1
+    colored_enabled = world.options.colored_gems.value == 1
+    clear_enabled = world.options.clear_gem_checks.value == 1
+    
+    counts = [30, 30]
+    if clear_enabled:
+        if not sapphire_enabled and not colored_enabled: increment(counts, 22, 0)
+        elif not sapphire_enabled and colored_enabled: increment(counts, 28, 0)
+        elif sapphire_enabled and not colored_enabled: increment(counts, 29, 0)
+        elif sapphire_enabled and colored_enabled: increment(counts, 39, 0)
+        else: raise Exception("Error while validating check and item counts. Please report this as a bug to the developer.")
+        
+    if colored_enabled:
+        if not clear_enabled and not sapphire_enabled: increment(counts, 4, 4)
+        elif not clear_enabled and sapphire_enabled: increment(counts, 5, 5)
+        elif clear_enabled and not sapphire_enabled: increment(counts, 10, 4)
+        elif clear_enabled and sapphire_enabled: increment(counts, 14, 5)
+        
+    if world.options.warp_unlock_items.value == 1:
+        increment(counts, 0, 5)
+
+    if world.options.level_unlock_items.value == 1:
+        if not sapphire_enabled: increment(counts, 0, 31)
+        elif sapphire_enabled and not colored_enabled: increment(counts, 0, 34)
+        elif sapphire_enabled and colored_enabled: increment(counts, 0, 35)
+        else: raise Exception("Error while validating check and item counts. Please report this as a bug to the developer.")
+
+    if sapphire_enabled:
+        if colored_enabled: increment(counts, 30, 30)
+        else: increment(counts, 29, 29)
+        
+    if world.options.gold_relic_checks.value == 1:
+        if not sapphire_enabled: increment(counts, 26, 0)
+        elif sapphire_enabled and not colored_enabled: increment(counts, 29, 0)
+        elif sapphire_enabled and colored_enabled: increment(counts, 30, 0)
+        else: raise Exception("Error while validating check and item counts. Please report this as a bug to the developer.")
+    
+    if world.options.platinum_relic_checks.value == 1:
+        if not sapphire_enabled: increment(counts, 26, 0)
+        elif sapphire_enabled and not colored_enabled: increment(counts, 29, 0)
+        elif sapphire_enabled and colored_enabled: increment(counts, 30, 0)
+        else: raise Exception("Error while validating check and item counts. Please report this as a bug to the developer.")
+        
+    unfilled = multiworld.get_unfilled_locations(player)
+    true_item_count = len(item_pool) + len(multiworld.precollected_items[player])
+    print(multiworld.precollected_items[player])
+    
+    if counts[0] != len(unfilled) or counts[1] != true_item_count:
+        raise Exception(f"An incorrect number of checks or items was created for this seed."
+                        f"\nExpected {counts[0]} checks and got {len(unfilled)}."
+                        f"\nExpected {counts[1]} items and got {true_item_count}."
+                        f"\nPlease report this as a bug to the developer.")
+    else:
+        print(f"Checks and item counts are as expected ({counts[0]} and {counts[1]} respectively).")
+    ####################################################################################################################
     # Use this hook to remove items from the item pool
     itemNamesToRemove: list[str] = [] # List of item names
 
@@ -151,6 +217,10 @@ def before_create_items_filler(item_pool: list, world: World, multiworld: MultiW
     # item_to_place = next(i for i in item_pool if i.name == "Item Name")
     # location.place_locked_item(item_to_place)
     # remove_specific_item(item_pool, item_to_place)
+
+def increment(counts: list, val_1: int, val_2: int):
+    counts[0] += val_1
+    counts[1] += val_2
 
 # The complete item pool prior to being set for generation is provided here, in case you want to make changes to it
 def after_create_items(item_pool: list, world: World, multiworld: MultiWorld, player: int) -> list:

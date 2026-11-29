@@ -377,28 +377,30 @@
         {
             "region": "Eggipus Rex",
             "name": "Eggipus Rex: Clear Gem",
-            "category": ["Warp 3", "Eggipus Rex", "Clear Gems"],
-            "requires": "{YamlEnabled(sapphire_relics)} and |Yellow Gem Event:1| and |Yellow Gem:1|",
-            "_comment": "Yellow Gem requirements are here, due to a bug in manual requirement parsing which necessitates splitting up the logic."
+            "category": ["Warp 3", "Eggipus Rex", "Clear Gems", "Eggipus Rex Bug Avoiding"],
+            "requires": "|Yellow Gem Event:1| and |Yellow Gem:1|",
+            "_comment": "Bug Avoiding category enables this only if Yellow Gem exists, due to a bug in manual requirement parsing which necessitates splitting up the logic from region rules."
         },
         {
             "region": "Eggipus Rex",
             "name": "Eggipus Rex: Sapphire Relic",
-            "category": ["Warp 3", "Eggipus Rex", "Sapphire Relics"],
-            "requires": "{YamlEnabled(sapphire_relics)} and |Yellow Gem Event:1| and |Yellow Gem:1|",
-            "_comment": "Yellow Gem requirements are here, due to a bug in manual requirement parsing which necessitates splitting up the logic."
+            "category": ["Warp 3", "Eggipus Rex", "Sapphire Relics", "Eggipus Rex Bug Avoiding"],
+            "requires": "|Yellow Gem Event:1| and |Yellow Gem:1|",
+            "_comment": "Bug Avoiding category enables this only if Yellow Gem exists, due to a bug in manual requirement parsing which necessitates splitting up the logic from region rules."
         },
         {
             "region": "Eggipus Rex",
             "name": "Eggipus Rex: Gold Relic",
-            "category": ["Warp 3", "Eggipus Rex", "Gold Relics"],
-            "requires": "{YamlEnabled(sapphire_relics)} and |Yellow Gem Event:1| and |Yellow Gem:1|",
-            "_comment": "Yellow Gem requirements are here, due to a bug in manual requirement parsing which necessitates splitting up the logic."
+            "category": ["Warp 3", "Eggipus Rex", "Gold Relics", "Eggipus Rex Bug Avoiding"],
+            "requires": "|Yellow Gem Event:1| and |Yellow Gem:1|",
+            "_comment": "Bug Avoiding category enables this only if Yellow Gem exists, due to a bug in manual requirement parsing which necessitates splitting up the logic from region rules."
         },
         {
             "region": "Eggipus Rex",
             "name": "Eggipus Rex: Platinum Relic",
-            "category": ["Warp 3", "Eggipus Rex", "Platinum Relics"]
+            "category": ["Warp 3", "Eggipus Rex", "Platinum Relics", "Eggipus Rex Bug Avoiding"],
+            "requires": "|Yellow Gem Event:1| and |Yellow Gem:1|",
+            "_comment": "Bug Avoiding category enables this only if Yellow Gem exists, due to a bug in manual requirement parsing which necessitates splitting up the logic from region rules."
         },
         {
             "region": "Deep Trouble",

@@ -44,11 +44,13 @@
         },
         "sapphire_relics": {
             "description": [
-                "Adds 30 Sapphire Relic checks and items. This option is required to logically add warp 6. Doing so has the following effects:",
-                "  - Adds the Yellow Gem item and its associated check via Hang'em High's warp 6 entrance.",
-                "  - Adds 11 Clear Gem checks which require warp 6 access, if clear_gem_checks is enabled.",
-                "  - Adds level unlock items for Ski Crazed, Area 51?, Rings of Power, and Eggipus Rex, if level_unlock_items is enabled.",
+                "Adds Sapphire Relic checks and items. All warp 6 logic is done through this option, so it is required if you want to have warp 6 be part of the seed.",
                 "Sapphire Relic checks have no logical requirements besides level access, due to being trivial to do without Running Shoes.",
+                "This option has a number of side effects, each dependent on other options:",
+                "  - 29 Sapphire Relic checks and items are added always. A 30th check + item (Eggipus Rex) is added if colored_gems is also enabled.",
+                "  - Similarly, the Yellow Gem item and its warp 6 check in Hang'em High is added if colored_gems is also enabled.",
+                "  - If clear_gem_checks is also enabled, 10-11 Clear Gem checks are added (the 11th being Eggipus Rex's, which requires colored_gems).",
+                "  - If level_unlock_items is also enabled, 3-4 level unlock items are added (the 4th being Eggipus Rex's, which requires colored_gems).",
                 "",
                 "If disabled, warp 6 and anything requiring it will not be added, and no Sapphire Relic checks and items will be added."
             ],

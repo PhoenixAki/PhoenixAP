@@ -22,6 +22,12 @@ def before_is_category_enabled(multiworld: MultiWorld, player: int, category_nam
     elif category_name == "Platinum Relic Events":
         return get_option_value(multiworld, player, "platinum_relic_checks") in [1, 2] and get_option_value(multiworld, player, "goal") == 4
     
+    # 3) Bug in manual requirement parsing necessitates an extra category to enable Eggipus Rex locations (Yellow Gem logic).
+    #    All Eggipus locations should only exist if colored gems is enabled while warp 6 is also enabled (so that Yellow Gem exists).
+    #    The actual check for having Yellow Gem is on the location requirements.
+    if category_name == "Eggipus Rex Bug Avoiding":
+        return get_option_value(multiworld, player, "sapphire_relics") == 1 and get_option_value(multiworld, player, "colored_gems") == 1
+    
     return None
 
 # Use this if you want to override the default behavior of is_option_enabled

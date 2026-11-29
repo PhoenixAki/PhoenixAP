@@ -41,7 +41,7 @@
             "category": ["Sapphire Relics"],
             "progression": true,
             "count": 30,
-            "_comment": "Only sapphire relics exist since other relics are never relevant for progression."
+            "_comment": "Count is reduced to 29 if no colored gems."
         },
         {
             "name": "Super Body Slam",

@@ -3,6 +3,7 @@ fuzz_output
 worlds/manual_crash3.apworld
 worlds/manual_crash3/test.py
 manual_client.ini
+worlds/manual_crash3/test YAMLs
 
 .idea
 .vscode

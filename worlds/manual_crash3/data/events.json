@@ -229,7 +229,7 @@
         {
             "name": "Eggipus Rex Sapphire Relic Event",
             "copy_location": "Eggipus Rex: Sapphire Relic",
-            "category": ["Sapphire Relic Events", "Eggipus Rex"],
+            "category": ["Sapphire Relic Events", "Eggipus Rex", "Eggipus Rex Bug Avoiding"],
             "_comment": "This (and the other warp 6-related events) additionally have their level category, which handles warp 6 access."
         },
         {

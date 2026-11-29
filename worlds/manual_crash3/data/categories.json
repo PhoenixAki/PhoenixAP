@@ -127,6 +127,9 @@
         "yaml_option": ["sapphire_relics"],
         "_comment": "Location group which also controls whether Eggipus Rex locations are made."
     },
+    "Eggipus Rex Bug Avoiding": {
+        "_comment": "Adds an extra layer of logic to only enable Eggipus Rex locations if Yellow Gem exists. Only here because of bug in manual requirement parsing."
+    },
     "Deep Trouble": {
         "_comment": "Location group."
     },
