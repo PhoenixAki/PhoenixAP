@@ -147,17 +147,14 @@ def before_create_items_filler(item_pool: list, world: World, multiworld: MultiW
     
     counts = [30, 30]
     if clear_enabled:
-        if not sapphire_enabled and not colored_enabled: increment(counts, 22, 0)
-        elif not sapphire_enabled and colored_enabled: increment(counts, 28, 0)
-        elif sapphire_enabled and not colored_enabled: increment(counts, 29, 0)
-        elif sapphire_enabled and colored_enabled: increment(counts, 39, 0)
-        else: raise Exception("Error while validating check and item counts. Please report this as a bug to the developer.")
+        if not colored_enabled and not sapphire_enabled: increment(counts, 22, 0)
+        elif not colored_enabled and sapphire_enabled: increment(counts, 29, 0)
+        elif colored_enabled and not sapphire_enabled: increment(counts, 28, 0)
+        else: increment(counts, 39, 0)
         
     if colored_enabled:
-        if not clear_enabled and not sapphire_enabled: increment(counts, 4, 4)
-        elif not clear_enabled and sapphire_enabled: increment(counts, 5, 5)
-        elif clear_enabled and not sapphire_enabled: increment(counts, 10, 4)
-        elif clear_enabled and sapphire_enabled: increment(counts, 14, 5)
+        if not sapphire_enabled: increment(counts, 4, 4)
+        else: increment(counts, 5, 5)
         
     if world.options.warp_unlock_items.value == 1:
         increment(counts, 0, 5)
@@ -166,7 +163,6 @@ def before_create_items_filler(item_pool: list, world: World, multiworld: MultiW
         if not sapphire_enabled: increment(counts, 0, 31)
         elif sapphire_enabled and not colored_enabled: increment(counts, 0, 34)
         elif sapphire_enabled and colored_enabled: increment(counts, 0, 35)
-        else: raise Exception("Error while validating check and item counts. Please report this as a bug to the developer.")
 
     if sapphire_enabled:
         if colored_enabled: increment(counts, 30, 30)
@@ -176,13 +172,11 @@ def before_create_items_filler(item_pool: list, world: World, multiworld: MultiW
         if not sapphire_enabled: increment(counts, 26, 0)
         elif sapphire_enabled and not colored_enabled: increment(counts, 29, 0)
         elif sapphire_enabled and colored_enabled: increment(counts, 30, 0)
-        else: raise Exception("Error while validating check and item counts. Please report this as a bug to the developer.")
     
     if world.options.platinum_relic_checks.value == 1:
         if not sapphire_enabled: increment(counts, 26, 0)
         elif sapphire_enabled and not colored_enabled: increment(counts, 29, 0)
         elif sapphire_enabled and colored_enabled: increment(counts, 30, 0)
-        else: raise Exception("Error while validating check and item counts. Please report this as a bug to the developer.")
         
     unfilled = multiworld.get_unfilled_locations(player)
     true_item_count = len(item_pool) + len(multiworld.precollected_items[player])

@@ -20,31 +20,25 @@ def get_amounts() -> tuple[list[list], list]:
             continue
         
         if option == "clear_gems":
-            if not sapphire_enabled and not colored_enabled: counts.append([22, 0])
-            elif not sapphire_enabled and colored_enabled: counts.append([28, 0])
-            elif sapphire_enabled and not colored_enabled: counts.append([29, 0])
-            elif sapphire_enabled and colored_enabled: counts.append([39, 0])
-            else: raise Exception("ya' dun fucked up, boy")
+            if not colored_enabled and not sapphire_enabled: counts.append([22, 0])
+            elif not colored_enabled and sapphire_enabled: counts.append([29, 0])
+            elif colored_enabled and not sapphire_enabled: counts.append([28, 0])
+            elif colored_enabled and sapphire_enabled: counts.append([39, 0])
         if option == "colored_gems":
-            if not clear_enabled and not sapphire_enabled: counts.append([4, 4])
-            elif not clear_enabled and sapphire_enabled: counts.append([5, 5])
-            elif clear_enabled and not sapphire_enabled: counts.append([10, 4])
-            elif clear_enabled and sapphire_enabled: counts.append([14, 5])
-            else: raise Exception("ya' dun fucked up, boy")
+            if not sapphire_enabled: counts.append([4, 4])
+            else: counts.append([5, 5])
         if option == "warp_unlocks":
             counts.append([0, 5])
         if option == "level_unlocks":
             if not sapphire_enabled: counts.append([0, 31])
             elif sapphire_enabled and not colored_enabled: counts.append([0, 34])
             elif sapphire_enabled and colored_enabled: counts.append([0, 35])
-            else: raise Exception("ya' dun fucked up, boy")
         if option == "sapphire_relics":
             counts.append([30, 30] if colored_enabled else [29, 29])  # Eggipus Rex sapphire relic is only added if colored gems also is on.
         if option == "gold_relics" or option == "platinum_relics":
             if not sapphire_enabled: counts.append([26, 0])
             elif sapphire_enabled and not colored_enabled: counts.append([29, 0])
             elif sapphire_enabled and colored_enabled: counts.append([30, 0])
-            else: raise Exception("ya' dun fucked up, boy")
     
     row_total = [sum([count[0] for count in counts]), sum([count[1] for count in counts])]
     row_total[0] += 30
