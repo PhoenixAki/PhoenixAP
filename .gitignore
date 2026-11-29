@@ -7,7 +7,6 @@ worlds/manual_crash3/test YAMLs
 
 .idea
 .vscode
-fuzz.py
 meta.yaml
 
 *_Spoiler.txt
