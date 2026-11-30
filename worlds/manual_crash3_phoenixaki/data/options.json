@@ -2,40 +2,62 @@
     "$schema": "https://raw.githubusercontent.com/ManualForArchipelago/Manual/main/schemas/Manual.options.schema.json",
     "core": {
         "goal": {
+            "description": [
+                "crystal goal: Goal once sent a specified number of Crystal AP items (crystal_goal_count).",
+                "colored gem goal: Goal once sent a specified number of Colored Gem AP items (colored_gem_goal_count).",
+                "sapphire relic goal: Goal once completing a specified number of Sapphire Relic checks (sapphire_relic_goal_count).",
+                "gold relic goal: Goal once completing a specified number of Gold Relic checks (gold_relic_goal_count).",
+                "platinum relic goal: Goal once completing a specified number of Platinum relic checks (platinum_relic_goal_count).",
+                "bosses goal: Goal once completing a specified number of boss checks (boss_goal_count).",
+                "pick and mix: Enables multiple goals at once. Any \"count\" goal options (the 6 referenced above) which have a",
+                "              nonzero value will be included in your goal requirement.",
+                "tiny tiger: Goal once defeating Tiny Tiger.",
+                "dingodile: Goal once defeating Dingodile.",
+                "n. tropy: Goal once defeating N. Tropy.",
+                "n. gin: Goal once defeating N. Gin.",
+                "neo cortex: (default) Goal once defeating Neo Cortex."
+            ],
             "default": 9
         }
     },
     "user": {
         "clear_gem_checks": {
             "description": [
-                "Adds 28 or 39 Clear Gem checks, depending on sapphire_relics (as some require warp 6 access).",
-                "Clear Gem items are only created as-needed as filler items, as they aren't useful logically."
+                "Adds Clear Gem checks to levels. The number added varies depending on other options:",
+                "  - If colored_gems and sapphire_relics are both off: 22 Clear Gem checks.",
+                "  - If colored_gems is off but sapphire_relics is on: 29 Clear Gem checks (warp room 6 checks added).",
+                "  - If colored_gems is on but sapphire_relics is off: 28 Clear Gem checks (clear gem checks requiring colored gems, excluding Yellow, added).",
+                "  - If colored_gems and sapphire_relics are both on:  39 Clear Gem checks (all clear gem checks added)."
             ],
             "type": "Toggle",
             "default": false
         },
         "colored_gems": {
             "description": [
-                "Adds 10 or 14 Colored Gem checks and 4 or 5 Colored Gem items, depending on sapphire_relics (as Yellow Gem require warp 6 access)."
+                "Adds 4 or 5 Colored Gem checks, depending on sapphire_relics (due to Yellow Gem requiring warp room 6)."
             ],
             "type": "Toggle",
             "default": false
         },
         "warp_unlock_items": {
             "description": [
-                "Adds 5 warp room unlock items (e.g. Warp 1 Unlock) for warp rooms 1-5. You will start with 1 random one.",
-                "This features requires using emulator cheats (see https://github.com/PhoenixAki/PhoenixAP/wiki/Crash-3-Manual-2-%E2%80%90-Setup-Guide-&-FAQ).",
+                "Adds unlock items for warp rooms 1-5 (e.g. \"Warp Room 2 Unlock\"). You will start with 1 at random.",
+                "This features requires using an easy-to-setup emulator cheat (see https://github.com/PhoenixAki/PhoenixAP/wiki/Crash-3-Manual-2-%E2%80%90-Setup-Guide-&-FAQ).",
                 "",
-                "If disabled, vanilla game logic is used (warp rooms unlock in multiples of 5 Crystal checks + 5 Crystal items received)."
+                "If disabled, warp rooms unlock in vanilla game fashion, in multiples of 5 Crystal checks + 5 Crystal items received.",
+                "Bosses always unlock in vanilla game order, in multiples of 5 Crystal checks + 5 Crystal AP items received."
             ],
             "type": "Toggle",
             "default": false
         },
         "level_unlock_items": {
             "description": [
-                "Adds 31 or 35 level unlock items (e.g. Toad Village Unlock), depending on sapphire_relics (as some require warp 6 access).",
-                "You will start with 2 random ones (1 will be guaranteed to be in your starting warp room).",
-                "Levels which have a secret or second entrance (such as Hang'em High's warp 6 entrance) only have 1 level unlock item which allows for both.",
+                "Adds unlock items for each level and boss (e.g. \"Toad Village Unlock\"). You will start with 2 at random from your starting warp room.",
+                "The number added varies depending on other options:",
+                "  - If sapphire_relics is off: 31 level unlock items.",
+                "  - If sapphire_relics is on and colored_gems is off: 34 level unlock items (warp room 6 levels added).",
+                "  - If sapphire_relics and colored_gems are both on:  35 level unlock items (all levels added).",
+                "For levels with a second entrance (Hang'em High and Future Frenzy, via warp room 6), only 1 level unlock item exists which logically blocks/allows both entrances.",
                 "",
                 "If disabled, levels are logically accessible immediately upon having warp room access."
             ],
@@ -44,15 +66,11 @@
         },
         "sapphire_relics": {
             "description": [
-                "Adds Sapphire Relic checks and items. All warp 6 logic is done through this option, so it is required if you want to have warp 6 be part of the seed.",
+                "Adds 29 or 30 Sapphire Relic checks and items, depending on colored_gems (due to Eggipus Rex needing the Yellow Gem to access).",
+                "All warp room 6 logic is done through this option, meaning it is required to include warp room 6 locations.",
                 "Sapphire Relic checks have no logical requirements besides level access, due to being trivial to do without Running Shoes.",
-                "This option has a number of side effects, each dependent on other options:",
-                "  - 29 Sapphire Relic checks and items are added always. A 30th check + item (Eggipus Rex) is added if colored_gems is also enabled.",
-                "  - Similarly, the Yellow Gem item and its warp 6 check in Hang'em High is added if colored_gems is also enabled.",
-                "  - If clear_gem_checks is also enabled, 10-11 Clear Gem checks are added (the 11th being Eggipus Rex's, which requires colored_gems).",
-                "  - If level_unlock_items is also enabled, 3-4 level unlock items are added (the 4th being Eggipus Rex's, which requires colored_gems).",
                 "",
-                "If disabled, warp 6 and anything requiring it will not be added, and no Sapphire Relic checks and items will be added."
+                "If disabled, warp room 6 and anything requiring it will not be added, and no Sapphire Relic checks and items will be added."
             ],
             "type": "Toggle",
             "default": false
@@ -60,13 +78,15 @@
         "gold_relic_checks": {
             "description": [
                 "Adds Gold Relic checks (no items), with 2 choices for their logic.",
-                "All 30 will be added if sapphire_relics is enabled, otherwise only 26 (leaving out Ski Crazed, Area 51?, Rings of Power, and Eggipus Rex) will be added.",
-                "",
                 "off: No Gold Relic checks will be added.",
-                "on_casual: Gold Relic checks in Crash platforming levels will logically require Running Shoes. All others (i.e. in Coco and vehicle levels) have no logical requirements.",
-                "  - Running Shoes will be marked as progression, instead of useful, if this is chosen.",
-                "  - See https://github.com/PhoenixAki/PhoenixAP/wiki/Crash-3-Manual-2-%E2%80%90-Setup-Guide-&-FAQ for info on how to enable all abilities early.",
-                "on_speedrun: All Gold Relic checks will have no logical requirements. Broadly speaking, this is not hard for most levels, but speedrun tech (such as neutral slide jumps) can trivialize these."
+                "on_casual: Gold Relic checks in Crash platforming levels will logically require \"Running Shoes\". All others (i.e. in Coco and vehicle levels) have no logical requirements.",
+                "  - See https://github.com/PhoenixAki/PhoenixAP/wiki/Crash-3-Manual-2-%E2%80%90-Setup-Guide-&-FAQ for info on how to enable abilities early.",
+                "on_speedrun: Gold Relic checks have no logical requirements. Broadly speaking, this is not hard for most levels, but speedrun tech (such as neutral slide jumps) can trivialize them.",
+                "",
+                "The number added varies depending on other options:",
+                "  - If sapphire_relics is off: 26 Gold Relic checks.",
+                "  - If sapphire_relics is on but colored_gems is off: 29 Gold Relic checks (warp room 6 levels added).",
+                "  - If sapphire_relics and colored_gems are both on:  30 Gold Relic checks (all levels added)."
             ],
             "type": "Choice",
             "values": {
@@ -78,14 +98,7 @@
         },
         "platinum_relic_checks": {
             "description": [
-                "Adds Platinum Relic checks (no items), with 2 choices for their logic.",
-                "All 30 will be added if sapphire_relics is enabled, otherwise only 26 (leaving out Ski Crazed, Area 51?, Rings of Power, and Eggipus Rex) will be added.",
-                "",
-                "off: No Platinum Relic checks will be added.",
-                "on_casual: Platinum Relic checks in Crash platforming levels will logically require Running Shoes. All others (i.e. in Coco and vehicle levels) have no logical requirements.",
-                "  - Running Shoes will be marked as progression, instead of useful, if this is chosen.",
-                "  - See https://github.com/PhoenixAki/PhoenixAP/wiki/Crash-3-Manual-2-%E2%80%90-Setup-Guide-&-FAQ for info on how to enable all abilities early.",
-                "on_speedrun: All Platinum Relic checks will have no logical requirements. This is much harder to do than Gold Relic checks without Running Shoes, but still possible, especially with speedrun tech (such as neutral slide jumps)."
+                "Identical option to gold_relic_checks (see above), but for Platinum Relic checks (no items)."
             ],
             "type": "Choice",
             "values": {
@@ -97,7 +110,7 @@
         },
         "crystal_goal_count": {
             "description": [
-                "Controls how many Crystal items you must receive to goal, if \"Crystal Goal\" is selected."
+                "Controls how many Crystal AP items you must receive to goal, if \"crystal goal\" is selected."
             ],
             "type": "Range",
             "range_start": 0,
@@ -107,8 +120,8 @@
         },
         "colored_gem_goal_count": {
             "description": [
-                "Decides how many colored (Blue, Green, Purple, Red, Yellow) Gem items  you must receive to goal, if \"Colored Gem Goal\" is selected.",
-                "Maximum is 4 if sapphire_relics is disabled, due to Yellow Gem requiring warp 6 access."
+                "Decides how many colored (Blue, Green, Purple, Red, Yellow) Gem AP items you must receive to goal, if \"colored gem goal\" is selected.",
+                "Maximum value is 4 if sapphire_relics is disabled (due to no Yellow Gem access)."
             ],
             "type": "Range",
             "range_start": 0,
@@ -118,7 +131,8 @@
         },
         "sapphire_relic_goal_count": {
             "description": [
-                "Decides how many Sapphire Relic checks you must complete to goal, if \"Sapphire Relic Goal\" is selected."
+                "Decides how many Sapphire Relic checks you must complete to goal, if \"sapphire relic goal\" is selected.",
+                "Maximum value is 29 if colored_gems is disabled (due to no Eggipus Rex access)."
             ],
             "type": "Range",
             "range_start": 0,
@@ -128,8 +142,8 @@
         },
         "gold_relic_goal_count": {
             "description": [
-                "Decides how many Gold Relic checks you must complete to goal, if \"Gold Relic Goal\" is selected.",
-                "Maximum is 26 if sapphire_relics is disabled, due to Ski Crazed, Area 51?, Rings of Power, and Eggipus Rex requiring warp 6 access."
+                "Decides how many Gold Relic checks you must complete to goal, if \"gold relic goal\" is selected.",
+                "Maximum is 26 if sapphire_relics is disabled, and 29 if sapphire_relics is enabled but colored_gems is disabled."
             ],
             "type": "Range",
             "range_start": 0,
@@ -139,12 +153,22 @@
         },
         "platinum_relic_goal_count": {
             "description": [
-                "Controls how many Platinum Relic checks you must complete to goal, if \"Platinum Relic Goal\" is selected.",
-                "Maximum is 26 if sapphire_relics is disabled, due to Ski Crazed, Area 51?, Rings of Power, and Eggipus Rex requiring warp 6 access."
+                "Controls how many Platinum Relic checks you must complete to goal, if \"platinum relic goal\" is selected.",
+                "Maximum is 26 if sapphire_relics is disabled, and 29 if sapphire_relics is enabled but colored_gems is disabled."
             ],
             "type": "Range",
             "range_start": 0,
             "range_end": 30,
+            "default": 0,
+            "group": "Goal Customization"
+        },
+        "boss_goal_count": {
+            "description": [
+                "Controls how many boss checks you must complete to goal, if \"boss goal\" is selected."
+            ],
+            "type": "Range",
+            "range_start": 0,
+            "range_end": 5,
             "default": 0,
             "group": "Goal Customization"
         }

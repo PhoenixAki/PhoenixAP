@@ -75,32 +75,32 @@
             "_comment": "Becomes \"useful\" instead if gold_relic_checks and platinum_relic_checks are both not set to on_casual."
         },
         {
-            "name": "Warp 1 Unlock",
-            "category": ["Warp Unlocks"],
+            "name": "Warp Room 1 Unlock",
+            "category": ["Warp Room Unlocks"],
             "progression": true,
             "count": 1
         },
         {
-            "name": "Warp 2 Unlock",
-            "category": ["Warp Unlocks"],
+            "name": "Warp Room 2 Unlock",
+            "category": ["Warp Room Unlocks"],
             "progression": true,
             "count": 1
         },
         {
-            "name": "Warp 3 Unlock",
-            "category": ["Warp Unlocks"],
+            "name": "Warp Room 3 Unlock",
+            "category": ["Warp Room Unlocks"],
             "progression": true,
             "count": 1
         },
         {
-            "name": "Warp 4 Unlock",
-            "category": ["Warp Unlocks"],
+            "name": "Warp Room 4 Unlock",
+            "category": ["Warp Room Unlocks"],
             "progression": true,
             "count": 1
         },
         {
-            "name": "Warp 5 Unlock",
-            "category": ["Warp Unlocks"],
+            "name": "Warp Room 5 Unlock",
+            "category": ["Warp Room Unlocks"],
             "progression": true,
             "count": 1
         },

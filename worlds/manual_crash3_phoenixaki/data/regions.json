@@ -1,33 +1,33 @@
 {
     "$schema": "https://raw.githubusercontent.com/ManualForArchipelago/Manual/main/schemas/Manual.regions.schema.json",
     "START": {
-        "connects_to": ["Goals", "Warp 1", "Warp 2", "Warp 3", "Warp 4", "Warp 5", "Warp 6"],
+        "connects_to": ["Goals", "Warp Room 1", "Warp Room 2", "Warp Room 3", "Warp Room 4", "Warp Room 5", "Warp Room 6"],
         "starting": true
     },
     "Goals": {
         "_comment": "Only separate from START for goal grouping purposes."
     },
-    "Warp 1": {
+    "Warp Room 1": {
         "connects_to": ["Toad Village", "Under Pressure", "Orient Express", "Bone Yard", "Makin' Waves", "Tiny Tiger"],
-        "requires": "({YamlEnabled(warp_unlock_items)} and |Warp 1 Unlock|) or {YamlDisabled(warp_unlock_items)}"
+        "requires": "({YamlEnabled(warp_unlock_items)} and |Warp Room 1 Unlock|) or {YamlDisabled(warp_unlock_items)}"
     },
-    "Warp 2": {
+    "Warp Room 2": {
         "connects_to": ["Gee Wiz", "Hang'em High", "Hog Ride", "Tomb Time", "Midnight Run", "Dingodile"],
-        "requires": "({YamlEnabled(warp_unlock_items)} and |Warp 2 Unlock|) or ({YamlDisabled(warp_unlock_items)} and |@Crystal Events:5| and |Crystal:5|)"
+        "requires": "({YamlEnabled(warp_unlock_items)} and |Warp Room 2 Unlock|) or ({YamlDisabled(warp_unlock_items)} and |@Crystal Events:5| and |Crystal:5|)"
     },
-    "Warp 3": {
+    "Warp Room 3": {
         "connects_to": ["Dino Might!", "Deep Trouble", "High Time", "Road Crash", "Double Header", "N. Tropy"],
-        "requires": "({YamlEnabled(warp_unlock_items)} and |Warp 3 Unlock|) or ({YamlDisabled(warp_unlock_items)} and |@Crystal Events:10| and |Crystal:10|)"
+        "requires": "({YamlEnabled(warp_unlock_items)} and |Warp Room 3 Unlock|) or ({YamlDisabled(warp_unlock_items)} and |@Crystal Events:10| and |Crystal:10|)"
     },
-    "Warp 4": {
+    "Warp Room 4": {
         "connects_to": ["Sphynxinator", "Bye Bye Blimps", "Tell No Tales", "Future Frenzy", "Tomb Wader", "N. Gin"],
-        "requires": "({YamlEnabled(warp_unlock_items)} and |Warp 4 Unlock|) or ({YamlDisabled(warp_unlock_items)} and |@Crystal Events:15| and |Crystal:15|)"
+        "requires": "({YamlEnabled(warp_unlock_items)} and |Warp Room 4 Unlock|) or ({YamlDisabled(warp_unlock_items)} and |@Crystal Events:15| and |Crystal:15|)"
     },
-    "Warp 5": {
+    "Warp Room 5": {
         "connects_to": ["Gone Tomorrow", "Orange Asphalt", "Flaming Passion", "Mad Bombers", "Bug Lite", "Neo Cortex"],
-        "requires": "({YamlEnabled(warp_unlock_items)} and |Warp 5 Unlock|) or ({YamlDisabled(warp_unlock_items)} and |@Crystal Events:20| and |Crystal:20|)"
+        "requires": "({YamlEnabled(warp_unlock_items)} and |Warp Room 5 Unlock|) or ({YamlDisabled(warp_unlock_items)} and |@Crystal Events:20| and |Crystal:20|)"
     },
-    "Warp 6": {
+    "Warp Room 6": {
         "connects_to": ["Ski Crazed", "Area 51?", "Rings of Power"],
         "requires": "{YamlEnabled(sapphire_relics)} and |@Sapphire Relic Events:5| and |Sapphire Relic:5|"
     },

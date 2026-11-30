@@ -129,7 +129,7 @@
         {
             "name": "Yellow Gem Event",
             "copy_location": "Hang'em High: Yellow Gem",
-            "category": ["Warp 2", "Warp 6", "Hang'em High", "Colored Gems", "Colored Gem Events"]
+            "category": ["Warp Room 2", "Warp Room 6", "Hang'em High", "Colored Gems", "Colored Gem Events"]
         },
         {
             "name": "Hang'em High Sapphire Relic Event",
@@ -230,19 +230,19 @@
             "name": "Eggipus Rex Sapphire Relic Event",
             "copy_location": "Eggipus Rex: Sapphire Relic",
             "category": ["Sapphire Relic Events", "Eggipus Rex"],
-            "_comment": "This (and the other warp 6-related events) additionally have their level category, which handles warp 6 access."
+            "_comment": "This (and the other warp room 6-related events) additionally have their level category, which handles warp room 6 access."
         },
         {
             "name": "Eggipus Rex Gold Relic Event",
             "copy_location": "Eggipus Rex: Gold Relic",
             "category": ["Gold Relic Events", "Eggipus Rex"],
-            "_comment": "This (and the other warp 6-related events) additionally have their level category, which handles warp 6 access."
+            "_comment": "This (and the other warp room 6-related events) additionally have their level category, which handles warp room 6 access."
         },
         {
             "name": "Eggipus Rex Platinum Relic Event",
             "copy_location": "Eggipus Rex: Platinum Relic",
             "category": ["Platinum Relic Events", "Eggipus Rex"],
-            "_comment": "This (and the other warp 6-related events) additionally have their level category, which handles warp 6 access."
+            "_comment": "This (and the other warp room 6-related events) additionally have their level category, which handles warp room 6 access."
         },
         {
             "name": "Deep Trouble Crystal Event",
@@ -563,55 +563,55 @@
             "name": "Ski Crazed Sapphire Relic Event",
             "copy_location": "Ski Crazed: Sapphire Relic",
             "category": ["Sapphire Relic Events", "Ski Crazed"],
-            "_comment": "This (and the other warp 6-related events) additionally have their level category, which handles warp 6 access."
+            "_comment": "This (and the other warp room 6-related events) additionally have their level category, which handles warp room 6 access."
         },
         {
             "name": "Ski Crazed Gold Relic Event",
             "copy_location": "Ski Crazed: Gold Relic",
             "category": ["Gold Relic Events", "Ski Crazed"],
-            "_comment": "This (and the other warp 6-related events) additionally have their level category, which handles warp 6 access."
+            "_comment": "This (and the other warp room 6-related events) additionally have their level category, which handles warp room 6 access."
         },
         {
             "name": "Ski Crazed Platinum Relic Event",
             "copy_location": "Ski Crazed: Platinum Relic",
             "category": ["Platinum Relic Events", "Ski Crazed"],
-            "_comment": "This (and the other warp 6-related events) additionally have their level category, which handles warp 6 access."
+            "_comment": "This (and the other warp room 6-related events) additionally have their level category, which handles warp room 6 access."
         },
         {
             "name": "Area 51? Sapphire Relic Event",
             "copy_location": "Area 51?: Sapphire Relic",
             "category": ["Sapphire Relic Events", "Area 51?"],
-            "_comment": "This (and the other warp 6-related events) additionally have their level category, which handles warp 6 access."
+            "_comment": "This (and the other warp room 6-related events) additionally have their level category, which handles warp room 6 access."
         },
         {
             "name": "Area 51? Gold Relic Event",
             "copy_location": "Area 51?: Gold Relic",
             "category": ["Gold Relic Events", "Area 51?"],
-            "_comment": "This (and the other warp 6-related events) additionally have their level category, which handles warp 6 access."
+            "_comment": "This (and the other warp room 6-related events) additionally have their level category, which handles warp room 6 access."
         },
         {
             "name": "Area 51? Platinum Relic Event",
             "copy_location": "Area 51?: Platinum Relic",
             "category": ["Platinum Relic Events", "Area 51?"],
-            "_comment": "This (and the other warp 6-related events) additionally have their level category, which handles warp 6 access."
+            "_comment": "This (and the other warp room 6-related events) additionally have their level category, which handles warp room 6 access."
         },
         {
             "name": "Rings of Power Sapphire Relic Event",
             "copy_location": "Rings of Power: Sapphire Relic",
             "category": ["Sapphire Relic Events", "Rings of Power"],
-            "_comment": "This (and the other warp 6-related events) additionally have their level category, which handles warp 6 access."
+            "_comment": "This (and the other warp room 6-related events) additionally have their level category, which handles warp room 6 access."
         },
         {
             "name": "Rings of Power Gold Relic Event",
             "copy_location": "Rings of Power: Gold Relic",
             "category": ["Gold Relic Events", "Rings of Power"],
-            "_comment": "This (and the other warp 6-related events) additionally have their level category, which handles warp 6 access."
+            "_comment": "This (and the other warp room 6-related events) additionally have their level category, which handles warp room 6 access."
         },
         {
             "name": "Rings of Power Platinum Relic Event",
             "copy_location": "Rings of Power: Platinum Relic",
             "category": ["Platinum Relic Events", "Rings of Power"],
-            "_comment": "This (and the other warp 6-related events) additionally have their level category, which handles warp 6 access."
+            "_comment": "This (and the other warp room 6-related events) additionally have their level category, which handles warp room 6 access."
         }
     ]
 }

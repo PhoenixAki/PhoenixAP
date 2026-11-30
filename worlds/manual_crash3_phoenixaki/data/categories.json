@@ -24,7 +24,7 @@
     "Sapphire Relic Events": {
         "hidden": true,
         "yaml_option": ["sapphire_relics"],
-        "_comment": "Groups together Sapphire Relic checks for logic rules (warp 6 access and Sapphire Relic Goal)."
+        "_comment": "Groups together Sapphire Relic checks for logic rules (warp room 6 access and Sapphire Relic Goal)."
     },
     "Gold Relic Events": {
         "hidden": true,
@@ -54,34 +54,34 @@
         "yaml_option": ["platinum_relic_checks"],
         "_comment": "Location group which also controls whether Platinum Relic locations are made (via overridden before_is_category_enabled in hooks/Helpers.py)."
     },
-    "Warp Unlocks": {
+    "Warp Room Unlocks": {
         "yaml_option": ["warp_unlock_items"],
-        "_comment": "Item group which also controls whether warp unlocks are made."
+        "_comment": "Item group which also controls whether warp room unlocks are made."
     },
-    "Warp 1": {
+    "Warp Room 1": {
         "hidden": true,
         "_comment": "Location group."
     },
-    "Warp 2": {
+    "Warp Room 2": {
         "hidden": true,
         "_comment": "Location group."
     },
-    "Warp 3": {
+    "Warp Room 3": {
         "hidden": true,
         "_comment": "Location group."
     },
-    "Warp 4": {
+    "Warp Room 4": {
         "hidden": true,
         "_comment": "Location group."
     },
-    "Warp 5": {
+    "Warp Room 5": {
         "hidden": true,
         "_comment": "Location group."
     },
-    "Warp 6": {
+    "Warp Room 6": {
         "hidden": true,
         "yaml_option": ["sapphire_relics"],
-        "_comment": "Location group which also controls whether warp 6 locations are made."
+        "_comment": "Location group which also controls whether warp room 6 locations are made."
     },
     "Bosses": {
         "_comment": "Location group."
@@ -125,7 +125,7 @@
     },
     "Eggipus Rex": {
         "yaml_option": ["sapphire_relics", "colored_gems"],
-        "_comment": "Location group which also controls whether Eggipus Rex locations are made. Need warp 6 + Yellow Gem."
+        "_comment": "Location group which also controls whether Eggipus Rex locations are made. Need warp room 6 + Yellow Gem."
     },
     "Deep Trouble": {
         "_comment": "Location group."
