@@ -28,11 +28,11 @@ def get_amounts() -> tuple[list[list], list]:
             if not sapphire_enabled: counts.append([4, 4])
             else: counts.append([5, 5])
         if option == "warp_unlocks":
-            counts.append([0, 5])
+            counts.append([0, 4])
         if option == "level_unlocks":
-            if not sapphire_enabled: counts.append([0, 31])
-            elif sapphire_enabled and not colored_enabled: counts.append([0, 34])
-            elif sapphire_enabled and colored_enabled: counts.append([0, 35])
+            if not sapphire_enabled: counts.append([0, 29])
+            elif sapphire_enabled and not colored_enabled: counts.append([0, 32])
+            elif sapphire_enabled and colored_enabled: counts.append([0, 33])
         if option == "sapphire_relics":
             counts.append([30, 30] if colored_enabled else [29, 29])  # Eggipus Rex sapphire relic is only added if colored gems also is on.
         if option == "gold_relics" or option == "platinum_relics":
@@ -47,19 +47,25 @@ def get_amounts() -> tuple[list[list], list]:
 
 def find_problem() -> tuple[bool, int]:
     clear_gems_enabled = options_list[options.index("clear_gems")] == 1
+    colored_gems_enabled = options_list[options.index("colored_gems")] == 1
+    sapphire_relics_enabled = options_list[options.index("sapphire_relics")] == 1
     gold_relics_enabled = options_list[options.index("gold_relics")] == 1
     platinum_relics_enabled = options_list[options.index("platinum_relics")] == 1
     warps_enabled = options_list[options.index("warp_unlocks")] == 1
     levels_enabled = options_list[options.index("level_unlocks")] == 1
     
     # level_unlocks requires at least 2 of clear_gems, gold_relics, or platinum_relics on
-    enabled_count = sum([clear_gems_enabled, gold_relics_enabled, platinum_relics_enabled])
-    if levels_enabled and enabled_count < 2:
-        return True, 1
+    if levels_enabled:
+        enabled_count = sum([clear_gems_enabled, gold_relics_enabled, platinum_relics_enabled])
+        if enabled_count == 0 and sapphire_relics_enabled and colored_gems_enabled:
+            return True, 1
+        elif enabled_count < 2:
+            return True, 2
     
     # warp_unlocks requires at least one of clear_gems, gold_relics, or platinum_relics on.
-    if warps_enabled and not clear_gems_enabled and not gold_relics_enabled and not platinum_relics_enabled:
-        return True, 2
+    enabled_count = sum([clear_gems_enabled, gold_relics_enabled, platinum_relics_enabled])
+    if warps_enabled and enabled_count == 0:
+        return True, 3
 
     return False, 0
 
@@ -69,6 +75,7 @@ options = ["clear_gems", "colored_gems", "warp_unlocks", "level_unlocks", "sapph
 n = int(math.pow(2, len(options)))  # 2^n permutations
 original_options_lists = []  # stores the original form of each permutation, since they might get auto_corrections adjustments. Original form is included in final output.
 yes_count, no_count, error_count = 0, 0, 0  # stored for statistics output at the end
+output_problems = False
 
 row_header = ""
 for option in options:
