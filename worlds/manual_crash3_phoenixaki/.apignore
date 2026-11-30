@@ -1,3 +1,5 @@
 test.py
-item and location stats.py
+item_and_location_stats.py
+generate_all_YAMLs.py
 meta.yaml
+test YAMLs/
