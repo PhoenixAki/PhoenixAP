@@ -32,6 +32,7 @@ Manual_Crash 3_PhoenixAki:
   sapphire_relic_goal_count: 0
   gold_relic_goal_count: 0
   platinum_relic_goal_count: 0
+  boss_goal_count: 0
   local_items: []
   non_local_items: []
   start_inventory: {'{}'}

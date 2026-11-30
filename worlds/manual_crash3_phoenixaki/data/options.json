@@ -9,15 +9,15 @@
                 "gold relic goal: Goal once completing a specified number of Gold Relic checks (gold_relic_goal_count).",
                 "platinum relic goal: Goal once completing a specified number of Platinum relic checks (platinum_relic_goal_count).",
                 "bosses goal: Goal once completing a specified number of boss checks (boss_goal_count).",
-                "pick and mix: Enables multiple goals at once. Any \"count\" goal options (the 6 referenced above) which have a",
-                "              nonzero value will be included in your goal requirement.",
+                "pick and mix: Enables multiple goals at once. Any \"count\" goal options (the 6 referenced above) which have a nonzero",
+                "  value will be included in your goal requirement. All associated options for each one will need to be enabled.",
                 "tiny tiger: Goal once defeating Tiny Tiger.",
                 "dingodile: Goal once defeating Dingodile.",
                 "n. tropy: Goal once defeating N. Tropy.",
                 "n. gin: Goal once defeating N. Gin.",
                 "neo cortex: (default) Goal once defeating Neo Cortex."
             ],
-            "default": 9
+            "default": 11
         }
     },
     "user": {
@@ -98,7 +98,7 @@
         },
         "platinum_relic_checks": {
             "description": [
-                "Identical option to gold_relic_checks (see above), but for Platinum Relic checks (no items)."
+                "Identical option to gold_relic_checks (see above), but for Platinum Relic checks (also adds no items)."
             ],
             "type": "Choice",
             "values": {

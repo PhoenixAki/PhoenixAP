@@ -32,7 +32,12 @@ import logging
 ## The fill_slot_data method will be used to send data to the Manual client for later use, like deathlink.
 ########################################################################################
 
-
+# Toggles whether to do the checks and items OptionError checking during before_generate_early or before_create_items_filler.
+# Doing it in before_create_items_filler comes along with extra checking for location vs. item counts, but leads to UT failures.
+# No clue why tbh. Something to do with get_unfilled_locations. Doing the exact same OptionError checks earlier avoids it.
+# So, putting this in place to easily toggle whether I want that extra checking for dev-time testing.
+# false = release mode, testing avoids UT issues. true = dev testing, better info but has UT issues.
+debug = False
 
 # Use this function to change the valid filler items to be created to replace item links or starting items.
 # Default value is the `filler_item_name` from game.json
@@ -45,7 +50,11 @@ def before_generate_early(world: World, multiworld: MultiWorld, player: int) -> 
     This is the earliest hook called during generation, before anything else is done.
     Use it to check or modify incompatible options, or to set up variables for later use.
     """
-    # NOTE: Some OptionErrors are related to location and item counts, and are thus done below in before_create_items_filler.
+    # First, check for any OptionErrors related to checks/items. If either done here or later in before_create_items_filler.
+    # See above comment about debug for more details.
+    if not debug:
+        raise_option_error(world, multiworld.player_name[player])
+    
     # For now, check for other issues related to option permutations (all related to goaling).
     player_name = multiworld.player_name[player]
     goal_count_options = [world.options.crystal_goal_count, world.options.colored_gem_goal_count, world.options.sapphire_relic_goal_count, 
@@ -62,6 +71,9 @@ def before_generate_early(world: World, multiworld: MultiWorld, player: int) -> 
         # Next, check for goal counts set too high for some soft maximum. For example, colored_gem_goal_count has a lower max of 4 (instead of 5) if sapphire_relics is disabled.
         # Need to determine what the maximum is first. Crystal Goal never has this problem so it's not checked.
         # While doing this, also grab the associated option that's required to be on for each goal (for example, gold_relic_checks is needed to use gold_relic_goal_count).
+        if goal_count_option.display_name == "crystal_goal_count":
+            continue  # All remaining things to be checked below only apply to non-crystal goals, since crystal goal doesn't have a different true maximum and has no associated option
+        true_max, associated_option = None, None  # only here to silence PyCharm warnings below
         if goal_count_option.display_name == "colored_gem_goal_count":
             associated_option = world.options.colored_gems
             if world.options.sapphire_relics.value == 0: true_max = 4  # no Yellow Gem
@@ -71,7 +83,7 @@ def before_generate_early(world: World, multiworld: MultiWorld, player: int) -> 
             if world.options.colored_gems.value == 0: true_max = 29  # no Eggipus Rex
             else: true_max = 30
         elif goal_count_option.display_name in ["gold_relic_goal_count", "platinum_relic_goal_count"]:
-            if "goal" in goal_count_option.display_name: associated_option = world.options.gold_relic_checks
+            if "gold" in goal_count_option.display_name: associated_option = world.options.gold_relic_checks
             else: associated_option = world.options.platinum_relic_checks
             # Some logical shortcuts taken on the typing of these.
             if world.options.sapphire_relics.value == 0: true_max = 26
@@ -79,12 +91,18 @@ def before_generate_early(world: World, multiworld: MultiWorld, player: int) -> 
             else: true_max = 30
         
         # Now, time to do the check for too high of a value.
-        if world.options.goal.value == goal_index and goal_count_option.value > true_max:
-            raise OptionError(f"Crash 3 Manual player {player_name} chose \"{goal_name}\" as their goal, but set {goal_count_option.display_name} to {goal_count_option.value}, which is too high due to other option settings. Please lower {goal_count_option.display_name}  to {true_max} or lower, or change your option settings.")
+        if (world.options.goal.value == goal_index or (world.options.goal.value == 6 and goal_count_option.value > 0)) and goal_count_option.value > true_max:
+            if world.options.goal.value == 6:
+                raise OptionError(f"Crash 3 Manual player {player_name} chose \"pick and mix\" as their goal, with {goal_count_option.display_name} set to {goal_count_option.value}, which is too high due to other option settings. Please lower {goal_count_option.display_name} to {true_max} or lower, or change your option settings.")
+            else:
+                raise OptionError(f"Crash 3 Manual player {player_name} chose \"{goal_name}\" as their goal, but set {goal_count_option.display_name} to {goal_count_option.value}, which is too high due to other option settings. Please lower {goal_count_option.display_name}  to {true_max} or lower, or change your option settings.")
         
         # Next, use associated_option to make sure the goal's associated option is on.
-        if world.options.goal.value == goal_index and associated_option.value == 0:
-            raise OptionError(f"Crash 3 Manual player {player_name} chose \"{goal_name}\" as their goal, but has {associated_option.display_name} disabled. Please enable {associated_option.display_name}, or change your option settings.")
+        if (world.options.goal.value == goal_index or (world.options.goal.value == 6 and goal_count_option.value > 0)) and associated_option.value == 0:
+            if world.options.goal.value == 6:
+                raise OptionError(f"Crash 3 Manual player {player_name} chose \"pick and mix\" as their goal, with {goal_count_option.display_name} set to {goal_count_option.value}, but has {associated_option.display_name} disabled. Please enable {associated_option.display_name}, or change your option settings.")
+            else:
+                raise OptionError(f"Crash 3 Manual player {player_name} chose \"{goal_name}\" as their goal, but has {associated_option.display_name} disabled. Please enable {associated_option.display_name}, or change your option settings.")
         
 def before_create_regions(world: World, multiworld: MultiWorld, player: int):
     """
@@ -146,6 +164,9 @@ def before_create_items_starting(item_pool: list, world: World, multiworld: Mult
 def before_create_items_filler(item_pool: list, world: World, multiworld: MultiWorld, player: int) -> list:
     # An extra test to ensure that the right location and item count was created for this permutation of options.
     # This more or less emulates the exact same logic that item_and_location_stats.py uses to calculate each permutation.
+    if not debug:
+        return item_pool  # remove this whenever wanting to debug test with everything below. Leaving it active leads to 
+    
     sapphire_enabled = world.options.sapphire_relics.value == 1
     colored_enabled = world.options.colored_gems.value == 1
     clear_enabled = world.options.clear_gem_checks.value == 1
@@ -173,12 +194,12 @@ def before_create_items_filler(item_pool: list, world: World, multiworld: MultiW
         if colored_enabled: increment(counts, 30, 30)
         else: increment(counts, 29, 29)
         
-    if world.options.gold_relic_checks.value == 1:
+    if world.options.gold_relic_checks.value != 0:
         if not sapphire_enabled: increment(counts, 26, 0)
         elif sapphire_enabled and not colored_enabled: increment(counts, 29, 0)
         elif sapphire_enabled and colored_enabled: increment(counts, 30, 0)
     
-    if world.options.platinum_relic_checks.value == 1:
+    if world.options.platinum_relic_checks.value != 0:
         if not sapphire_enabled: increment(counts, 26, 0)
         elif sapphire_enabled and not colored_enabled: increment(counts, 29, 0)
         elif sapphire_enabled and colored_enabled: increment(counts, 30, 0)
@@ -192,6 +213,8 @@ def before_create_items_filler(item_pool: list, world: World, multiworld: MultiW
                         f"\nPlease report this as a bug to the developer.")
     elif counts[1] > counts[0]:  # more items than locations. About ~30% of YAML permutations fall under this
         raise_option_error(world, multiworld.player_name[player])
+    else:
+        print(f"Check and item counts are as expected ({counts[0]} checks and {counts[1]} items).")
     ####################################################################################################################
     # Use this hook to remove items from the item pool
     itemNamesToRemove: list[str] = [] # List of item names

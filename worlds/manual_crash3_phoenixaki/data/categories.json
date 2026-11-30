@@ -19,6 +19,7 @@
     },
     "Colored Gem Events": {
         "hidden": true,
+        "yaml_option": ["colored_gems"],
         "_comment": "Groups together colored gem checks for the Bug Lite gem path rule."
     },
     "Sapphire Relic Events": {
@@ -35,6 +36,10 @@
         "hidden": true,
         "yaml_option": ["platinum_relic_checks"],
         "_comment": "Groups together Platinum Relic checks for logic rules (Platinum Relic Goal)."
+    },
+    "Boss Events": {
+        "hidden": true,
+        "_comment": "Groups together Boss checks for logic rules (Boss Goal)."
     },
     "Abilities": {
         "_comment": "Item group."

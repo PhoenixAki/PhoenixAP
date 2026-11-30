@@ -102,6 +102,11 @@
             "category": ["Platinum Relic Events"]
         },
         {
+            "name": "Tiny Tiger Event",
+            "copy_location": "Tiny Tiger Defeated",
+            "category": ["Boss Events"]
+        },
+        {
             "name": "Gee Wiz Crystal Event",
             "copy_location": "Gee Wiz: Crystal",
             "category": ["Crystal Events"]
@@ -207,6 +212,11 @@
             "category": ["Platinum Relic Events"]
         },
         {
+            "name": "Dingodile Event",
+            "copy_location": "Dingodile Defeated",
+            "category": ["Boss Events"]
+        },
+        {
             "name": "Dino Might! Crystal Event",
             "copy_location": "Dino Might!: Crystal",
             "category": ["Crystal Events"]
@@ -282,7 +292,7 @@
         {
             "name": "High Time Sapphire Relic Event",
             "copy_location": "High Time: Sapphire Relic",
-            "category": ["Platinum Relic Events"]
+            "category": ["Sapphire Relic Events"]
         },
         {
             "name": "High Time Gold Relic Event",
@@ -348,6 +358,11 @@
             "name": "Double Header Platinum Relic Event",
             "copy_location": "Double Header: Platinum Relic",
             "category": ["Platinum Relic Events"]
+        },
+        {
+            "name": "N. Tropy Event",
+            "copy_location": "N. Tropy Defeated",
+            "category": ["Boss Events"]
         },
         {
             "name": "Sphynxinator Crystal Event",
@@ -455,6 +470,11 @@
             "category": ["Platinum Relic Events"]
         },
         {
+            "name": "N. Gin Event",
+            "copy_location": "N. Gin Defeated",
+            "category": ["Boss Events"]
+        },
+        {
             "name": "Gone Tomorrow Crystal Event",
             "copy_location": "Gone Tomorrow: Crystal",
             "category": ["Crystal Events"]
@@ -558,6 +578,11 @@
             "name": "Bug Lite Platinum Relic Event",
             "copy_location": "Bug Lite: Platinum Relic",
             "category": ["Platinum Relic Events"]
+        },
+        {
+            "name": "Neo Cortex Event",
+            "copy_location": "Neo Cortex Defeated",
+            "category": ["Boss Events"]
         },
         {
             "name": "Ski Crazed Sapphire Relic Event",

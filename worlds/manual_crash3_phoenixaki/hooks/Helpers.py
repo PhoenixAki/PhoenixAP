@@ -14,13 +14,19 @@ def before_is_category_enabled(multiworld: MultiWorld, player: int, category_nam
     elif category_name == "Platinum Relics":
         return get_option_value(multiworld, player, "platinum_relic_checks") in [1, 2]  # 1 = on_casual, 2 = on_speedrun
     
-    # 2) Gold Relic Events and Platinum Relic Events is basically the same thing. The categories are virtually identical,
-    #    with events only applying to, well, events. However, gold and platinum events are only ever used when determining
-    #    goal progress, so they have an additional check for if that goal is selected.
+    # 2) Gold Relic Events and Platinum Relic Events are used for goaling, either when their individual goal is selected
+    #    or when pick and mix is selected while having their goal counts be nonzero.
+    #
+    #   Boss Events is similar except the checks they're associated with are always enabled, so it's always safe to try to
+    #   copy them if the goal portion of the check succeeds.   
     if category_name == "Gold Relic Events":
-        return get_option_value(multiworld, player, "gold_relic_checks") in [1, 2] and get_option_value(multiworld, player, "goal") == 3
+        if get_option_value(multiworld, player, "gold_relic_checks") in [1, 2]:
+            return get_option_value(multiworld, player, "goal") == 3 or (get_option_value(multiworld, player, "goal") == 6 and get_option_value(multiworld, player, "gold_relic_goal_count") > 0)
     elif category_name == "Platinum Relic Events":
-        return get_option_value(multiworld, player, "platinum_relic_checks") in [1, 2] and get_option_value(multiworld, player, "goal") == 4
+        if get_option_value(multiworld, player, "platinum_relic_checks") in [1, 2]:
+            return get_option_value(multiworld, player, "goal") == 4 or (get_option_value(multiworld, player, "goal") == 6 and get_option_value(multiworld, player, "platinum_relic_goal_count") > 0)
+    elif category_name == "Boss Events":
+        return get_option_value(multiworld, player, "goal") == 5 or (get_option_value(multiworld, player, "goal") == 6 and get_option_value(multiworld, player, "boss_goal_count") > 0)
     
     return None
 
