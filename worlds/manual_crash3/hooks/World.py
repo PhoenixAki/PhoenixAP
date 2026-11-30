@@ -52,7 +52,7 @@ def before_generate_early(world: World, multiworld: MultiWorld, player: int) -> 
                             world.options.gold_relic_goal_count, world.options.platinum_relic_goal_count]
     
     for goal_index, goal_count_option in enumerate(goal_count_options):
-        goal_name = goal_count_option.display_name.replace("_", " ").rsplit(1)[0]  # for example: "crystal_goal_count" -> "crystal goal"
+        goal_name = goal_count_option.display_name.replace("_", " ").rsplit(" ", 1)[0]  # for example: "crystal_goal_count" -> "crystal goal"
         
         # First, check for goal counts set to 0 while their goal is selected. Doesn't lead to errors, but results in the seed finishing immediately in sphere 1.
         # For example, crystal_goal_count being set to 0 but having "crystal goal" as the goal.

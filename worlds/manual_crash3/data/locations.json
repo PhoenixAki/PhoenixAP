@@ -169,16 +169,12 @@
         {
             "region": "Tiny Tiger",
             "name": "Tiny Tiger Defeated",
-            "category": ["Warp 1", "Bosses"],
-            "requires": "|@Crystal Events:5| and |Crystal:5|",
-            "_comment": "Crystal requirements are here, due to a bug in manual requirement parsing which necessitates splitting up the logic."
+            "category": ["Warp 1", "Bosses"]
         },
         {
             "region": "Tiny Tiger",
             "name": "Tiny Tiger",
             "category": ["Warp 1", "Bosses"],
-            "requires": "|@Crystal Events:5| and |Crystal:5|",
-            "_comment": "Crystal requirements are here, due to a bug in manual requirement parsing which necessitates splitting up the logic.",
             "victory": true
         },
         {
@@ -328,16 +324,12 @@
         {
             "region": "Dingodile",
             "name": "Dingodile Defeated",
-            "category": ["Warp 2", "Bosses"],
-            "requires": "|@Crystal Events:10| and |Crystal:10|",
-            "_comment": "Crystal requirements are here, due to a bug in manual requirement parsing which necessitates splitting up the logic."
+            "category": ["Warp 2", "Bosses"]
         },
         {
             "region": "Dingodile",
             "name": "Dingodile",
             "category": ["Warp 2", "Bosses"],
-            "requires": "|@Crystal Events:10| and |Crystal:10|",
-            "_comment": "Crystal requirements are here, due to a bug in manual requirement parsing which necessitates splitting up the logic.",
             "victory": true
         },
         {
@@ -377,30 +369,22 @@
         {
             "region": "Eggipus Rex",
             "name": "Eggipus Rex: Clear Gem",
-            "category": ["Warp 3", "Eggipus Rex", "Clear Gems", "Eggipus Rex Bug Avoiding"],
-            "requires": "|Yellow Gem Event:1| and |Yellow Gem:1|",
-            "_comment": "Bug Avoiding category enables this only if Yellow Gem exists, due to a bug in manual requirement parsing which necessitates splitting up the logic from region rules."
+            "category": ["Warp 3", "Eggipus Rex", "Clear Gems"]
         },
         {
             "region": "Eggipus Rex",
             "name": "Eggipus Rex: Sapphire Relic",
-            "category": ["Warp 3", "Eggipus Rex", "Sapphire Relics", "Eggipus Rex Bug Avoiding"],
-            "requires": "|Yellow Gem Event:1| and |Yellow Gem:1|",
-            "_comment": "Bug Avoiding category enables this only if Yellow Gem exists, due to a bug in manual requirement parsing which necessitates splitting up the logic from region rules."
+            "category": ["Warp 3", "Eggipus Rex", "Sapphire Relics"]
         },
         {
             "region": "Eggipus Rex",
             "name": "Eggipus Rex: Gold Relic",
-            "category": ["Warp 3", "Eggipus Rex", "Gold Relics", "Eggipus Rex Bug Avoiding"],
-            "requires": "|Yellow Gem Event:1| and |Yellow Gem:1|",
-            "_comment": "Bug Avoiding category enables this only if Yellow Gem exists, due to a bug in manual requirement parsing which necessitates splitting up the logic from region rules."
+            "category": ["Warp 3", "Eggipus Rex", "Gold Relics"]
         },
         {
             "region": "Eggipus Rex",
             "name": "Eggipus Rex: Platinum Relic",
-            "category": ["Warp 3", "Eggipus Rex", "Platinum Relics", "Eggipus Rex Bug Avoiding"],
-            "requires": "|Yellow Gem Event:1| and |Yellow Gem:1|",
-            "_comment": "Bug Avoiding category enables this only if Yellow Gem exists, due to a bug in manual requirement parsing which necessitates splitting up the logic from region rules."
+            "category": ["Warp 3", "Eggipus Rex", "Platinum Relics"]
         },
         {
             "region": "Deep Trouble",
@@ -539,16 +523,12 @@
         {
             "region": "N. Tropy",
             "name": "N. Tropy Defeated",
-            "category": ["Warp 3", "Bosses"],
-            "requires": "|@Crystal Events:15| and |Crystal:15|",
-            "_comment": "Crystal requirements are here, due to a bug in manual requirement parsing which necessitates splitting up the logic."
+            "category": ["Warp 3", "Bosses"]
         },
         {
             "region": "N. Tropy",
             "name": "N. Tropy",
             "category": ["Warp 3", "Bosses"],
-            "requires": "|@Crystal Events:15| and |Crystal:15|",
-            "_comment": "Crystal requirements are here, due to a bug in manual requirement parsing which necessitates splitting up the logic.",
             "victory": true
         },
         {
@@ -703,16 +683,12 @@
         {
             "region": "N. Gin",
             "name": "N. Gin Defeated",
-            "category": ["Warp 4", "Bosses"],
-            "requires": "|@Crystal Events:20| and |Crystal:20|",
-            "_comment": "Crystal requirements are here, due to a bug in manual requirement parsing which necessitates splitting up the logic."
+            "category": ["Warp 4", "Bosses"]
         },
         {
             "region": "N. Gin",
             "name": "N. Gin",
             "category": ["Warp 4", "Bosses"],
-            "requires": "|@Crystal Events:20| and |Crystal:20|",
-            "_comment": "Crystal requirements are here, due to a bug in manual requirement parsing which necessitates splitting up the logic.",
             "victory": true
         },
         {
@@ -867,115 +843,83 @@
         {
             "region": "Neo Cortex",
             "name": "Neo Cortex Defeated",
-            "category": ["Warp 5", "Bosses"],
-            "requires": "|@Crystal Events:25| and |Crystal:25|",
-            "_comment": "Crystal requirements are here, due to a bug in manual requirement parsing which necessitates splitting up the logic."
+            "category": ["Warp 5", "Bosses"]
         },
         {
             "region": "Neo Cortex",
             "name": "Neo Cortex",
             "category": ["Warp 5", "Bosses"],
-            "requires": "|@Crystal Events:25| and |Crystal:25|",
-            "_comment": "Crystal requirements are here, due to a bug in manual requirement parsing which necessitates splitting up the logic.",
             "victory": true
         },
         {
             "region": "Ski Crazed",
             "name": "Ski Crazed: Clear Gem (Box)",
-            "category": ["Warp 6", "Ski Crazed", "Clear Gems"],
-            "requires": "|@Sapphire Relic Events:5| and |Sapphire Relic:5|",
-            "_comment": "Relic requirements are here, due to a bug in manual requirement parsing which necessitates splitting up the logic."
+            "category": ["Warp 6", "Ski Crazed", "Clear Gems"]
         },
         {
             "region": "Ski Crazed",
             "name": "Ski Crazed: Sapphire Relic",
-            "category": ["Warp 6", "Ski Crazed", "Sapphire Relics"],
-            "requires": "|@Sapphire Relic Events:5| and |Sapphire Relic:5|",
-            "_comment": "Relic requirements are here, due to a bug in manual requirement parsing which necessitates splitting up the logic."
+            "category": ["Warp 6", "Ski Crazed", "Sapphire Relics"]
         },
         {
             "region": "Ski Crazed",
             "name": "Ski Crazed: Gold Relic",
-            "category": ["Warp 6", "Ski Crazed", "Gold Relics"],
-            "requires": "|@Sapphire Relic Events:5| and |Sapphire Relic:5|",
-            "_comment": "Relic requirements are here, due to a bug in manual requirement parsing which necessitates splitting up the logic."
+            "category": ["Warp 6", "Ski Crazed", "Gold Relics"]
         },
         {
             "region": "Ski Crazed",
             "name": "Ski Crazed: Platinum Relic",
-            "category": ["Warp 6", "Ski Crazed", "Platinum Relics"],
-            "requires": "|@Sapphire Relic Events:5| and |Sapphire Relic:5|",
-            "_comment": "Relic requirements are here, due to a bug in manual requirement parsing which necessitates splitting up the logic."
+            "category": ["Warp 6", "Ski Crazed", "Platinum Relics"]
         },
         {
             "region": "Area 51?",
             "name": "Area 51?: Clear Gem (Win)",
-            "category": ["Warp 6", "Area 51?", "Clear Gems"],
-            "requires": "|@Sapphire Relic Events:15| and |Sapphire Relic:15|",
-            "_comment": "Relic requirements are here, due to a bug in manual requirement parsing which necessitates splitting up the logic."
+            "category": ["Warp 6", "Area 51?", "Clear Gems"]
         },
         {
             "region": "Area 51?",
             "name": "Area 51?: Clear Gem (Box)",
-            "category": ["Warp 6", "Area 51?", "Clear Gems"],
-            "requires": "|@Sapphire Relic Events:15| and |Sapphire Relic:15|",
-            "_comment": "Relic requirements are here, due to a bug in manual requirement parsing which necessitates splitting up the logic."
+            "category": ["Warp 6", "Area 51?", "Clear Gems"]
         },
         {
             "region": "Area 51?",
             "name": "Area 51?: Sapphire Relic",
-            "category": ["Warp 6", "Area 51?", "Sapphire Relics"],
-            "requires": "|@Sapphire Relic Events:15| and |Sapphire Relic:15|",
-            "_comment": "Relic requirements are here, due to a bug in manual requirement parsing which necessitates splitting up the logic."
+            "category": ["Warp 6", "Area 51?", "Sapphire Relics"]
         },
         {
             "region": "Area 51?",
             "name": "Area 51?: Gold Relic",
-            "category": ["Warp 6", "Area 51?", "Gold Relics"],
-            "requires": "|@Sapphire Relic Events:15| and |Sapphire Relic:15|",
-            "_comment": "Relic requirements are here, due to a bug in manual requirement parsing which necessitates splitting up the logic."
+            "category": ["Warp 6", "Area 51?", "Gold Relics"]
         },
         {
             "region": "Area 51?",
             "name": "Area 51?: Platinum Relic",
-            "category": ["Warp 6", "Area 51?", "Platinum Relics"],
-            "requires": "|@Sapphire Relic Events:15| and |Sapphire Relic:15|",
-            "_comment": "Relic requirements are here, due to a bug in manual requirement parsing which necessitates splitting up the logic."
+            "category": ["Warp 6", "Area 51?", "Platinum Relics"]
         },
         {
             "region": "Rings of Power",
             "name": "Rings of Power: Clear Gem (Win)",
-            "category": ["Warp 6", "Rings of Power", "Clear Gems"],
-            "requires": "|@Sapphire Relic Events:25| and |Sapphire Relic:25|",
-            "_comment": "Relic requirements are here, due to a bug in manual requirement parsing which necessitates splitting up the logic."
+            "category": ["Warp 6", "Rings of Power", "Clear Gems"]
         },
         {
             "region": "Rings of Power",
             "name": "Rings of Power: Clear Gem (Box)",
-            "category": ["Warp 6", "Rings of Power", "Clear Gems"],
-            "requires": "|@Sapphire Relic Events:25| and |Sapphire Relic:25|",
-            "_comment": "Relic requirements are here, due to a bug in manual requirement parsing which necessitates splitting up the logic."
+            "category": ["Warp 6", "Rings of Power", "Clear Gems"]
         },
         {
             "region": "Rings of Power",
             "name": "Rings of Power: Sapphire Relic",
-            "category": ["Warp 6", "Rings of Power", "Sapphire Relics"],
-            "requires": "|@Sapphire Relic Events:25| and |Sapphire Relic:25|",
-            "_comment": "Relic requirements are here, due to a bug in manual requirement parsing which necessitates splitting up the logic."
+            "category": ["Warp 6", "Rings of Power", "Sapphire Relics"]
         },
         {
             "region": "Rings of Power",
             "name": "Rings of Power: Gold Relic",
-            "category": ["Warp 6", "Rings of Power", "Gold Relics"],
-            "requires": "|@Sapphire Relic Events:25| and |Sapphire Relic:25|",
-            "_comment": "Relic requirements are here, due to a bug in manual requirement parsing which necessitates splitting up the logic."
+            "category": ["Warp 6", "Rings of Power", "Gold Relics"]
         },
         {
             "region": "Rings of Power",
             "name": "Rings of Power: Platinum Relic",
-            "category": ["Warp 6", "Rings of Power", "Platinum Relics"],
-            "requires": "|@Sapphire Relic Events:25| and |Sapphire Relic:25|",
-            "_comment": "Relic requirements are here, due to a bug in manual requirement parsing which necessitates splitting up the logic."
+            "category": ["Warp 6", "Rings of Power", "Platinum Relics"]
         }
     ]
 }
