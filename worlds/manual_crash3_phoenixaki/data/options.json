@@ -9,8 +9,8 @@
                 "gold relic goal: Goal once completing a specified number of Gold Relic checks (gold_relic_goal_count).",
                 "platinum relic goal: Goal once completing a specified number of Platinum relic checks (platinum_relic_goal_count).",
                 "bosses goal: Goal once completing a specified number of boss checks (boss_goal_count).",
-                "pick and mix: Enables multiple goals at once. Any \"count\" goal options (the 6 referenced above) which have a nonzero",
-                "  value will be included in your goal requirement. All associated options for each one will need to be enabled.",
+                "pick and mix: Enables multiple goals. Any \"count\" goal options (the 6 referenced above) which have a nonzero",
+                "  value will be included in your goal requirement. All associated options (such as sapphire_relics for sapphire_relic_goal_count) will need to be enabled.",
                 "tiny tiger: Goal once defeating Tiny Tiger.",
                 "dingodile: Goal once defeating Dingodile.",
                 "n. tropy: Goal once defeating N. Tropy.",
@@ -25,9 +25,9 @@
             "description": [
                 "Adds Clear Gem checks to levels. The number added varies depending on other options:",
                 "  - If colored_gems and sapphire_relics are both off: 22 Clear Gem checks.",
-                "  - If colored_gems is off but sapphire_relics is on: 29 Clear Gem checks (warp room 6 checks added).",
-                "  - If colored_gems is on but sapphire_relics is off: 28 Clear Gem checks (clear gem checks requiring colored gems, excluding Yellow, added).",
-                "  - If colored_gems and sapphire_relics are both on:  39 Clear Gem checks (all clear gem checks added)."
+                "  - If colored_gems is off but sapphire_relics is on: 29 Clear Gem checks (adds warp room 6 checks).",
+                "  - If colored_gems is on but sapphire_relics is off: 28 Clear Gem checks (adds clear gem checks requiring colored gems, excluding Yellow).",
+                "  - If colored_gems and sapphire_relics are both on:  39 Clear Gem checks (adds all clear gem checks)."
             ],
             "type": "Toggle",
             "default": false
@@ -42,7 +42,7 @@
         "warp_unlock_items": {
             "description": [
                 "Adds unlock items for warp rooms 1-5 (e.g. \"Warp Room 2 Unlock\"). You will start with 1 at random.",
-                "This features requires using an easy-to-setup emulator cheat (see https://github.com/PhoenixAki/PhoenixAP/wiki/Crash-3-Manual-2-%E2%80%90-Setup-Guide-&-FAQ).",
+                "Opening the gates early requires using an emulator cheat (see https://github.com/PhoenixAki/PhoenixAP/wiki/Crash-3-Manual-2-%E2%80%90-Setup-Guide-&-FAQ).",
                 "",
                 "If disabled, warp rooms unlock in vanilla game fashion, in multiples of 5 Crystal checks + 5 Crystal items received.",
                 "Bosses always unlock in vanilla game order, in multiples of 5 Crystal checks + 5 Crystal AP items received."
@@ -55,8 +55,8 @@
                 "Adds unlock items for each level and boss (e.g. \"Toad Village Unlock\"). You will start with 2 at random from your starting warp room.",
                 "The number added varies depending on other options:",
                 "  - If sapphire_relics is off: 31 level unlock items.",
-                "  - If sapphire_relics is on and colored_gems is off: 34 level unlock items (warp room 6 levels added).",
-                "  - If sapphire_relics and colored_gems are both on:  35 level unlock items (all levels added).",
+                "  - If sapphire_relics is on and colored_gems is off: 34 level unlock items (adds warp room 6 levels).",
+                "  - If sapphire_relics and colored_gems are both on:  35 level unlock items (adds all levels).",
                 "For levels with a second entrance (Hang'em High and Future Frenzy, via warp room 6), only 1 level unlock item exists which logically blocks/allows both entrances.",
                 "",
                 "If disabled, levels are logically accessible immediately upon having warp room access."
@@ -85,8 +85,8 @@
                 "",
                 "The number added varies depending on other options:",
                 "  - If sapphire_relics is off: 26 Gold Relic checks.",
-                "  - If sapphire_relics is on but colored_gems is off: 29 Gold Relic checks (warp room 6 levels added).",
-                "  - If sapphire_relics and colored_gems are both on:  30 Gold Relic checks (all levels added)."
+                "  - If sapphire_relics is on but colored_gems is off: 29 Gold Relic checks (adds warp room 6 levels).",
+                "  - If sapphire_relics and colored_gems are both on:  30 Gold Relic checks (adds all levels)."
             ],
             "type": "Choice",
             "values": {
