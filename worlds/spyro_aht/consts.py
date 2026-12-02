@@ -214,7 +214,7 @@ ITEM_INFO: dict[str, tuple] = {  # "Name": (id, classification)
     "Treasure from the 10th Dimension": (209, filler), "Stress Ball for Gnasty Gnorc": (210, filler), "Portable Heater for the Ice Princess": (211, filler),
     "Apartment Lease for Teena": (212, filler), "New Sneakers for Crash": (213, filler), "Green Eco for Jak": (214, filler), "Oil Change for Clank": (215, filler),
     # traps
-    "Spam Call": (220, trap), "Reverse Controls": (221, trap), "Damage Sparx": (222, trap), "Gem Tax": (223, trap), "Bounce": (224, trap),
+    "Spam Call Trap": (220, trap), "Reverse Controls Trap": (221, trap), "Damage Sparx Trap": (222, trap), "Gem Tax Trap": (223, trap), "Bounce Trap": (224, trap),
     # glitched logic item name, solely for UT support. ID None because it's an event item
     GLITCHED_LOGIC_ITEM_NAME: (999, prog)
 }

@@ -295,7 +295,7 @@ class SpyroAHTContext(SuperContext):
                         # self.slot = # of currently connected AHT player
                         item = args['item']
                         if args['receiving'] == self.slot:
-                            if item.item == consts.ITEM_INFO["Spam Call"][0] or item.item == consts.ITEM_INFO["Gem Tax"][0]: sender = "Moneybags" 
+                            if item.item == consts.ITEM_INFO["Spam Call Trap"][0] or item.item == consts.ITEM_INFO["Gem Tax Trap"][0]: sender = "Moneybags" 
                             elif item.player == self.slot: sender = "yourself"
                             else: sender = self.player_names[item.player]
                             item_name = self.item_names.lookup_in_slot(item.item, self.slot)
@@ -448,20 +448,20 @@ class SpyroAHTContext(SuperContext):
                 await self.add_breath_bomb(self.emu_client.addresses.g_NUM_WATER_AMMO_RECEIVED, item_counts["Water Bomb"], self.emu_client.addresses.WATER_BOMBS)
             elif item.item == consts.ITEM_INFO["Ice Bomb"][0]:
                 await self.add_breath_bomb(self.emu_client.addresses.g_NUM_ICE_AMMO_RECEIVED, item_counts["Ice Bomb"], self.emu_client.addresses.ICE_BOMBS)
-            elif item.item == consts.ITEM_INFO["Spam Call"][0]:
-                await self.queue_trap(self.emu_client.addresses.g_TRAP_COUNTERS, "Spam Call", item_counts["Spam Call"])
-            elif item.item == consts.ITEM_INFO["Reverse Controls"][0]:
-                await self.queue_trap(self.emu_client.addresses.g_TRAP_COUNTERS+1, "Reverse Controls", item_counts["Reverse Controls"])
-            elif item.item == consts.ITEM_INFO["Bounce"][0]:
-                await self.queue_trap(self.emu_client.addresses.g_TRAP_COUNTERS+4, "Bounce", item_counts["Bounce"])
-            elif item.item == consts.ITEM_INFO["Damage Sparx"][0]:
+            elif item.item == consts.ITEM_INFO["Spam Call Trap"][0]:
+                await self.queue_trap(self.emu_client.addresses.g_TRAP_COUNTERS, "Spam Call Trap", item_counts["Spam Call Trap"])
+            elif item.item == consts.ITEM_INFO["Reverse Controls Trap"][0]:
+                await self.queue_trap(self.emu_client.addresses.g_TRAP_COUNTERS+1, "Reverse Controls Trap", item_counts["Reverse Controls Trap"])
+            elif item.item == consts.ITEM_INFO["Bounce Trap"][0]:
+                await self.queue_trap(self.emu_client.addresses.g_TRAP_COUNTERS+4, "Bounce Trap", item_counts["Bounce Trap"])
+            elif item.item == consts.ITEM_INFO["Damage Sparx Trap"][0]:
                 total = await self.emu_client.get_item_count(self.emu_client.addresses.g_TRAP_COUNTERS + 2)
-                if total < item_counts["Damage Sparx"]:
+                if total < item_counts["Damage Sparx Trap"]:
                     await self.emu_client.set_item(self.emu_client.addresses.g_TRAP_COUNTERS + 2, total + 1)
                     await self.emu_client.damage_sparx()
-            elif item.item == consts.ITEM_INFO["Gem Tax"][0]:
+            elif item.item == consts.ITEM_INFO["Gem Tax Trap"][0]:
                 total = await self.emu_client.get_item_count(self.emu_client.addresses.g_TRAP_COUNTERS + 3)
-                if total < item_counts["Gem Tax"]:
+                if total < item_counts["Gem Tax Trap"]:
                     await self.emu_client.set_item(self.emu_client.addresses.g_TRAP_COUNTERS + 3, total + 1)
                     await self.emu_client.gem_tax()
     
