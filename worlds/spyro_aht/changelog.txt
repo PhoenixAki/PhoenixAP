@@ -1,5 +1,31 @@
 Changelog is abbreviated at times to save space. GitHub release pages always have unabbreviated changelogs.
 
+2.3.0
+- Added support for 31 "tricks" which give alternate ways of accessing out-of-logic things.
+  - Along with this, "glitched logic" is now supported on the tracker page. Things that are possible to do, but only through a trick you don't have enabled, will display as "glitched".
+- Multiple new options:
+  - item_bundles lets you bundle Dark Gems, Global Lockpicks, and Light Gems to get multiple per AP item.
+  - cannon_logic lets you lock the ability to use cannons behind a "Cannon Unlock" item. Minigames are not affected.
+  - minigame_checks replaces vanilla_minigame_rewards and lets you partially or fully disable minigames per-type.
+  - chest_keys replaces key_rings and expands your options for opening locked chests.
+  - disguise_shop_items expands your options for hiding shop item information.
+- Ton of less significant things:
+  - trap_length now lets you customize each trap's length separately.
+  - Added 11 YAML presets.
+  - Condensed min/max range options for randomized costs into a single random_costs option.
+  - Expanded "breath bombs" filler category so you can choose each bomb separately now.
+  - DeathLink can now be temporarily disabled in the client.
+  - A number of options that previously weren't randomizable now are.
+  - Options Creator is now supported again. This comes at the cost of some slightly less straightforward option settings (like entering -1 or -2 to get random values instead of "random-on" or "random-off") to allow them to be compatible with it.
+  - Map icons now correctly reflect current logic if a new save file is created for any reason mid-seed. The shop also syncs so that already-bought items will appear as bought.
+  - Shop items now properly list in ascending order on the tracker page.
+- Fixes:
+  - Fixed a VERY longstanding client bug where if a host sent multiple copies of an item via /send, only the first copy would get processed.
+  - Fixed a client memory error that would occur if connecting to an AP room that is password protected.
+    - In general, the connection process has been strengthened so that the client exits the connection attempt if there is a version mismatch of any sort, instead of only softly saying "hey don't do that pls".
+  - Fixed an extremely niche issue where if no goals are enabled and auto_corrections enables Mecha Red as a result, the client would not properly get the memo about it.
+  - Fixed the client not logging info to a .txt file. Client logging is planned to be further expanded in v2.4, whenever that occurs.
+
 2.2.2
 - Fixed an error that would occur (new to v2.2) if connecting to a room that uses a password. The underlying reason for the error relates to a quirk in how the client initializes that seems to have been there since AHT AP started, but it only became problematic due to some changes in v2.2.
 - Also, added game mod version 20.2, which has 2 small tweaks:

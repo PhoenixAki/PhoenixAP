@@ -1,7 +1,6 @@
 .idea
 .vscode
 fuzz.py
-meta.yaml
 
 # my stuff
 worlds/spyro_aht/setup/test.py
