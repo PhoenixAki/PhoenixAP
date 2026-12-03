@@ -70,7 +70,7 @@ class AutoCorrections(Choice):
 class BossGoals(OptionSet):
     """Adds a goal requirement to defeat a number of boss(es). Entering "Random" will pick a subset of not-already-chosen bosses.
     
-    Note that this + all other goals are based on AHT checks. See the wiki FAQ post for more info on how this can impact seeds.
+    Note that all AHT goals are based on checks, not items sent to you. See the wiki FAQ post for more info on how this can impact seeds.
     https://github.com/PhoenixAki/PhoenixAP/wiki/Spyro:-AHT-1-%E2%80%90-Setup-Guide-&-FAQ#i-goaled-early-what-gives 
     
     Valid Options: ["Gnasty Gnorc", "Ineptune", "Red", "Mecha-Red", "Random"]"""
@@ -286,9 +286,9 @@ class TrapItems(OptionSet):
       It is advised to disable these if using shop_randomization, as shop logic does not account for gem taxes.
     Bounce: The player character's model will bounce for trap_length seconds. Can negatively affect first-person camera aiming.
     
-    Valid options: ["Spam Call", "Reverse Controls", "Damage Sparx", "Gem Tax", "Bounce", "Random"]"""
+    Valid options: ["Spam Call Trap", "Reverse Controls Trap", "Damage Sparx Trap", "Gem Tax Trap", "Bounce Trap", "Random"]"""
     display_name = "Trap Items"
-    valid_keys = ("Spam Call", "Reverse Controls", "Damage Sparx", "Gem Tax", "Bounce", "Random")
+    valid_keys = ("Spam Call Trap", "Reverse Controls Trap", "Damage Sparx Trap", "Gem Tax Trap", "Bounce Trap", "Random")
     default = frozenset()
 
 
@@ -296,13 +296,13 @@ class TrapLength(OptionCounter):
     """Determines how long Spam Call, Reverse Controls, and Bounce run for, in seconds (up to 60).
     Set to 0 to have a random number of seconds chosen (1-60)."""
     display_name = "Trap Length"
-    valid_keys = ("Spam Call", "Reverse Controls", "Bounce")
+    valid_keys = ("Spam Call Trap", "Reverse Controls Trap", "Bounce Trap")
     min = 0
     max = 60
     default = {
-        "Spam Call": 30,
-        "Reverse Controls": 30,
-        "Bounce": 30
+        "Spam Call Trap": 30,
+        "Reverse Controls Trap": 30,
+        "Bounce Trap": 30
     }
 
 ###############START OF GAME###############

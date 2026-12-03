@@ -555,14 +555,15 @@ class SpyroAHTWorld(World):
         elif option.display_name == "Light Gems Goal" and self.options.exclude_chest_items.value in [2, 3]: lower += 15
         
         for minigame in self.options.minigame_checks.valid_keys:
-            if self.options.minigame_checks.value[minigame] == 0: lower += 4  # fully disabled
-            elif self.options.minigame_checks.value[minigame] == 1: lower += 2  # partially disabled
+            if self.options.minigame_checks.value[minigame] == 0 or (self.options.minigame_checks.value[minigame] == 1 and option.display_name == "Light Gems Goal"):
+                lower += 4  # 4 exclusions if fully disabled (regardless of option), or if partially disabled while evaluating Light Gems Goal
         
         self.log(f"{option.display_name} has {lower} total exclusions from exclude_chest_items and/or minigame_checks.", consts.LoggingLevel.HIGH)
         bad_condition = option.value > (option.range_end - lower)
         if bad_condition and self.options.auto_corrections.value >= 2:  # fix_minor
-            self.log(f"Minor Warning: {option.display_name} is set too high due to exclusions from exclude_chest_items and/or minigame_checks. Fixing by lowering {option.display_name} to {option.range_end - lower}.", consts.LoggingLevel.WARNING)
-            option.value = option.range_end - lower
+            percent = option.value / option.range_end
+            option.value = math.floor((option.range_end - lower) * percent)
+            self.log(f"Minor Warning: {option.display_name} is set too high due to exclusions from exclude_chest_items and/or minigame_checks. Fixed by lowering {option.display_name} to {option.value}.", consts.LoggingLevel.WARNING)
         elif bad_condition and self.options.auto_corrections.value == 0:  # halt
             raise OptionError(f"{option.display_name} is set too high due to exclusions from exclude_chest_items and/or minigame_checks. Fix this, or set auto_corrections to at least fix_minor.")
          
@@ -598,10 +599,9 @@ class SpyroAHTWorld(World):
                 rand_min, rand_max = rand_max, rand_min
             elif bad_condition and self.options.auto_corrections.value == 0:  # halt
                 raise OptionError(f"{cost_type} random min cost of {rand_min} is greater than {rand_max}. Fix this, or set auto_corrections to at least fix_minor.")
-            
-            if cost_type != "Boss Lair":  # boss lair costs are never capped
-                rand_min = self.check_high_costs(rand_min, cost_type + "Min")
-                rand_max = self.check_high_costs(rand_max, cost_type + "Max")
+                
+            rand_min = self.check_high_costs(rand_min, cost_type + " Min")
+            rand_max = self.check_high_costs(rand_max, cost_type + " Max")
             
             return [self.random.randint(rand_min, rand_max) for _ in range(3 if cost_type == "Gadget" else 4)]
         else:
@@ -609,6 +609,13 @@ class SpyroAHTWorld(World):
             return [0]  # this should never happen and is only here to shush Python warnings
     
     def check_high_costs(self, rand_value: int, cost_type: str):
+        bad_condition = "Boss Lair" in cost_type and rand_value > 40
+        if bad_condition and self.options.auto_corrections.value >= 2:  # fix_minor
+            self.log(f"Minor Warning: {cost_type} was set to {rand_value}, which is too high. Fixing by lowering {cost_type} to 40.", consts.LoggingLevel.WARNING)
+            return 40
+        elif bad_condition and self.options.auto_corrections.value == 0:  # halt
+            raise OptionError(f"{cost_type} was set to {rand_value}, which is too high. Fix this, or set auto_corrections to at least fix_minor.")
+        
         bad_condition = rand_value > 90 and self.options.open_world_mode.value == 0
         if bad_condition and self.options.auto_corrections.value >= 2:  # fix_minor
             self.log(f"Minor Warning: {cost_type} is capped to 90 when open world mode is disabled, as high costs are problematic. Fixing by lowering {cost_type} to 90.", consts.LoggingLevel.WARNING)

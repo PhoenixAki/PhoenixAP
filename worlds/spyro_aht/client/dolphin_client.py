@@ -66,9 +66,9 @@ class DolphinClient:
                     name = await self.trap_queue.get()
                     
                     dolphin_memory_engine.write_word(self.addresses.g_TRAP_DATA, 60 * self.trap_timers[name])
-                    if name == "Spam Call": dolphin_memory_engine.write_byte(self.addresses.g_TRAP, 1)
-                    elif name == "Reverse Controls": dolphin_memory_engine.write_byte(self.addresses.g_TRAP, 2)
-                    elif name == "Bounce": dolphin_memory_engine.write_byte(self.addresses.g_TRAP, 3)
+                    if name == "Spam Call Trap": dolphin_memory_engine.write_byte(self.addresses.g_TRAP, 1)
+                    elif name == "Reverse Controls Trap": dolphin_memory_engine.write_byte(self.addresses.g_TRAP, 2)
+                    elif name == "Bounce Trap": dolphin_memory_engine.write_byte(self.addresses.g_TRAP, 3)
                     await asyncio.sleep(self.trap_timers[name] - 5)
         except Exception:
             self.logger.info("WARNING: Error in trap queue, please report to developers", exc_info=True)
