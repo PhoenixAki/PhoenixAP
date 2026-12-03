@@ -598,10 +598,9 @@ class SpyroAHTWorld(World):
                 rand_min, rand_max = rand_max, rand_min
             elif bad_condition and self.options.auto_corrections.value == 0:  # halt
                 raise OptionError(f"{cost_type} random min cost of {rand_min} is greater than {rand_max}. Fix this, or set auto_corrections to at least fix_minor.")
-            
-            if cost_type != "Boss Lair":  # boss lair costs are never capped
-                rand_min = self.check_high_costs(rand_min, cost_type + "Min")
-                rand_max = self.check_high_costs(rand_max, cost_type + "Max")
+                
+            rand_min = self.check_high_costs(rand_min, cost_type + " Min")
+            rand_max = self.check_high_costs(rand_max, cost_type + " Max")
             
             return [self.random.randint(rand_min, rand_max) for _ in range(3 if cost_type == "Gadget" else 4)]
         else:
@@ -609,6 +608,13 @@ class SpyroAHTWorld(World):
             return [0]  # this should never happen and is only here to shush Python warnings
     
     def check_high_costs(self, rand_value: int, cost_type: str):
+        bad_condition = "Boss Lair" in cost_type and rand_value > 40
+        if bad_condition and self.options.auto_corrections.value >= 2:  # fix_minor
+            self.log(f"Minor Warning: {cost_type} was set to {rand_value}, which is too high. Fixing by lowering {cost_type} to 40.", consts.LoggingLevel.WARNING)
+            return 40
+        elif bad_condition and self.options.auto_corrections.value == 0:  # halt
+            raise OptionError(f"{cost_type} was set to {rand_value}, which is too high. Fix this, or set auto_corrections to at least fix_minor.")
+        
         bad_condition = rand_value > 90 and self.options.open_world_mode.value == 0
         if bad_condition and self.options.auto_corrections.value >= 2:  # fix_minor
             self.log(f"Minor Warning: {cost_type} is capped to 90 when open world mode is disabled, as high costs are problematic. Fixing by lowering {cost_type} to 90.", consts.LoggingLevel.WARNING)
