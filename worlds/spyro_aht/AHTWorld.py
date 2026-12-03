@@ -555,14 +555,15 @@ class SpyroAHTWorld(World):
         elif option.display_name == "Light Gems Goal" and self.options.exclude_chest_items.value in [2, 3]: lower += 15
         
         for minigame in self.options.minigame_checks.valid_keys:
-            if self.options.minigame_checks.value[minigame] == 0: lower += 4  # fully disabled
-            elif self.options.minigame_checks.value[minigame] == 1: lower += 2  # partially disabled
+            if self.options.minigame_checks.value[minigame] == 0 or (self.options.minigame_checks.value[minigame] == 1 and option.display_name == "Light Gems Goal"):
+                lower += 4  # 4 exclusions if fully disabled (regardless of option), or if partially disabled while evaluating Light Gems Goal
         
         self.log(f"{option.display_name} has {lower} total exclusions from exclude_chest_items and/or minigame_checks.", consts.LoggingLevel.HIGH)
         bad_condition = option.value > (option.range_end - lower)
         if bad_condition and self.options.auto_corrections.value >= 2:  # fix_minor
-            self.log(f"Minor Warning: {option.display_name} is set too high due to exclusions from exclude_chest_items and/or minigame_checks. Fixing by lowering {option.display_name} to {option.range_end - lower}.", consts.LoggingLevel.WARNING)
-            option.value = option.range_end - lower
+            percent = option.value / option.range_end
+            option.value = math.floor((option.range_end - lower) * percent)
+            self.log(f"Minor Warning: {option.display_name} is set too high due to exclusions from exclude_chest_items and/or minigame_checks. Fixed by lowering {option.display_name} to {option.value}.", consts.LoggingLevel.WARNING)
         elif bad_condition and self.options.auto_corrections.value == 0:  # halt
             raise OptionError(f"{option.display_name} is set too high due to exclusions from exclude_chest_items and/or minigame_checks. Fix this, or set auto_corrections to at least fix_minor.")
          
