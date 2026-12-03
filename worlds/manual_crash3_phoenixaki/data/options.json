@@ -4,6 +4,7 @@
         "goal": {
             "description": [
                 "crystal goal: Goal once sent a specified number of Crystal AP items (crystal_goal_count).",
+                "clear gem goal: Goal once sent a specified number of Clear Gem AP items (clear_gem_goal_count).",
                 "colored gem goal: Goal once sent a specified number of Colored Gem AP items (colored_gem_goal_count).",
                 "sapphire relic goal: Goal once completing a specified number of Sapphire Relic checks (sapphire_relic_goal_count).",
                 "gold relic goal: Goal once completing a specified number of Gold Relic checks (gold_relic_goal_count).",
@@ -17,7 +18,7 @@
                 "n. gin: Goal once defeating N. Gin.",
                 "neo cortex: (default) Goal once defeating Neo Cortex."
             ],
-            "default": 11
+            "default": 12
         }
     },
     "user": {
@@ -115,6 +116,17 @@
             "type": "Range",
             "range_start": 0,
             "range_end": 25,
+            "default": 0,
+            "group": "Goal Customization"
+        },
+        "clear_gem_goal_count": {
+            "description": [
+                "Controls how many Clear Gem checks you must complete to goal, if \"clear gem goal\" is selected.",
+                "Maximum value is however many Clear Gem checks are enabled."
+            ],
+            "type": "Range",
+            "range_start": 0,
+            "range_end": 39,
             "default": 0,
             "group": "Goal Customization"
         },

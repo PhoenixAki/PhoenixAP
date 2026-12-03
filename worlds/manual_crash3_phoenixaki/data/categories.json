@@ -13,6 +13,11 @@
         "yaml_option": ["clear_gem_checks"],
         "_comment": "Location group which also controls whether Clear Gem checks are made."
     },
+    "Clear Gem Events": {
+        "hidden": true,
+        "yaml_option": ["clear_gem_checks"],
+        "_comment": "Groups together clear gem checks for Clear Gem Goal."
+    },
     "Colored Gems": {
         "yaml_option": ["colored_gems"],
         "_comment": "Location group which also controls whether Colored Gem checks are made."

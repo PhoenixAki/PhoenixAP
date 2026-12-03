@@ -1,4 +1,5 @@
 import math
+import os
 
 # I had an Excel sheet I was maintaining to visually do this, but it very quickly got out of hand with too many dimensions.
 # Think of this as if creating a large grid, where N is the number of options available and the ways you can combine them.
@@ -76,6 +77,7 @@ n = int(math.pow(2, len(options)))  # 2^n permutations
 original_options_lists = []  # stores the original form of each permutation, since they might get auto_corrections adjustments. Original form is included in final output.
 yes_count, no_count, error_count = 0, 0, 0  # stored for statistics output at the end
 output_problems = False
+errored_permutations = []  # tracks which ones errored for comparison to fuzz_output later
 
 row_header = ""
 for option in options:
@@ -118,7 +120,9 @@ for row in range(n):
     
     if "YES" in output: yes_count += 1
     elif "NO" in output: no_count += 1
-    elif "ERROR" in output: error_count += 1
+    elif "ERROR" in output:
+        error_count += 1
+        errored_permutations.append(row)
 
     print(output)
 
@@ -126,3 +130,16 @@ print()
 print(f"YES: {yes_count}/{n} ({(yes_count/n)*100:.2f}%)")
 print(f"NO: {no_count}/{n} ({(no_count/n)*100:.2f}%)")
 print(f"ERROR: {error_count}/{n} ({(error_count/n)*100:.2f}%)")
+
+# Finally, try to check fuzz_output for a series of folders. When fuzzing is ran, a list of folders will be there for all that are ignored.
+# The list of ignored fuzz results should match the list of errored permutations from this script.
+try:
+    folder_names = os.listdir("C:\\Users\\Sean\\Downloads\\Archipelago Stuff\\apworlds\\PhoenixAP\\fuzz_output\\ignored\\sample")
+except FileNotFoundError:
+    exit("\nCouldn't check for fuzz results. Run the fuzz tests first, boy!")
+
+for folder in folder_names:
+    if int(folder) not in errored_permutations:
+        exit(f"\nFuzz YAML #{folder} failed but was not in errored_permutations.")
+
+print("\nFuzz test checking successful.")

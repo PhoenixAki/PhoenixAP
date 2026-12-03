@@ -32,13 +32,6 @@ import logging
 ## The fill_slot_data method will be used to send data to the Manual client for later use, like deathlink.
 ########################################################################################
 
-# Toggles whether to do the checks and items OptionError checking during before_generate_early or before_create_items_filler.
-# Doing it in before_create_items_filler comes along with extra checking for location vs. item counts, but leads to UT failures.
-# No clue why tbh. Something to do with get_unfilled_locations. Doing the exact same OptionError checks earlier avoids it.
-# So, putting this in place to easily toggle whether I want that extra checking for dev-time testing.
-# false = release mode, testing avoids UT issues. true = dev testing, better info but has UT issues.
-debug = False
-
 # Use this function to change the valid filler items to be created to replace item links or starting items.
 # Default value is the `filler_item_name` from game.json
 def hook_get_filler_item_name(world: World, multiworld: MultiWorld, player: int) -> list[str] | str | bool:
@@ -50,15 +43,10 @@ def before_generate_early(world: World, multiworld: MultiWorld, player: int) -> 
     This is the earliest hook called during generation, before anything else is done.
     Use it to check or modify incompatible options, or to set up variables for later use.
     """
-    # First, check for any OptionErrors related to checks/items. If either done here or later in before_create_items_filler.
-    # See above comment about debug for more details.
-    if not debug:
-        raise_option_error(world, multiworld.player_name[player])
-    
-    # For now, check for other issues related to option permutations (all related to goaling).
+    # Check for issues related to option permutations (all related to goaling).
     player_name = multiworld.player_name[player]
-    goal_count_options = [world.options.crystal_goal_count, world.options.colored_gem_goal_count, world.options.sapphire_relic_goal_count, 
-                            world.options.gold_relic_goal_count, world.options.platinum_relic_goal_count]
+    goal_count_options = [world.options.crystal_goal_count, world.options.clear_gem_goal_count, world.options.colored_gem_goal_count, 
+                          world.options.sapphire_relic_goal_count, world.options.gold_relic_goal_count, world.options.platinum_relic_goal_count]
     
     for goal_index, goal_count_option in enumerate(goal_count_options):
         goal_name = goal_count_option.display_name.replace("_", " ").rsplit(" ", 1)[0]  # for example: "crystal_goal_count" -> "crystal goal"
@@ -73,7 +61,14 @@ def before_generate_early(world: World, multiworld: MultiWorld, player: int) -> 
         # While doing this, also grab the associated option that's required to be on for each goal (for example, gold_relic_checks is needed to use gold_relic_goal_count).
         if goal_count_option.display_name == "crystal_goal_count":
             continue  # All remaining things to be checked below only apply to non-crystal goals, since crystal goal doesn't have a different true maximum and has no associated option
+        
         true_max, associated_option = None, None  # only here to silence PyCharm warnings below
+        if goal_count_option.display_name == "clear_gem_goal_count":
+            associated_option = world.options.clear_gem_checks
+            if world.options.colored_gems.value == 0 and world.options.sapphire_relics.value == 0: true_max = 22
+            elif world.options.colored_gems.value == 0 and world.options.sapphire_relics.value == 1: true_max = 29
+            elif world.options.colored_gems.value == 1 and world.options.sapphire_relics.value == 0: true_max = 28
+            elif world.options.colored_gems.value == 1 and world.options.sapphire_relics.value == 1: true_max = 39
         if goal_count_option.display_name == "colored_gem_goal_count":
             associated_option = world.options.colored_gems
             if world.options.sapphire_relics.value == 0: true_max = 4  # no Yellow Gem
@@ -91,15 +86,15 @@ def before_generate_early(world: World, multiworld: MultiWorld, player: int) -> 
             else: true_max = 30
         
         # Now, time to do the check for too high of a value.
-        if (world.options.goal.value == goal_index or (world.options.goal.value == 6 and goal_count_option.value > 0)) and goal_count_option.value > true_max:
-            if world.options.goal.value == 6:
+        if (world.options.goal.value == goal_index or (world.options.goal.value == 7 and goal_count_option.value > 0)) and goal_count_option.value > true_max:
+            if world.options.goal.value == 7:
                 raise OptionError(f"Crash 3 Manual player {player_name} chose \"pick and mix\" as their goal, with {goal_count_option.display_name} set to {goal_count_option.value}, which is too high due to other option settings. Please lower {goal_count_option.display_name} to {true_max} or lower, or change your option settings.")
             else:
                 raise OptionError(f"Crash 3 Manual player {player_name} chose \"{goal_name}\" as their goal, but set {goal_count_option.display_name} to {goal_count_option.value}, which is too high due to other option settings. Please lower {goal_count_option.display_name}  to {true_max} or lower, or change your option settings.")
         
         # Next, use associated_option to make sure the goal's associated option is on.
-        if (world.options.goal.value == goal_index or (world.options.goal.value == 6 and goal_count_option.value > 0)) and associated_option.value == 0:
-            if world.options.goal.value == 6:
+        if (world.options.goal.value == goal_index or (world.options.goal.value == 7 and goal_count_option.value > 0)) and associated_option.value == 0:
+            if world.options.goal.value == 7:
                 raise OptionError(f"Crash 3 Manual player {player_name} chose \"pick and mix\" as their goal, with {goal_count_option.display_name} set to {goal_count_option.value}, but has {associated_option.display_name} disabled. Please enable {associated_option.display_name}, or change your option settings.")
             else:
                 raise OptionError(f"Crash 3 Manual player {player_name} chose \"{goal_name}\" as their goal, but has {associated_option.display_name} disabled. Please enable {associated_option.display_name}, or change your option settings.")
@@ -162,59 +157,63 @@ def before_create_items_starting(item_pool: list, world: World, multiworld: Mult
 # TODO: Crash code here
 # The item pool after starting items are processed but before filler is added, in case you want to see the raw item pool at that stage
 def before_create_items_filler(item_pool: list, world: World, multiworld: MultiWorld, player: int) -> list:
-    # An extra test to ensure that the right location and item count was created for this permutation of options.
-    # This more or less emulates the exact same logic that item_and_location_stats.py uses to calculate each permutation.
-    if not debug:
-        return item_pool  # remove this whenever wanting to debug test with everything below. Leaving it active leads to 
-    
-    sapphire_enabled = world.options.sapphire_relics.value == 1
-    colored_enabled = world.options.colored_gems.value == 1
-    clear_enabled = world.options.clear_gem_checks.value == 1
-    
-    counts = [30, 30]
-    if clear_enabled:
-        if not colored_enabled and not sapphire_enabled: increment(counts, 22, 0)
-        elif not colored_enabled and sapphire_enabled: increment(counts, 29, 0)
-        elif colored_enabled and not sapphire_enabled: increment(counts, 28, 0)
-        else: increment(counts, 39, 0)
-        
-    if colored_enabled:
-        if not sapphire_enabled: increment(counts, 4, 4)
-        else: increment(counts, 5, 5)
-        
-    if world.options.warp_unlock_items.value == 1:
-        increment(counts, 0, 4)
-
-    if world.options.level_unlock_items.value == 1:
-        if not sapphire_enabled: increment(counts, 0, 29)
-        elif sapphire_enabled and not colored_enabled: increment(counts, 0, 32)
-        elif sapphire_enabled and colored_enabled: increment(counts, 0, 33)
-
-    if sapphire_enabled:
-        if colored_enabled: increment(counts, 30, 30)
-        else: increment(counts, 29, 29)
-        
-    if world.options.gold_relic_checks.value != 0:
-        if not sapphire_enabled: increment(counts, 26, 0)
-        elif sapphire_enabled and not colored_enabled: increment(counts, 29, 0)
-        elif sapphire_enabled and colored_enabled: increment(counts, 30, 0)
-    
-    if world.options.platinum_relic_checks.value != 0:
-        if not sapphire_enabled: increment(counts, 26, 0)
-        elif sapphire_enabled and not colored_enabled: increment(counts, 29, 0)
-        elif sapphire_enabled and colored_enabled: increment(counts, 30, 0)
-        
+    # Identify most problematic YAML permutations by checking if there's too many items.
     unfilled = multiworld.get_unfilled_locations(player)
+    if len(item_pool) > len(unfilled):
+        raise OptionError(f"Crash 3 Manual player {multiworld.player_name[player]} doesn't have enough checks(s) enabled to place all enabled item(s).\n"
+                          f"There are {len(unfilled)} check(s) and {len(item_pool)} item(s).\n"
+                          f"Please add at least {len(item_pool) - len(unfilled)} item(s) or enable {len(item_pool) - len(unfilled)} more check(s).")
     
-    if counts[0] != len(unfilled) or counts[1] != len(item_pool):
-        raise Exception(f"An incorrect number of checks or items was created for this seed."
-                        f"\nExpected {counts[0]} checks and got {len(unfilled)}."
-                        f"\nExpected {counts[1]} items and got {len(item_pool)}."
-                        f"\nPlease report this as a bug to the developer.")
-    elif counts[1] > counts[0]:  # more items than locations. About ~30% of YAML permutations fall under this
-        raise_option_error(world, multiworld.player_name[player])
-    else:
-        print(f"Check and item counts are as expected ({counts[0]} checks and {counts[1]} items).")
+    ####################################################################################################################
+    # Keeping this here for history's sake. Was used to verify item and location counts earlier in development.
+    # sapphire_enabled = world.options.sapphire_relics.value == 1
+    # colored_enabled = world.options.colored_gems.value == 1
+    # clear_enabled = world.options.clear_gem_checks.value == 1
+    # 
+    # counts = [30, 30]
+    # if clear_enabled:
+    #     if not colored_enabled and not sapphire_enabled: increment(counts, 22, 0)
+    #     elif not colored_enabled and sapphire_enabled: increment(counts, 29, 0)
+    #     elif colored_enabled and not sapphire_enabled: increment(counts, 28, 0)
+    #     else: increment(counts, 39, 0)
+    #     
+    # if colored_enabled:
+    #     if not sapphire_enabled: increment(counts, 4, 4)
+    #     else: increment(counts, 5, 5)
+    #     
+    # if world.options.warp_unlock_items.value == 1:
+    #     increment(counts, 0, 4)
+    # 
+    # if world.options.level_unlock_items.value == 1:
+    #     if not sapphire_enabled: increment(counts, 0, 29)
+    #     elif sapphire_enabled and not colored_enabled: increment(counts, 0, 32)
+    #     elif sapphire_enabled and colored_enabled: increment(counts, 0, 33)
+    # 
+    # if sapphire_enabled:
+    #     if colored_enabled: increment(counts, 30, 30)
+    #     else: increment(counts, 29, 29)
+    #     
+    # if world.options.gold_relic_checks.value != 0:
+    #     if not sapphire_enabled: increment(counts, 26, 0)
+    #     elif sapphire_enabled and not colored_enabled: increment(counts, 29, 0)
+    #     elif sapphire_enabled and colored_enabled: increment(counts, 30, 0)
+    # 
+    # if world.options.platinum_relic_checks.value != 0:
+    #     if not sapphire_enabled: increment(counts, 26, 0)
+    #     elif sapphire_enabled and not colored_enabled: increment(counts, 29, 0)
+    #     elif sapphire_enabled and colored_enabled: increment(counts, 30, 0)
+    #     
+    # unfilled = multiworld.get_unfilled_locations(player)
+    # 
+    # if counts[0] != len(unfilled) or counts[1] != len(item_pool):
+    #     raise Exception(f"An incorrect number of checks or items was created for this seed."
+    #                     f"\nExpected {counts[0]} checks and got {len(unfilled)}."
+    #                     f"\nExpected {counts[1]} items and got {len(item_pool)}."
+    #                     f"\nPlease report this as a bug to the developer.")
+    # elif counts[1] > counts[0]:  # more items than locations. About ~30% of YAML permutations fall under this
+    #     raise_option_error(world, multiworld.player_name[player])
+    # else:
+    #     print(f"Check and item counts are as expected ({counts[0]} checks and {counts[1]} items).")
     ####################################################################################################################
     # Use this hook to remove items from the item pool
     itemNamesToRemove: list[str] = [] # List of item names
@@ -242,24 +241,25 @@ def increment(counts: list, val_1: int, val_2: int):
     counts[0] += val_1
     counts[1] += val_2
 
-def raise_option_error(world: World, player_name: str):
-    # 1) level_unlock_items adds 29/32/33 items. Most of the time, this requires at least 2 of [clear_gem_checks, gold_relic_checks, platinum_relic_checks] to be enabled.
-    if world.options.level_unlock_items.value == 1:
-        enabled_count = sum([world.options.clear_gem_checks.value, world.options.gold_relic_checks.value != 0, world.options.platinum_relic_checks.value != 0])
-        # Sub-case: if sapphire_relics and colored_gems are enabled, then only clear_gem_checks is needed, since clear_gem_checks adds 39 checks in that case, which is enough.
-        if enabled_count == 0 and world.options.sapphire_relics.value == 1 and world.options.colored_gems.value == 1:
-            raise OptionError(f"Crash 3 Manual player {player_name} doesn't have enough checks enabled to use level_unlock_items.\n"
-                              f"For this YAML, enabling clear_gem_checks should be enough.\n"
-                              f"If you want to keep clear_gem_checks off, you can enable both gold_relic_checks and platinum_relic_checks instead.")
-        elif enabled_count < 2:
-            raise OptionError(f"Crash 3 Manual player {player_name} doesn't have enough checks enabled to use level_unlock_items.\n"
-                              f"For this YAML, you'll need to enable at least 2 of clear_gem_checks, gold_relic_checks, or platinum_relic_checks.")
-        
-    # 2) warp_unlock_items requires at least 1 of [clear_gem_checks, gold_relic_checks, platinum_relic_checks] to be enabled.
-    enabled_count = sum([world.options.clear_gem_checks.value, world.options.gold_relic_checks.value != 0, world.options.platinum_relic_checks.value != 0])
-    if world.options.warp_unlock_items.value == 1 and enabled_count == 0:
-        raise OptionError(f"Crash 3 Manual player {player_name} doesn't have enough checks enabled to use warp_unlock_items.\n"
-                          f"For this YAML, Please enable at least 1 of clear_gem_checks, gold_relic_checks, or platinum_relic_checks.")
+# TODO: Crash code here. Currently isn't used, but keeping it here for history's sake.
+# def raise_option_error(world: World, player_name: str):
+#     # 1) level_unlock_items adds 29/32/33 items. Most of the time, this requires at least 2 of [clear_gem_checks, gold_relic_checks, platinum_relic_checks] to be enabled.
+#     if world.options.level_unlock_items.value == 1:
+#         enabled_count = sum([world.options.clear_gem_checks.value, world.options.gold_relic_checks.value != 0, world.options.platinum_relic_checks.value != 0])
+#         # Sub-case: if sapphire_relics and colored_gems are enabled, then only clear_gem_checks is needed, since clear_gem_checks adds 39 checks in that case, which is enough.
+#         if enabled_count == 0 and world.options.sapphire_relics.value == 1 and world.options.colored_gems.value == 1:
+#             raise OptionError(f"Crash 3 Manual player {player_name} doesn't have enough checks enabled to use level_unlock_items.\n"
+#                               f"For this YAML, enabling clear_gem_checks should be enough.\n"
+#                               f"If you want to keep clear_gem_checks off, you can enable both gold_relic_checks and platinum_relic_checks instead.")
+#         elif enabled_count < 2:
+#             raise OptionError(f"Crash 3 Manual player {player_name} doesn't have enough checks enabled to use level_unlock_items.\n"
+#                               f"For this YAML, you'll need to enable at least 2 of clear_gem_checks, gold_relic_checks, or platinum_relic_checks.")
+#         
+#     # 2) warp_unlock_items requires at least 1 of [clear_gem_checks, gold_relic_checks, platinum_relic_checks] to be enabled.
+#     enabled_count = sum([world.options.clear_gem_checks.value, world.options.gold_relic_checks.value != 0, world.options.platinum_relic_checks.value != 0])
+#     if world.options.warp_unlock_items.value == 1 and enabled_count == 0:
+#         raise OptionError(f"Crash 3 Manual player {player_name} doesn't have enough checks enabled to use warp_unlock_items.\n"
+#                           f"For this YAML, Please enable at least 1 of clear_gem_checks, gold_relic_checks, or platinum_relic_checks.")
 
 # The complete item pool prior to being set for generation is provided here, in case you want to make changes to it
 def after_create_items(item_pool: list, world: World, multiworld: MultiWorld, player: int) -> list:

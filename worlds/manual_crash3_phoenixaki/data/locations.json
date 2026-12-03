@@ -9,6 +9,12 @@
         },
         {
             "region": "Goals",
+            "name": "Clear Gem Goal",
+            "victory": true,
+            "requires": "{OptionCount(@Clear Gem Events, clear_gem_goal_count)}"
+        },
+        {
+            "region": "Goals",
             "name": "Colored Gem Goal",
             "victory": true,
             "requires": "{OptionCount(@Colored Gems, colored_gem_goal_count)}"
