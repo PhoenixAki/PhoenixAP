@@ -3,6 +3,9 @@ import math
 options = ["clear_gems", "colored_gems", "warp_unlocks", "level_unlocks", "sapphire_relics", "gold_relics", "platinum_relics"]
 n = int(math.pow(2, len(options)))  # 2^n permutations
 
+testing_for_running_shoes = True  # associated with item and location stats. Keep them same (both True or both False)
+relic_value = "on_casual" if testing_for_running_shoes else "on_speedrun"
+
 for permutation_num in range(n):
     permutation = f"{permutation_num:0{len(options)}b}"
     options_list = [int(num) for num in list(permutation)]
@@ -25,8 +28,8 @@ Manual_Crash 3_PhoenixAki:
   warp_unlock_items: {'true' if options_list[2] == 1 else 'false'}
   level_unlock_items: {'true' if options_list[3] == 1 else 'false'}
   sapphire_relics: {'true' if options_list[4] == 1 else 'false'}
-  gold_relic_checks: {'on_casual' if options_list[5] == 1 else 'off'}
-  platinum_relic_checks: {'on_casual' if options_list[6] == 1 else 'off'}
+  gold_relic_checks: {relic_value if options_list[5] == 1 else 'off'}
+  platinum_relic_checks: {relic_value if options_list[6] == 1 else 'off'}
   crystal_goal_count: 0
   colored_gem_goal_count: 0
   sapphire_relic_goal_count: 0

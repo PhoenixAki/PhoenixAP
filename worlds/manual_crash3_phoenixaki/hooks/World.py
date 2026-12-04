@@ -132,9 +132,9 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
 #       will create 5 items that are the "useful trap" class
 # {"Item Name": {ItemClassification.useful: 5}} <- You can also use the classification directly
 def before_create_items_all(item_config: dict[str, int|dict], world: World, multiworld: MultiWorld, player: int) -> dict[str, int|dict]:
-    # Running Shoes defaults to being progression, but is safe to downgrade to useful (like the other abilities) if no relic checks require it.
+    # Running Shoes defaults to being created, but should not be created if no relic checks require it.
     if world.options.gold_relic_checks.value != 1 and world.options.platinum_relic_checks.value != 1:
-        item_config["Running Shoes"] = {"useful": 1}
+        item_config["Running Shoes"] = 0
     
     # Only 29 Sapphire Relics should be made if colored_gems is disabled, due to Eggipus Rex requiring Yellow Gem.
     if world.options.sapphire_relics.value == 1 and world.options.colored_gems.value == 0:

@@ -46,8 +46,9 @@
         "hidden": true,
         "_comment": "Groups together Boss checks for logic rules (Boss Goal)."
     },
-    "Abilities": {
-        "_comment": "Item group."
+    "Running Shoes": {
+        "hidden": true,
+        "_comment": "Decides whether to make the Running Shoes item. Logic is handled in hooks since it involves multiple options."
     },
     "Sapphire Relics": {
         "hidden": true,

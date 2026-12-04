@@ -40,10 +40,16 @@ def get_amounts() -> tuple[list[list], list]:
             if not sapphire_enabled: counts.append([26, 0])
             elif sapphire_enabled and not colored_enabled: counts.append([29, 0])
             elif sapphire_enabled and colored_enabled: counts.append([30, 0])
+
+    if testing_for_running_shoes and options_list[options.index("gold_relics")] == 1:
+        counts[-2][1] += 1 # adds Running Shoes to gold relic item count
+    elif testing_for_running_shoes and options_list[options.index("platinum_relics")] == 1:
+        counts[-1][1] += 1  # adds Running Shoes to platinum relic item count
     
+        
     row_total = [sum([count[0] for count in counts]), sum([count[1] for count in counts])]
-    row_total[0] += 30
-    row_total[1] += 30
+    row_total[0] += 30  # checks: always 25 crystal + 5 bosses
+    row_total[1] += 25  # items: always 25 crystals. May or may not be anything else (no abilities currently, and only sometimes Running Shoes)
     return counts, row_total
 
 def find_problem() -> tuple[bool, int]:
@@ -78,6 +84,7 @@ original_options_lists = []  # stores the original form of each permutation, sin
 yes_count, no_count, error_count = 0, 0, 0  # stored for statistics output at the end
 output_problems = False
 errored_permutations = []  # tracks which ones errored for comparison to fuzz_output later
+testing_for_running_shoes = True  # toggles whether to add Running Shoes when gold or plat relics are turned on
 
 row_header = ""
 for option in options:

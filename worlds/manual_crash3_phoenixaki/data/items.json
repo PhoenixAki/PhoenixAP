@@ -44,35 +44,11 @@
             "_comment": "Count is reduced to 29 if no colored gems."
         },
         {
-            "name": "Super Body Slam",
-            "category": ["Abilities"],
-            "useful": true,
-            "count": 1
-        },
-        {
-            "name": "Double Jump",
-            "category": ["Abilities"],
-            "useful": true,
-            "count": 1
-        },
-        {
-            "name": "Tornado Spin",
-            "category": ["Abilities"],
-            "useful": true,
-            "count": 1
-        },
-        {
-            "name": "Fruit Bazooka",
-            "category": ["Abilities"],
-            "useful": true,
-            "count": 1
-        },
-        {
             "name": "Running Shoes",
-            "category": ["Abilities"],
+            "category": ["Running Shoes"],
             "progression": true,
             "count": 1,
-            "_comment": "Becomes \"useful\" instead if gold_relic_checks and platinum_relic_checks are both not set to on_casual."
+            "_comment": "Only exists if gold or platinum relics are set to casual logic."
         },
         {
             "name": "Warp Room 1 Unlock",
