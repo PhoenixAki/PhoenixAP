@@ -8,7 +8,7 @@
     "unused_goals_are_locations": false,
     "starting_items": [
         {
-            "item_categories": ["Warp Room Unlocks"],
+            "item_categories": ["Warp Room Unlock Items"],
             "random": 1,
             "yaml_option": ["warp_unlock_items"],
             "_comment": "Always give 1 random warp room unlock if warp_unlock_items is enabled."

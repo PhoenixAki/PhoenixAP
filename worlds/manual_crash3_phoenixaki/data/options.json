@@ -59,6 +59,7 @@
                 "  - If sapphire_relics is on and colored_gems is off: 34 level unlock items (adds warp room 6 levels).",
                 "  - If sapphire_relics and colored_gems are both on:  35 level unlock items (adds all levels).",
                 "For levels with a second entrance (Hang'em High and Future Frenzy, via warp room 6), only 1 level unlock item exists which logically blocks/allows both entrances.",
+                "Enabling this without enough checks enabled can result in a higher rate of generation failure.",
                 "",
                 "If disabled, levels are logically accessible immediately upon having warp room access."
             ],
@@ -95,7 +96,7 @@
                 "on_casual": 1,
                 "on_speedrun": 2
             },
-            "default": false
+            "default": 0
         },
         "platinum_relic_checks": {
             "description": [
@@ -107,7 +108,7 @@
                 "on_casual": 1,
                 "on_speedrun": 2
             },
-            "default": false
+            "default": 0
         },
         "crystal_goal_count": {
             "description": [

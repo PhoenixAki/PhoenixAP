@@ -1,5 +1,11 @@
 {
     "$schema": "https://raw.githubusercontent.com/ManualForArchipelago/Manual/main/schemas/Manual.categories.schema.json",
+    "Goal Checks": {
+        "_comment": "Location group for goal checks."
+    },
+    "Collectibles": {
+        "_comment": "Item group for otherwise-uncategorized things."
+    },
     "Crystals": {
         "hidden": true,
         "_comment": "Location group."
@@ -19,8 +25,12 @@
         "_comment": "Groups together clear gem checks for Clear Gem Goal."
     },
     "Colored Gems": {
+        "hidden": true,
         "yaml_option": ["colored_gems"],
-        "_comment": "Location group which also controls whether Colored Gem checks are made."
+        "_comment": "Controls whether Colored Gem checks are made."
+    },
+    "Colored Gem Items": {
+        "_comment": "Item group."
     },
     "Colored Gem Events": {
         "hidden": true,
@@ -65,7 +75,7 @@
         "yaml_option": ["platinum_relic_checks"],
         "_comment": "Location group which also controls whether Platinum Relic locations are made (via overridden before_is_category_enabled in hooks/Helpers.py)."
     },
-    "Warp Room Unlocks": {
+    "Warp Room Unlock Items": {
         "yaml_option": ["warp_unlock_items"],
         "_comment": "Item group which also controls whether warp room unlocks are made."
     },
@@ -94,105 +104,121 @@
         "yaml_option": ["sapphire_relics"],
         "_comment": "Location group which also controls whether warp room 6 locations are made."
     },
-    "Bosses": {
+    "Boss Checks": {
         "_comment": "Location group."
     },
-    "Level Unlocks": {
+    "Level Unlock Items": {
         "yaml_option": ["level_unlock_items"],
         "_comment": "Item group."
     },
-    "Toad Village": {
+    "Toad Village Checks": {
         "_comment": "Location group."
     },
-    "Under Pressure": {
+    "Under Pressure Checks": {
         "_comment": "Location group."
     },
-    "Orient Express": {
+    "Orient Express Checks": {
         "_comment": "Location group."
     },
-    "Bone Yard": {
+    "Bone Yard Checks": {
         "_comment": "Location group."
     },
-    "Makin' Waves": {
+    "Makin' Waves Checks": {
         "_comment": "Location group."
     },
-    "Gee Wiz": {
+    "Gee Wiz Checks": {
         "_comment": "Location group."
     },
-    "Hang'em High": {
+    "Hang'em High Checks": {
         "_comment": "Location group."
     },
-    "Hog Ride": {
+    "Hog Ride Checks": {
         "_comment": "Location group."
     },
-    "Tomb Time": {
+    "Tomb Time Checks": {
         "_comment": "Location group."
     },
-    "Midnight Run": {
+    "Midnight Run Checks": {
         "_comment": "Location group."
     },
-    "Dino Might!": {
+    "Dino Might! Checks": {
         "_comment": "Location group."
     },
     "Eggipus Rex": {
+        "hidden": true,
         "yaml_option": ["sapphire_relics", "colored_gems"],
-        "_comment": "Location group which also controls whether Eggipus Rex locations are made. Need warp room 6 + Yellow Gem."
+        "_comment": "Controls whether Eggipus Rex locations are made. Need warp room 6 + Yellow Gem. Hidden because this ends up appearing in the item group section too if so."
     },
-    "Deep Trouble": {
+    "Eggipus Rex Checks": {
+        "_comment": "Location group"
+    },
+    "Deep Trouble Checks": {
         "_comment": "Location group."
     },
-    "High Time": {
+    "High Time Checks": {
         "_comment": "Location group."
     },
-    "Road Crash": {
+    "Road Crash Checks": {
         "_comment": "Location group."
     },
-    "Hot Coco": {
+    "Hot Coco Checks": {
         "_comment": "Location group."
     },
-    "Double Header": {
+    "Double Header Checks": {
         "_comment": "Location group."
     },
-    "Sphynxinator": {
+    "Sphynxinator Checks": {
         "_comment": "Location group."
     },
-    "Bye Bye Blimps": {
+    "Bye Bye Blimps Checks": {
         "_comment": "Location group."
     },
-    "Tell No Tales": {
+    "Tell No Tales Checks": {
         "_comment": "Location group."
     },
-    "Future Frenzy": {
+    "Future Frenzy Checks": {
         "_comment": "Location group."
     },
-    "Tomb Wader": {
+    "Tomb Wader Checks": {
         "_comment": "Location group."
     },
-    "Gone Tomorrow": {
+    "Gone Tomorrow Checks": {
         "_comment": "Location group."
     },
-    "Orange Asphalt": {
+    "Orange Asphalt Checks": {
         "_comment": "Location group."
     },
-    "Flaming Passion": {
+    "Flaming Passion Checks": {
         "_comment": "Location group."
     },
-    "Mad Bombers": {
+    "Mad Bombers Checks": {
         "_comment": "Location group."
     },
-    "Bug Lite": {
+    "Bug Lite Checks": {
         "_comment": "Location group."
     },
     "Ski Crazed": {
+        "hidden": true,
         "yaml_option": ["sapphire_relics"],
         "_comment": "Location group which also controls whether Ski Crazed locations are made."
     },
+    "Ski Crazed Checks": {
+        "_comment": "Location group."
+    },
     "Area 51?": {
+        "hidden": true,
         "yaml_option": ["sapphire_relics"],
         "_comment": "Location group which also controls whether Area 51? locations are made."
     },
+    "Area 51? Checks": {
+        "_comment": "Location group."
+    },
     "Rings of Power": {
+        "hidden": true,
         "yaml_option": ["sapphire_relics"],
         "_comment": "Location group which also controls whether Rings of Power locations are made."
+    },
+    "Rings of Power Checks": {
+        "_comment": "Location group."
     }
 }

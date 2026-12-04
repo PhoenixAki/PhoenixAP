@@ -43,8 +43,14 @@ def before_generate_early(world: World, multiworld: MultiWorld, player: int) -> 
     This is the earliest hook called during generation, before anything else is done.
     Use it to check or modify incompatible options, or to set up variables for later use.
     """
-    # Check for issues related to option permutations (all related to goaling).
     player_name = multiworld.player_name[player]
+    # Check for issues related to option permutations (mostly related to goaling).
+    # First is a restrictive start situation. When level unlock items are on but only 1 type of relic/gem is enabled, it's difficult for the generator to build a path sometimes.
+    enabled_count = sum([world.options.clear_gem_checks.value, world.options.gold_relic_checks.value, world.options.platinum_relic_checks.value])
+    if world.options.level_unlock_items.value == 1 and enabled_count < 2:
+        raise OptionError(f"Crash 3 Manual player {player_name} tried to generate with a YAML that is known to lead to restrictive starts. As a preventative measure, please enable more checks.")
+    
+    # Next, a ton of things need to be checked for each type of goal.
     goal_count_options = [world.options.crystal_goal_count, world.options.clear_gem_goal_count, world.options.colored_gem_goal_count, 
                           world.options.sapphire_relic_goal_count, world.options.gold_relic_goal_count, world.options.platinum_relic_goal_count]
     

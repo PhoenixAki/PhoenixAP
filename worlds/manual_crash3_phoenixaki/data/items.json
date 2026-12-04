@@ -2,291 +2,297 @@
     "$schema": "https://raw.githubusercontent.com/ManualForArchipelago/Manual/main/schemas/Manual.items.schema.json",
     "data": [
         {
+            "name": "Wumpa Fruit",
+            "category": ["Filler"],
+            "filler": true
+        },
+        {
             "name": "Crystal",
+            "category": ["Collectibles"],
             "progression": true,
             "count": 25
         },
         {
             "name": "Blue Gem",
-            "category": ["Colored Gems"],
+            "category": ["Colored Gems", "Colored Gem Items"],
             "progression": true,
             "count": 1
         },
         {
             "name": "Yellow Gem",
-            "category": ["Colored Gems", "Sapphire Relics"],
+            "category": ["Colored Gems", "Sapphire Relics", "Colored Gem Items"],
             "progression": true,
             "count": 1
         },
         {
             "name": "Red Gem",
-            "category": ["Colored Gems"],
+            "category": ["Colored Gems", "Colored Gem Items"],
             "progression": true,
             "count": 1
         },
         {
             "name": "Green Gem",
-            "category": ["Colored Gems"],
+            "category": ["Colored Gems", "Colored Gem Items"],
             "progression": true,
             "count": 1
         },
         {
             "name": "Purple Gem",
-            "category": ["Colored Gems"],
+            "category": ["Colored Gems", "Colored Gem Items"],
             "progression": true,
             "count": 1
         },
         {
             "name": "Sapphire Relic",
-            "category": ["Sapphire Relics"],
+            "category": ["Sapphire Relics", "Collectibles"],
             "progression": true,
             "count": 30,
             "_comment": "Count is reduced to 29 if no colored gems."
         },
         {
             "name": "Running Shoes",
-            "category": ["Running Shoes"],
+            "category": ["Running Shoes", "Collectibles"],
             "progression": true,
             "count": 1,
             "_comment": "Only exists if gold or platinum relics are set to casual logic."
         },
         {
             "name": "Warp Room 1 Unlock",
-            "category": ["Warp Room Unlocks"],
+            "category": ["Warp Room Unlock Items"],
             "progression": true,
             "count": 1
         },
         {
             "name": "Warp Room 2 Unlock",
-            "category": ["Warp Room Unlocks"],
+            "category": ["Warp Room Unlock Items"],
             "progression": true,
             "count": 1
         },
         {
             "name": "Warp Room 3 Unlock",
-            "category": ["Warp Room Unlocks"],
+            "category": ["Warp Room Unlock Items"],
             "progression": true,
             "count": 1
         },
         {
             "name": "Warp Room 4 Unlock",
-            "category": ["Warp Room Unlocks"],
+            "category": ["Warp Room Unlock Items"],
             "progression": true,
             "count": 1
         },
         {
             "name": "Warp Room 5 Unlock",
-            "category": ["Warp Room Unlocks"],
+            "category": ["Warp Room Unlock Items"],
             "progression": true,
             "count": 1
         },
         {
             "name": "Toad Village Unlock",
-            "category": ["Level Unlocks"],
+            "category": ["Level Unlock Items"],
             "progression": true,
             "count": 1
         },
         {
             "name": "Under Pressure Unlock",
-            "category": ["Level Unlocks"],
+            "category": ["Level Unlock Items"],
             "progression": true,
             "count": 1
         },
         {
             "name": "Orient Express Unlock",
-            "category": ["Level Unlocks"],
+            "category": ["Level Unlock Items"],
             "progression": true,
             "count": 1
         },
         {
             "name": "Bone Yard Unlock",
-            "category": ["Level Unlocks"],
+            "category": ["Level Unlock Items"],
             "progression": true,
             "count": 1
         },
         {
             "name": "Makin' Waves Unlock",
-            "category": ["Level Unlocks"],
+            "category": ["Level Unlock Items"],
             "progression": true,
             "count": 1
         },
         {
             "name": "Tiny Tiger Unlock",
-            "category": ["Level Unlocks"],
+            "category": ["Level Unlock Items"],
             "progression": true,
             "count": 1
         },
         {
             "name": "Gee Wiz Unlock",
-            "category": ["Level Unlocks"],
+            "category": ["Level Unlock Items"],
             "progression": true,
             "count": 1
         },
         {
             "name": "Hang'em High Unlock",
-            "category": ["Level Unlocks"],
+            "category": ["Level Unlock Items"],
             "progression": true,
             "count": 1
         },
         {
             "name": "Hog Ride Unlock",
-            "category": ["Level Unlocks"],
+            "category": ["Level Unlock Items"],
             "progression": true,
             "count": 1
         },
         {
             "name": "Tomb Time Unlock",
-            "category": ["Level Unlocks"],
+            "category": ["Level Unlock Items"],
             "progression": true,
             "count": 1
         },
         {
             "name": "Midnight Run Unlock",
-            "category": ["Level Unlocks"],
+            "category": ["Level Unlock Items"],
             "progression": true,
             "count": 1
         },
         {
             "name": "Dingodile Unlock",
-            "category": ["Level Unlocks"],
+            "category": ["Level Unlock Items"],
             "progression": true,
             "count": 1
         },
         {
             "name": "Dino Might! Unlock",
-            "category": ["Level Unlocks"],
+            "category": ["Level Unlock Items"],
             "progression": true,
             "count": 1
         },
         {
             "name": "Eggipus Rex Unlock",
-            "category": ["Level Unlocks", "Eggipus Rex"],
+            "category": ["Level Unlock Items", "Eggipus Rex"],
             "progression": true,
             "count": 1
         },
         {
             "name": "Deep Trouble Unlock",
-            "category": ["Level Unlocks"],
+            "category": ["Level Unlock Items"],
             "progression": true,
             "count": 1
         },
         {
             "name": "High Time Unlock",
-            "category": ["Level Unlocks"],
+            "category": ["Level Unlock Items"],
             "progression": true,
             "count": 1
         },
         {
             "name": "Road Crash Unlock",
-            "category": ["Level Unlocks"],
+            "category": ["Level Unlock Items"],
             "progression": true,
             "count": 1
         },
         {
             "name": "Hot Coco Unlock",
-            "category": ["Level Unlocks"],
+            "category": ["Level Unlock Items"],
             "progression": true,
             "count": 1
         },
         {
             "name": "Double Header Unlock",
-            "category": ["Level Unlocks"],
+            "category": ["Level Unlock Items"],
             "progression": true,
             "count": 1
         },
         {
             "name": "N. Tropy Unlock",
-            "category": ["Level Unlocks"],
+            "category": ["Level Unlock Items"],
             "progression": true,
             "count": 1
         },
         {
             "name": "Sphynxinator Unlock",
-            "category": ["Level Unlocks"],
+            "category": ["Level Unlock Items"],
             "progression": true,
             "count": 1
         },
         {
             "name": "Bye Bye Blimps Unlock",
-            "category": ["Level Unlocks"],
+            "category": ["Level Unlock Items"],
             "progression": true,
             "count": 1
         },
         {
             "name": "Tell No Tales Unlock",
-            "category": ["Level Unlocks"],
+            "category": ["Level Unlock Items"],
             "progression": true,
             "count": 1
         },
         {
             "name": "Future Frenzy Unlock",
-            "category": ["Level Unlocks"],
+            "category": ["Level Unlock Items"],
             "progression": true,
             "count": 1
         },
         {
             "name": "Tomb Wader Unlock",
-            "category": ["Level Unlocks"],
+            "category": ["Level Unlock Items"],
             "progression": true,
             "count": 1
         },
         {
             "name": "N. Gin Unlock",
-            "category": ["Level Unlocks"],
+            "category": ["Level Unlock Items"],
             "progression": true,
             "count": 1
         },
         {
             "name": "Gone Tomorrow Unlock",
-            "category": ["Level Unlocks"],
+            "category": ["Level Unlock Items"],
             "progression": true,
             "count": 1
         },
         {
             "name": "Orange Asphalt Unlock",
-            "category": ["Level Unlocks"],
+            "category": ["Level Unlock Items"],
             "progression": true,
             "count": 1
         },
         {
             "name": "Flaming Passion Unlock",
-            "category": ["Level Unlocks"],
+            "category": ["Level Unlock Items"],
             "progression": true,
             "count": 1
         },
         {
             "name": "Mad Bombers Unlock",
-            "category": ["Level Unlocks"],
+            "category": ["Level Unlock Items"],
             "progression": true,
             "count": 1
         },
         {
             "name": "Bug Lite Unlock",
-            "category": ["Level Unlocks"],
+            "category": ["Level Unlock Items"],
             "progression": true,
             "count": 1
         },
         {
             "name": "Neo Cortex Unlock",
-            "category": ["Level Unlocks"],
+            "category": ["Level Unlock Items"],
             "progression": true,
             "count": 1
         },
         {
             "name": "Ski Crazed Unlock",
-            "category": ["Level Unlocks", "Ski Crazed"],
+            "category": ["Level Unlock Items", "Ski Crazed"],
             "progression": true,
             "count": 1
         },
         {
             "name": "Area 51? Unlock",
-            "category": ["Level Unlocks", "Area 51?"],
+            "category": ["Level Unlock Items", "Area 51?"],
             "progression": true,
             "count": 1
         },
         {
             "name": "Rings of Power Unlock",
-            "category": ["Level Unlocks", "Rings of Power"],
+            "category": ["Level Unlock Items", "Rings of Power"],
             "progression": true,
             "count": 1
         }
