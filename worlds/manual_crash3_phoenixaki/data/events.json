@@ -9,22 +9,22 @@
         {
             "name": "Toad Village Clear Gem Event",
             "copy_location": "Toad Village: Clear Gem (Box)",
-            "category": ["Clear Gem Events"]
+            "category": ["Clear Gem Events", "Enable Clear Gems"]
         },
         {
             "name": "Toad Village Sapphire Relic Event",
             "copy_location": "Toad Village: Sapphire Relic",
-            "category": ["Sapphire Relic Events"]
+            "category": ["Sapphire Relic Events", "Enable Sapphire Relics"]
         },
         {
             "name": "Toad Village Gold Relic Event",
             "copy_location": "Toad Village: Gold Relic",
-            "category": ["Gold Relic Events"]
+            "category": ["Gold Relic Events", "Enable Gold Relics"]
         },
         {
             "name": "Toad Village Platinum Relic Event",
             "copy_location": "Toad Village: Platinum Relic",
-            "category": ["Platinum Relic Events"]
+            "category": ["Platinum Relic Events", "Enable Platinum Relics"]
         },
         {
             "name": "Under Pressure Crystal Event",
@@ -34,22 +34,22 @@
         {
             "name": "Under Pressure Clear Gem Event",
             "copy_location": "Under Pressure: Clear Gem (Box)",
-            "category": ["Clear Gem Events"]
+            "category": ["Clear Gem Events", "Enable Clear Gems"]
         },
         {
             "name": "Under Pressure Sapphire Relic Event",
             "copy_location": "Under Pressure: Sapphire Relic",
-            "category": ["Sapphire Relic Events"]
+            "category": ["Sapphire Relic Events", "Enable Sapphire Relics"]
         },
         {
             "name": "Under Pressure Gold Relic Event",
             "copy_location": "Under Pressure: Gold Relic",
-            "category": ["Gold Relic Events"]
+            "category": ["Gold Relic Events", "Enable Gold Relics"]
         },
         {
             "name": "Under Pressure Platinum Relic Event",
             "copy_location": "Under Pressure: Platinum Relic",
-            "category": ["Platinum Relic Events"]
+            "category": ["Platinum Relic Events", "Enable Platinum Relics"]
         },
         {
             "name": "Orient Express Crystal Event",
@@ -59,22 +59,22 @@
         {
             "name": "Orient Express Clear Gem Event",
             "copy_location": "Orient Express: Clear Gem (Box)",
-            "category": ["Clear Gem Events"]
+            "category": ["Clear Gem Events", "Enable Clear Gems"]
         },
         {
             "name": "Orient Express Sapphire Relic Event",
             "copy_location": "Orient Express: Sapphire Relic",
-            "category": ["Sapphire Relic Events"]
+            "category": ["Sapphire Relic Events", "Enable Sapphire Relics"]
         },
         {
             "name": "Orient Express Gold Relic Event",
             "copy_location": "Orient Express: Gold Relic",
-            "category": ["Gold Relic Events"]
+            "category": ["Gold Relic Events", "Enable Gold Relics"]
         },
         {
             "name": "Orient Express Platinum Relic Event",
             "copy_location": "Orient Express: Platinum Relic",
-            "category": ["Platinum Relic Events"]
+            "category": ["Platinum Relic Events", "Enable Platinum Relics"]
         },
         {
             "name": "Bone Yard Crystal Event",
@@ -84,27 +84,27 @@
         {
             "name": "Bone Yard Clear Gem Event 1",
             "copy_location": "Bone Yard: Clear Gem (Box)",
-            "category": ["Clear Gem Events"]
+            "category": ["Clear Gem Events", "Enable Clear Gems"]
         },
         {
             "name": "Bone Yard Clear Gem Event 2",
             "copy_location": "Bone Yard: Clear Gem (Red Gem Path)",
-            "category": ["Clear Gem Events", "Enable Colored Gems"]
+            "category": ["Clear Gem Events", "Enable Clear Gems", "Enable Colored Gems"]
         },
         {
             "name": "Bone Yard Sapphire Relic Event",
             "copy_location": "Bone Yard: Sapphire Relic",
-            "category": ["Sapphire Relic Events"]
+            "category": ["Sapphire Relic Events", "Enable Sapphire Relics"]
         },
         {
             "name": "Bone Yard Gold Relic Event",
             "copy_location": "Bone Yard: Gold Relic",
-            "category": ["Gold Relic Events"]
+            "category": ["Gold Relic Events", "Enable Gold Relics"]
         },
         {
             "name": "Bone Yard Platinum Relic Event",
             "copy_location": "Bone Yard: Platinum Relic",
-            "category": ["Platinum Relic Events"]
+            "category": ["Platinum Relic Events", "Enable Platinum Relics"]
         },
         {
             "name": "Makin' Waves Crystal Event",
@@ -114,22 +114,22 @@
         {
             "name": "Makin' Waves Clear Gem Event",
             "copy_location": "Makin' Waves: Clear Gem (Box)",
-            "category": ["Clear Gem Events"]
+            "category": ["Clear Gem Events", "Enable Clear Gems"]
         },
         {
             "name": "Makin' Waves Sapphire Relic Event",
             "copy_location": "Makin' Waves: Sapphire Relic",
-            "category": ["Sapphire Relic Events"]
+            "category": ["Sapphire Relic Events", "Enable Sapphire Relics"]
         },
         {
             "name": "Makin' Waves Gold Relic Event",
             "copy_location": "Makin' Waves: Gold Relic",
-            "category": ["Gold Relic Events"]
+            "category": ["Gold Relic Events", "Enable Gold Relics"]
         },
         {
             "name": "Makin' Waves Platinum Relic Event",
             "copy_location": "Makin' Waves: Platinum Relic",
-            "category": ["Platinum Relic Events"]
+            "category": ["Platinum Relic Events", "Enable Platinum Relics"]
         },
         {
             "name": "Tiny Tiger Event",
@@ -144,22 +144,22 @@
         {
             "name": "Gee Wiz Clear Gem Event",
             "copy_location": "Gee Wiz: Clear Gem (Box)",
-            "category": ["Clear Gem Events"]
+            "category": ["Clear Gem Events", "Enable Clear Gems"]
         },
         {
             "name": "Gee Wiz Sapphire Relic Event",
             "copy_location": "Gee Wiz: Sapphire Relic",
-            "category": ["Sapphire Relic Events"]
+            "category": ["Sapphire Relic Events", "Enable Sapphire Relics"]
         },
         {
             "name": "Gee Wiz Gold Relic Event",
             "copy_location": "Gee Wiz: Gold Relic",
-            "category": ["Gold Relic Events"]
+            "category": ["Gold Relic Events", "Enable Gold Relics"]
         },
         {
             "name": "Gee Wiz Platinum Relic Event",
             "copy_location": "Gee Wiz: Platinum Relic",
-            "category": ["Platinum Relic Events"]
+            "category": ["Platinum Relic Events", "Enable Platinum Relics"]
         },
         {
             "name": "Hang'em High Crystal Event",
@@ -169,27 +169,27 @@
         {
             "name": "Hang'em High Clear Gem Event",
             "copy_location": "Hang'em High: Clear Gem (Box)",
-            "category": ["Clear Gem Events"]
+            "category": ["Clear Gem Events", "Enable Clear Gems"]
         },
         {
             "name": "Yellow Gem Event",
             "copy_location": "Hang'em High: Yellow Gem",
-            "category": ["Warp Room 2", "Warp Room 6", "Hang'em High", "Enable Colored Gems", "Colored Gem Events"]
+            "category": ["Colored Gem Events", "Enable Colored Gems", "Enable Sapphire Relics"]
         },
         {
             "name": "Hang'em High Sapphire Relic Event",
             "copy_location": "Hang'em High: Sapphire Relic",
-            "category": ["Sapphire Relic Events"]
+            "category": ["Sapphire Relic Events", "Enable Sapphire Relics"]
         },
         {
             "name": "Hang'em High Gold Relic Event",
             "copy_location": "Hang'em High: Gold Relic",
-            "category": ["Gold Relic Events"]
+            "category": ["Gold Relic Events", "Enable Gold Relics"]
         },
         {
             "name": "Hang'em High Platinum Relic Event",
             "copy_location": "Hang'em High: Platinum Relic",
-            "category": ["Platinum Relic Events"]
+            "category": ["Platinum Relic Events", "Enable Platinum Relics"]
         },
         {
             "name": "Hog Ride Crystal Event",
@@ -199,22 +199,22 @@
         {
             "name": "Hog Ride Clear Gem Event",
             "copy_location": "Hog Ride: Clear Gem (Box)",
-            "category": ["Clear Gem Events"]
+            "category": ["Clear Gem Events", "Enable Clear Gems"]
         },
         {
             "name": "Hog Ride Sapphire Relic Event",
             "copy_location": "Hog Ride: Sapphire Relic",
-            "category": ["Sapphire Relic Events"]
+            "category": ["Sapphire Relic Events", "Enable Sapphire Relics"]
         },
         {
             "name": "Hog Ride Gold Relic Event",
             "copy_location": "Hog Ride: Gold Relic",
-            "category": ["Gold Relic Events"]
+            "category": ["Gold Relic Events", "Enable Gold Relics"]
         },
         {
             "name": "Hog Ride Platinum Relic Event",
             "copy_location": "Hog Ride: Platinum Relic",
-            "category": ["Platinum Relic Events"]
+            "category": ["Platinum Relic Events", "Enable Platinum Relics"]
         },
         {
             "name": "Tomb Time Crystal Event",
@@ -224,27 +224,27 @@
         {
             "name": "Tomb Time Clear Gem Event 1",
             "copy_location": "Tomb Time: Clear Gem (Box)",
-            "category": ["Clear Gem Events", "Enable Colored Gems"]
+            "category": ["Clear Gem Events", "Enable Clear Gems", "Enable Colored Gems"]
         },
         {
             "name": "Tomb Time Clear Gem Event 2",
             "copy_location": "Tomb Time: Clear Gem (Box)",
-            "category": ["Clear Gem Events", "Enable Colored Gems"]
+            "category": ["Clear Gem Events", "Enable Clear Gems", "Enable Colored Gems"]
         },
         {
             "name": "Tomb Time Sapphire Relic Event",
             "copy_location": "Tomb Time: Sapphire Relic",
-            "category": ["Sapphire Relic Events"]
+            "category": ["Sapphire Relic Events", "Enable Sapphire Relics"]
         },
         {
             "name": "Tomb Time Gold Relic Event",
             "copy_location": "Tomb Time: Gold Relic",
-            "category": ["Gold Relic Events"]
+            "category": ["Gold Relic Events", "Enable Gold Relics"]
         },
         {
             "name": "Tomb Time Platinum Relic Event",
             "copy_location": "Tomb Time: Platinum Relic",
-            "category": ["Platinum Relic Events"]
+            "category": ["Platinum Relic Events", "Enable Platinum Relics"]
         },
         {
             "name": "Midnight Run Crystal Event",
@@ -254,22 +254,22 @@
         {
             "name": "Midnight Run Clear Gem Event",
             "copy_location": "Midnight Run: Clear Gem (Box)",
-            "category": ["Clear Gem Events"]
+            "category": ["Clear Gem Events", "Enable Clear Gems"]
         },
         {
             "name": "Midnight Run Sapphire Relic Event",
             "copy_location": "Midnight Run: Sapphire Relic",
-            "category": ["Sapphire Relic Events"]
+            "category": ["Sapphire Relic Events", "Enable Sapphire Relics"]
         },
         {
             "name": "Midnight Run Gold Relic Event",
             "copy_location": "Midnight Run: Gold Relic",
-            "category": ["Gold Relic Events"]
+            "category": ["Gold Relic Events", "Enable Gold Relics"]
         },
         {
             "name": "Midnight Run Platinum Relic Event",
             "copy_location": "Midnight Run: Platinum Relic",
-            "category": ["Platinum Relic Events"]
+            "category": ["Platinum Relic Events", "Enable Platinum Relics"]
         },
         {
             "name": "Dingodile Event",
@@ -284,51 +284,47 @@
         {
             "name": "Dino Might! Clear Gem Event 1",
             "copy_location": "Dino Might!: Clear Gem (Box)",
-            "category": ["Clear Gem Events", "Enable Colored Gems", "Warp Room 6"]
+            "category": ["Clear Gem Events", "Enable Clear Gems", "Enable Colored Gems", "Enable Sapphire Relics"]
         },
         {
             "name": "Dino Might! Clear Gem Event 2",
             "copy_location": "Dino Might!: Clear Gem (Box)",
-            "category": ["Clear Gem Events", "Enable Colored Gems", "Warp Room 6"]
+            "category": ["Clear Gem Events", "Enable Clear Gems", "Enable Colored Gems", "Enable Sapphire Relics"]
         },
         {
             "name": "Dino Might! Sapphire Relic Event",
             "copy_location": "Dino Might!: Sapphire Relic",
-            "category": ["Sapphire Relic Events"]
+            "category": ["Sapphire Relic Events", "Enable Sapphire Relics"]
         },
         {
             "name": "Dino Might! Gold Relic Event",
             "copy_location": "Dino Might!: Gold Relic",
-            "category": ["Gold Relic Events"]
+            "category": ["Gold Relic Events", "Enable Gold Relics"]
         },
         {
             "name": "Dino Might! Platinum Relic Event",
             "copy_location": "Dino Might!: Platinum Relic",
-            "category": ["Platinum Relic Events"]
+            "category": ["Platinum Relic Events", "Enable Platinum Relics"]
         },
         {
             "name": "Eggipus Rex Clear Gem Event",
             "copy_location": "Eggipus Rex: Clear Gem",
-            "category": ["Clear Gem Events", "Eggipus Rex"],
-            "_comment": "This (and the other warp room 6-related events) additionally have their level category, which handles warp room 6 access."
+            "category": ["Clear Gem Events", "Enable Clear Gems", "Enable Colored Gems", "Enable Sapphire Relics"]
         },
         {
             "name": "Eggipus Rex Sapphire Relic Event",
             "copy_location": "Eggipus Rex: Sapphire Relic",
-            "category": ["Sapphire Relic Events", "Eggipus Rex"],
-            "_comment": "This (and the other warp room 6-related events) additionally have their level category, which handles warp room 6 access."
+            "category": ["Sapphire Relic Events", "Enable Sapphire Relics", "Enable Colored Gems"]
         },
         {
             "name": "Eggipus Rex Gold Relic Event",
             "copy_location": "Eggipus Rex: Gold Relic",
-            "category": ["Gold Relic Events", "Eggipus Rex"],
-            "_comment": "This (and the other warp room 6-related events) additionally have their level category, which handles warp room 6 access."
+            "category": ["Gold Relic Events", "Enable Gold Relics", "Enable Colored Gems", "Enable Sapphire Relics"]
         },
         {
             "name": "Eggipus Rex Platinum Relic Event",
             "copy_location": "Eggipus Rex: Platinum Relic",
-            "category": ["Platinum Relic Events", "Eggipus Rex"],
-            "_comment": "This (and the other warp room 6-related events) additionally have their level category, which handles warp room 6 access."
+            "category": ["Platinum Relic Events", "Enable Platinum Relics", "Enable Colored Gems", "Enable Sapphire Relics"]
         },
         {
             "name": "Deep Trouble Crystal Event",
@@ -338,7 +334,7 @@
         {
             "name": "Deep Trouble Clear Gem Event",
             "copy_location": "Deep Trouble: Clear Gem (Box)",
-            "category": ["Clear Gem Events"]
+            "category": ["Clear Gem Events", "Enable Clear Gems"]
         },
         {
             "name": "Red Gem Event",
@@ -348,17 +344,17 @@
         {
             "name": "Deep Trouble Sapphire Relic Event",
             "copy_location": "Deep Trouble: Sapphire Relic",
-            "category": ["Sapphire Relic Events"]
+            "category": ["Sapphire Relic Events", "Enable Sapphire Relics"]
         },
         {
             "name": "Deep Trouble Gold Relic Event",
             "copy_location": "Deep Trouble: Gold Relic",
-            "category": ["Gold Relic Events"]
+            "category": ["Gold Relic Events", "Enable Gold Relics"]
         },
         {
             "name": "Deep Trouble Platinum Relic Event",
             "copy_location": "Deep Trouble: Platinum Relic",
-            "category": ["Platinum Relic Events"]
+            "category": ["Platinum Relic Events", "Enable Platinum Relics"]
         },
         {
             "name": "High Time Crystal Event",
@@ -368,27 +364,27 @@
         {
             "name": "High Time Clear Gem Event",
             "copy_location": "High Time: Clear Gem (Box)",
-            "category": ["Clear Gem Events"]
+            "category": ["Clear Gem Events", "Enable Clear Gems"]
         },
         {
             "name": "Purple Gem Event",
             "copy_location": "High Time: Purple Gem",
-            "category": ["Colored Gem Events"]
+            "category": ["Colored Gem Events", "Enable Colored Gems"]
         },
         {
             "name": "High Time Sapphire Relic Event",
             "copy_location": "High Time: Sapphire Relic",
-            "category": ["Sapphire Relic Events"]
+            "category": ["Sapphire Relic Events", "Enable Sapphire Relics"]
         },
         {
             "name": "High Time Gold Relic Event",
             "copy_location": "High Time: Gold Relic",
-            "category": ["Gold Relic Events"]
+            "category": ["Gold Relic Events", "Enable Gold Relics"]
         },
         {
             "name": "High Time Platinum Relic Event",
             "copy_location": "High Time: Platinum Relic",
-            "category": ["Platinum Relic Events"]
+            "category": ["Platinum Relic Events", "Enable Platinum Relics"]
         },
         {
             "name": "Road Crash Crystal Event",
@@ -398,42 +394,42 @@
         {
             "name": "Road Crash Clear Gem Event",
             "copy_location": "Road Crash: Clear Gem (Box)",
-            "category": ["Clear Gem Events"]
+            "category": ["Clear Gem Events", "Enable Clear Gems"]
         },
         {
             "name": "Road Crash Sapphire Relic Event",
             "copy_location": "Road Crash: Sapphire Relic",
-            "category": ["Sapphire Relic Events"]
+            "category": ["Sapphire Relic Events", "Enable Sapphire Relics"]
         },
         {
             "name": "Road Crash Gold Relic Event",
             "copy_location": "Road Crash: Gold Relic",
-            "category": ["Gold Relic Events"]
+            "category": ["Gold Relic Events", "Enable Gold Relics"]
         },
         {
             "name": "Road Crash Platinum Relic Event",
             "copy_location": "Road Crash: Platinum Relic",
-            "category": ["Platinum Relic Events"]
+            "category": ["Platinum Relic Events", "Enable Platinum Relics"]
         },
         {
             "name": "Hot Coco Clear Gem Event",
             "copy_location": "Hot Coco: Clear Gem (Box)",
-            "category": ["Clear Gem Events"]
+            "category": ["Clear Gem Events", "Enable Clear Gems"]
         },
         {
             "name": "Hot Coco Sapphire Relic Event",
             "copy_location": "Hot Coco: Sapphire Relic",
-            "category": ["Sapphire Relic Events"]
+            "category": ["Sapphire Relic Events", "Enable Sapphire Relics"]
         },
         {
             "name": "Hot Coco Gold Relic Event",
             "copy_location": "Hot Coco: Gold Relic",
-            "category": ["Gold Relic Events"]
+            "category": ["Gold Relic Events", "Enable Gold Relics"]
         },
         {
             "name": "Hot Coco Platinum Relic Event",
             "copy_location": "Hot Coco: Platinum Relic",
-            "category": ["Platinum Relic Events"]
+            "category": ["Platinum Relic Events", "Enable Platinum Relics"]
         },
         {
             "name": "Double Header Crystal Event",
@@ -443,22 +439,22 @@
         {
             "name": "Double Header Clear Gem Event",
             "copy_location": "Double Header: Clear Gem (Box)",
-            "category": ["Clear Gem Events"]
+            "category": ["Clear Gem Events", "Enable Clear Gems"]
         },
         {
             "name": "Double Header Sapphire Relic Event",
             "copy_location": "Double Header: Sapphire Relic",
-            "category": ["Sapphire Relic Events"]
+            "category": ["Sapphire Relic Events", "Enable Sapphire Relics"]
         },
         {
             "name": "Double Header Gold Relic Event",
             "copy_location": "Double Header: Gold Relic",
-            "category": ["Gold Relic Events"]
+            "category": ["Gold Relic Events", "Enable Gold Relics"]
         },
         {
             "name": "Double Header Platinum Relic Event",
             "copy_location": "Double Header: Platinum Relic",
-            "category": ["Platinum Relic Events"]
+            "category": ["Platinum Relic Events", "Enable Platinum Relics"]
         },
         {
             "name": "N. Tropy Event",
@@ -473,27 +469,27 @@
         {
             "name": "Sphynxinator Clear Gem Event 1",
             "copy_location": "Sphynxinator: Clear Gem (Box)",
-            "category": ["Clear Gem Events"]
+            "category": ["Clear Gem Events", "Enable Clear Gems"]
         },
                 {
             "name": "Sphynxinator Clear Gem Event 2",
             "copy_location": "Sphynxinator: Clear Gem (Blue Gem Path)",
-            "category": ["Clear Gem Events", "Enable Colored Gems"]
+            "category": ["Clear Gem Events", "Enable Clear Gems", "Enable Colored Gems"]
         },
         {
             "name": "Sphynxinator Sapphire Relic Event",
             "copy_location": "Sphynxinator: Sapphire Relic",
-            "category": ["Sapphire Relic Events"]
+            "category": ["Sapphire Relic Events", "Enable Sapphire Relics"]
         },
         {
             "name": "Sphynxinator Gold Relic Event",
             "copy_location": "Sphynxinator: Gold Relic",
-            "category": ["Gold Relic Events"]
+            "category": ["Gold Relic Events", "Enable Gold Relics"]
         },
         {
             "name": "Sphynxinator Platinum Relic Event",
             "copy_location": "Sphynxinator: Platinum Relic",
-            "category": ["Platinum Relic Events"]
+            "category": ["Platinum Relic Events", "Enable Platinum Relics"]
         },
         {
             "name": "Bye Bye Blimps Crystal Event",
@@ -503,22 +499,22 @@
         {
             "name": "Bye Bye Blimps Clear Gem Event",
             "copy_location": "Bye Bye Blimps: Clear Gem (Box)",
-            "category": ["Clear Gem Events"]
+            "category": ["Clear Gem Events", "Enable Clear Gems"]
         },
         {
             "name": "Bye Bye Blimps Sapphire Relic Event",
             "copy_location": "Bye Bye Blimps: Sapphire Relic",
-            "category": ["Sapphire Relic Events"]
+            "category": ["Sapphire Relic Events", "Enable Sapphire Relics"]
         },
         {
             "name": "Bye Bye Blimps Gold Relic Event",
             "copy_location": "Bye Bye Blimps: Gold Relic",
-            "category": ["Gold Relic Events"]
+            "category": ["Gold Relic Events", "Enable Gold Relics"]
         },
         {
             "name": "Bye Bye Blimps Platinum Relic Event",
             "copy_location": "Bye Bye Blimps: Platinum Relic",
-            "category": ["Platinum Relic Events"]
+            "category": ["Platinum Relic Events", "Enable Platinum Relics"]
         },
         {
             "name": "Tell No Tales Crystal Event",
@@ -528,22 +524,22 @@
         {
             "name": "Tell No Tales Clear Gem Event",
             "copy_location": "Tell No Tales: Clear Gem (Box)",
-            "category": ["Clear Gem Events"]
+            "category": ["Clear Gem Events", "Enable Clear Gems"]
         },
         {
             "name": "Tell No Tales Sapphire Relic Event",
             "copy_location": "Tell No Tales: Sapphire Relic",
-            "category": ["Sapphire Relic Events"]
+            "category": ["Sapphire Relic Events", "Enable Sapphire Relics"]
         },
         {
             "name": "Tell No Tales Gold Relic Event",
             "copy_location": "Tell No Tales: Gold Relic",
-            "category": ["Gold Relic Events"]
+            "category": ["Gold Relic Events", "Enable Gold Relics"]
         },
         {
             "name": "Tell No Tales Platinum Relic Event",
             "copy_location": "Tell No Tales: Platinum Relic",
-            "category": ["Platinum Relic Events"]
+            "category": ["Platinum Relic Events", "Enable Platinum Relics"]
         },
         {
             "name": "Future Frenzy Crystal Event",
@@ -553,27 +549,27 @@
         {
             "name": "Future Frenzy Clear Gem Event 1",
             "copy_location": "Future Frenzy: Clear Gem (Box)",
-            "category": ["Clear Gem Events", "Warp Room 6"]
+            "category": ["Clear Gem Events", "Enable Clear Gems", "Enable Sapphire Relics"]
         },
         {
             "name": "Future Frenzy Clear Gem Event 2",
             "copy_location": "Future Frenzy: Clear Gem (Secret Entrance)",
-            "category": ["Clear Gem Events", "Warp Room 6"]
+            "category": ["Clear Gem Events", "Enable Clear Gems", "Enable Sapphire Relics"]
         },
         {
             "name": "Future Frenzy Sapphire Relic Event",
             "copy_location": "Future Frenzy: Sapphire Relic",
-            "category": ["Sapphire Relic Events"]
+            "category": ["Sapphire Relic Events", "Enable Sapphire Relics"]
         },
         {
             "name": "Future Frenzy Gold Relic Event",
             "copy_location": "Future Frenzy: Gold Relic",
-            "category": ["Gold Relic Events"]
+            "category": ["Gold Relic Events", "Enable Gold Relics"]
         },
         {
             "name": "Future Frenzy Platinum Relic Event",
             "copy_location": "Future Frenzy: Platinum Relic",
-            "category": ["Platinum Relic Events"]
+            "category": ["Platinum Relic Events", "Enable Platinum Relics"]
         },
         {
             "name": "Tomb Wader Crystal Event",
@@ -583,27 +579,27 @@
         {
             "name": "Tomb Wader Clear Gem Event",
             "copy_location": "Toad Village: Clear Gem (Box)",
-            "category": ["Clear Gem Events"]
+            "category": ["Clear Gem Events", "Enable Clear Gems"]
         },
         {
             "name": "Blue Gem Event",
             "copy_location": "Tomb Wader: Blue Gem",
-            "category": ["Colored Gem Events"]
+            "category": ["Colored Gem Events", "Enable Colored Gems"]
         },
         {
             "name": "Tomb Wader Sapphire Relic Event",
             "copy_location": "Tomb Wader: Sapphire Relic",
-            "category": ["Sapphire Relic Events"]
+            "category": ["Sapphire Relic Events", "Enable Sapphire Relics"]
         },
         {
             "name": "Tomb Wader Gold Relic Event",
             "copy_location": "Tomb Wader: Gold Relic",
-            "category": ["Gold Relic Events"]
+            "category": ["Gold Relic Events", "Enable Gold Relics"]
         },
         {
             "name": "Tomb Wader Platinum Relic Event",
             "copy_location": "Tomb Wader: Platinum Relic",
-            "category": ["Platinum Relic Events"]
+            "category": ["Platinum Relic Events", "Enable Platinum Relics"]
         },
         {
             "name": "N. Gin Event",
@@ -618,27 +614,27 @@
         {
             "name": "Gone Tomorrow Clear Gem Event 1",
             "copy_location": "Gone Tomorrow: Clear Gem (Box)",
-            "category": ["Clear Gem Events", "Enable Colored Gems"]
+            "category": ["Clear Gem Events", "Enable Clear Gems", "Enable Colored Gems"]
         },
         {
             "name": "Gone Tomorrow Clear Gem Event 2",
             "copy_location": "Gone Tomorrow: Clear Gem (Green Gem Path)",
-            "category": ["Clear Gem Events", "Enable Colored Gems"]
+            "category": ["Clear Gem Events", "Enable Clear Gems", "Enable Colored Gems"]
         },
         {
             "name": "Gone Tomorrow Sapphire Relic Event",
             "copy_location": "Gone Tomorrow: Sapphire Relic",
-            "category": ["Sapphire Relic Events"]
+            "category": ["Sapphire Relic Events", "Enable Sapphire Relics"]
         },
         {
             "name": "Gone Tomorrow Gold Relic Event",
             "copy_location": "Gone Tomorrow: Gold Relic",
-            "category": ["Gold Relic Events"]
+            "category": ["Gold Relic Events", "Enable Gold Relics"]
         },
         {
             "name": "Gone Tomorrow Platinum Relic Event",
             "copy_location": "Gone Tomorrow: Platinum Relic",
-            "category": ["Platinum Relic Events"]
+            "category": ["Platinum Relic Events", "Enable Platinum Relics"]
         },
         {
             "name": "Orange Asphalt Crystal Event",
@@ -648,22 +644,22 @@
         {
             "name": "Orange Asphalt Clear Gem Event",
             "copy_location": "Orange Asphalt: Clear Gem (Box)",
-            "category": ["Clear Gem Events"]
+            "category": ["Clear Gem Events", "Enable Clear Gems"]
         },
         {
             "name": "Orange Asphalt Sapphire Relic Event",
             "copy_location": "Orange Asphalt: Sapphire Relic",
-            "category": ["Sapphire Relic Events"]
+            "category": ["Sapphire Relic Events", "Enable Sapphire Relics"]
         },
         {
             "name": "Orange Asphalt Gold Relic Event",
             "copy_location": "Orange Asphalt: Gold Relic",
-            "category": ["Gold Relic Events"]
+            "category": ["Gold Relic Events", "Enable Gold Relics"]
         },
         {
             "name": "Orange Asphalt Platinum Relic Event",
             "copy_location": "Orange Asphalt: Platinum Relic",
-            "category": ["Platinum Relic Events"]
+            "category": ["Platinum Relic Events", "Enable Platinum Relics"]
         },
         {
             "name": "Flaming Passion Crystal Event",
@@ -673,27 +669,27 @@
         {
             "name": "Flaming Passion Clear Gem Event",
             "copy_location": "Flaming Passion: Clear Gem (Box)",
-            "category": ["Clear Gem Events"]
+            "category": ["Clear Gem Events", "Enable Clear Gems"]
         },
         {
             "name": "Green Gem Event",
             "copy_location": "Flaming Passion: Green Gem",
-            "category": ["Colored Gem Events"]
+            "category": ["Colored Gem Events", "Enable Colored Gems"]
         },
         {
             "name": "Flaming Passion Sapphire Relic Event",
             "copy_location": "Flaming Passion: Sapphire Relic",
-            "category": ["Sapphire Relic Events"]
+            "category": ["Sapphire Relic Events", "Enable Sapphire Relics"]
         },
         {
             "name": "Flaming Passion Gold Relic Event",
             "copy_location": "Flaming Passion: Gold Relic",
-            "category": ["Gold Relic Events"]
+            "category": ["Gold Relic Events", "Enable Gold Relics"]
         },
         {
             "name": "Flaming Passion Platinum Relic Event",
             "copy_location": "Flaming Passion: Platinum Relic",
-            "category": ["Platinum Relic Events"]
+            "category": ["Platinum Relic Events", "Enable Platinum Relics"]
         },
         {
             "name": "Mad Bombers Crystal Event",
@@ -703,22 +699,22 @@
         {
             "name": "Mad Bombers Clear Gem Event",
             "copy_location": "Mad Bombers: Clear Gem (Box)",
-            "category": ["Clear Gem Events"]
+            "category": ["Clear Gem Events", "Enable Clear Gems"]
         },
         {
             "name": "Mad Bombers Sapphire Relic Event",
             "copy_location": "Mad Bombers: Sapphire Relic",
-            "category": ["Sapphire Relic Events"]
+            "category": ["Sapphire Relic Events", "Enable Sapphire Relics"]
         },
         {
             "name": "Mad Bombers Gold Relic Event",
             "copy_location": "Mad Bombers: Gold Relic",
-            "category": ["Gold Relic Events"]
+            "category": ["Gold Relic Events", "Enable Gold Relics"]
         },
         {
             "name": "Mad Bombers Platinum Relic Event",
             "copy_location": "Mad Bombers: Platinum Relic",
-            "category": ["Platinum Relic Events"]
+            "category": ["Platinum Relic Events", "Enable Platinum Relics"]
         },
         {
             "name": "Bug Lite Crystal Event",
@@ -728,27 +724,27 @@
         {
             "name": "Bug Lite Clear Gem Event 1",
             "copy_location": "Bug Lite: Clear Gem (Box)",
-            "category": ["Clear Gem Events"]
+            "category": ["Clear Gem Events", "Enable Clear Gems"]
         },
         {
             "name": "Bug Lite Clear Gem Event 2",
             "copy_location": "Bug Lite: Clear Gem (Colored Gem Path)",
-            "category": ["Clear Gem Events", "Enable Colored Gems", "Warp Room 6"]
+            "category": ["Clear Gem Events", "Enable Clear Gems", "Enable Colored Gems", "Enable Sapphire Relics"]
         },
         {
             "name": "Bug Lite Sapphire Relic Event",
             "copy_location": "Bug Lite: Sapphire Relic",
-            "category": ["Sapphire Relic Events"]
+            "category": ["Sapphire Relic Events", "Enable Sapphire Relics"]
         },
         {
             "name": "Bug Lite Gold Relic Event",
             "copy_location": "Bug Lite: Gold Relic",
-            "category": ["Gold Relic Events"]
+            "category": ["Gold Relic Events", "Enable Gold Relics"]
         },
         {
             "name": "Bug Lite Platinum Relic Event",
             "copy_location": "Bug Lite: Platinum Relic",
-            "category": ["Platinum Relic Events"]
+            "category": ["Platinum Relic Events", "Enable Platinum Relics"]
         },
         {
             "name": "Neo Cortex Event",
@@ -758,86 +754,72 @@
         {
             "name": "Ski Crazed Clear Gem Event",
             "copy_location": "Ski Crazed: Clear Gem (Box)",
-            "category": ["Clear Gem Events", "Ski Crazed"],
-            "_comment": "This (and the other warp room 6-related events) additionally have their level category, which handles warp room 6 access."
+            "category": ["Clear Gem Events", "Enable Clear Gems", "Enable Sapphire Relics"]
         },
         {
             "name": "Ski Crazed Sapphire Relic Event",
             "copy_location": "Ski Crazed: Sapphire Relic",
-            "category": ["Sapphire Relic Events", "Ski Crazed"],
-            "_comment": "This (and the other warp room 6-related events) additionally have their level category, which handles warp room 6 access."
+            "category": ["Sapphire Relic Events", "Enable Sapphire Relics"]
         },
         {
             "name": "Ski Crazed Gold Relic Event",
             "copy_location": "Ski Crazed: Gold Relic",
-            "category": ["Gold Relic Events", "Ski Crazed"],
-            "_comment": "This (and the other warp room 6-related events) additionally have their level category, which handles warp room 6 access."
+            "category": ["Gold Relic Events", "Enable Gold Relics", "Enable Sapphire Relics"]
         },
         {
             "name": "Ski Crazed Platinum Relic Event",
             "copy_location": "Ski Crazed: Platinum Relic",
-            "category": ["Platinum Relic Events", "Ski Crazed"],
-            "_comment": "This (and the other warp room 6-related events) additionally have their level category, which handles warp room 6 access."
+            "category": ["Platinum Relic Events", "Enable Platinum Relics", "Enable Sapphire Relics"]
         },
         {
             "name": "Area 51? Clear Gem Event 1",
             "copy_location": "Area 51?: Clear Gem (Win)",
-            "category": ["Clear Gem Events", "Area 51?"],
-            "_comment": "This (and the other warp room 6-related events) additionally have their level category, which handles warp room 6 access."
+            "category": ["Clear Gem Events", "Enable Clear Gems", "Enable Sapphire Relics"]
         },
         {
             "name": "Area 51? Clear Gem Event 2",
             "copy_location": "Area 51?: Clear Gem (Box)",
-            "category": ["Clear Gem Events", "Area 51?"],
-            "_comment": "This (and the other warp room 6-related events) additionally have their level category, which handles warp room 6 access."
+            "category": ["Clear Gem Events", "Enable Clear Gems", "Enable Sapphire Relics"]
         },
         {
             "name": "Area 51? Sapphire Relic Event",
             "copy_location": "Area 51?: Sapphire Relic",
-            "category": ["Sapphire Relic Events", "Area 51?"],
-            "_comment": "This (and the other warp room 6-related events) additionally have their level category, which handles warp room 6 access."
+            "category": ["Sapphire Relic Events", "Enable Sapphire Relics"]
         },
         {
             "name": "Area 51? Gold Relic Event",
             "copy_location": "Area 51?: Gold Relic",
-            "category": ["Gold Relic Events", "Area 51?"],
-            "_comment": "This (and the other warp room 6-related events) additionally have their level category, which handles warp room 6 access."
+            "category": ["Gold Relic Events", "Enable Gold Relics", "Enable Sapphire Relics"]
         },
         {
             "name": "Area 51? Platinum Relic Event",
             "copy_location": "Area 51?: Platinum Relic",
-            "category": ["Platinum Relic Events", "Area 51?"],
-            "_comment": "This (and the other warp room 6-related events) additionally have their level category, which handles warp room 6 access."
+            "category": ["Platinum Relic Events", "Enable Platinum Relics", "Enable Sapphire Relics"]
         },
         {
             "name": "Rings of Power Clear Gem Event 1",
             "copy_location": "Rings of Power: Clear Gem (Win)",
-            "category": ["Clear Gem Events", "Rings of Power"],
-            "_comment": "This (and the other warp room 6-related events) additionally have their level category, which handles warp room 6 access."
+            "category": ["Clear Gem Events", "Enable Clear Gems", "Enable Sapphire Relics"]
         },
         {
             "name": "Rings of Power Clear Gem Event 2",
             "copy_location": "Rings of Power: Clear Gem (Box)",
-            "category": ["Clear Gem Events", "Rings of Power"],
-            "_comment": "This (and the other warp room 6-related events) additionally have their level category, which handles warp room 6 access."
+            "category": ["Clear Gem Events", "Enable Clear Gems", "Enable Sapphire Relics"]
         },
         {
             "name": "Rings of Power Sapphire Relic Event",
             "copy_location": "Rings of Power: Sapphire Relic",
-            "category": ["Sapphire Relic Events", "Rings of Power"],
-            "_comment": "This (and the other warp room 6-related events) additionally have their level category, which handles warp room 6 access."
+            "category": ["Sapphire Relic Events", "Enable Sapphire Relics"]
         },
         {
             "name": "Rings of Power Gold Relic Event",
             "copy_location": "Rings of Power: Gold Relic",
-            "category": ["Gold Relic Events", "Rings of Power"],
-            "_comment": "This (and the other warp room 6-related events) additionally have their level category, which handles warp room 6 access."
+            "category": ["Gold Relic Events", "Enable Gold Relics", "Enable Sapphire Relics"]
         },
         {
             "name": "Rings of Power Platinum Relic Event",
             "copy_location": "Rings of Power: Platinum Relic",
-            "category": ["Platinum Relic Events", "Rings of Power"],
-            "_comment": "This (and the other warp room 6-related events) additionally have their level category, which handles warp room 6 access."
+            "category": ["Platinum Relic Events", "Enable Platinum Relics", "Enable Sapphire Relics"]
         }
     ]
 }

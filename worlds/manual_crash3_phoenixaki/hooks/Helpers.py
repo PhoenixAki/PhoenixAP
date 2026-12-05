@@ -33,7 +33,7 @@ def before_is_category_enabled(multiworld: MultiWorld, player: int, category_nam
     
     # 3) Running Shoes should be disabled if no appropriate relic checks enabled.
     if category_name == "Enable Running Shoes":
-        return get_option_value(multiworld, player, "gold_relic_checks") == 1 or get_option_value(multiworld, player, "platinum_goal_checks") == 1
+        return get_option_value(multiworld, player, "gold_relic_checks") == 1 or get_option_value(multiworld, player, "platinum_relic_checks") == 1
     
     return None
 
