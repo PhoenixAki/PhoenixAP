@@ -8,10 +8,10 @@ def before_is_category_enabled(multiworld: MultiWorld, player: int, category_nam
     from ..Helpers import get_option_value
     # A few categories have extended logic here that goes beyond just simple toggles, or also requires referencing a Range option.
     # 1) Gold Relics and Platinum Relics go through gold_relic_checks and platinum_relic_checks, both of which are not simple toggles.
-    #    they have values 1 and 2 (for on_casual and on_speedrun), so those must be checked more directly here.
-    if category_name == "Gold Relics":
+    #    They have values 1 and 2 (for on_casual and on_speedrun), so those must be checked more directly here.
+    if category_name == "Enable Gold Relics":
         return get_option_value(multiworld, player, "gold_relic_checks") in [1, 2]  # 1 = on_casual, 2 = on_speedrun
-    elif category_name == "Platinum Relics":
+    elif category_name == "Enable Platinum Relics":
         return get_option_value(multiworld, player, "platinum_relic_checks") in [1, 2]  # 1 = on_casual, 2 = on_speedrun
     
     # 2) Clear Gem Events, Gold Relic Events and Platinum Relic Events are used for goaling, either when their

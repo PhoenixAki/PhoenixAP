@@ -40,7 +40,7 @@
             "type": "Toggle",
             "default": false
         },
-        "warp_unlock_items": {
+        "warp_room_unlock_items": {
             "description": [
                 "Adds unlock items for warp rooms 1-5 (e.g. \"Warp Room 2 Unlock\"). You will start with 1 at random.",
                 "Opening the gates early requires using an emulator cheat (see https://github.com/PhoenixAki/PhoenixAP/wiki/Crash-3-Manual-2-%E2%80%90-Setup-Guide-&-FAQ).",

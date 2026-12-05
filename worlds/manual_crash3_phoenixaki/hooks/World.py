@@ -146,10 +146,6 @@ def before_create_items_all(item_config: dict[str, int|dict], world: World, mult
     if world.options.sapphire_relics.value == 1 and world.options.colored_gems.value == 0:
         item_config["Sapphire Relic"] = 29
 
-    # Extra (and hopefully redundant) check to make sure the Eggipus Rex level unlock doesn't get made unless sapphire_relics and colored_gems is on.
-    if not (world.options.sapphire_relics.value == 1 and world.options.colored_gems.value == 1):
-        item_config["Eggipus Rex Unlock"] = 0
-            
     return item_config
 
 # The item pool before place_item(_category) are processed, in case you want to see the raw item pool at that stage
@@ -187,7 +183,7 @@ def before_create_items_filler(item_pool: list, world: World, multiworld: MultiW
     #     if not sapphire_enabled: increment(counts, 4, 4)
     #     else: increment(counts, 5, 5)
     #     
-    # if world.options.warp_unlock_items.value == 1:
+    # if world.options.warp_room_unlock_items.value == 1:
     #     increment(counts, 0, 4)
     # 
     # if world.options.level_unlock_items.value == 1:
@@ -261,10 +257,10 @@ def increment(counts: list, val_1: int, val_2: int):
 #             raise OptionError(f"Crash 3 Manual player {player_name} doesn't have enough checks enabled to use level_unlock_items.\n"
 #                               f"For this YAML, you'll need to enable at least 2 of clear_gem_checks, gold_relic_checks, or platinum_relic_checks.")
 #         
-#     # 2) warp_unlock_items requires at least 1 of [clear_gem_checks, gold_relic_checks, platinum_relic_checks] to be enabled.
+#     # 2) warp_room_unlock_items requires at least 1 of [clear_gem_checks, gold_relic_checks, platinum_relic_checks] to be enabled.
 #     enabled_count = sum([world.options.clear_gem_checks.value, world.options.gold_relic_checks.value != 0, world.options.platinum_relic_checks.value != 0])
-#     if world.options.warp_unlock_items.value == 1 and enabled_count == 0:
-#         raise OptionError(f"Crash 3 Manual player {player_name} doesn't have enough checks enabled to use warp_unlock_items.\n"
+#     if world.options.warp_room_unlock_items.value == 1 and enabled_count == 0:
+#         raise OptionError(f"Crash 3 Manual player {player_name} doesn't have enough checks enabled to use warp_room_unlock_items.\n"
 #                           f"For this YAML, Please enable at least 1 of clear_gem_checks, gold_relic_checks, or platinum_relic_checks.")
 
 # The complete item pool prior to being set for generation is provided here, in case you want to make changes to it

@@ -25,7 +25,7 @@ Manual_Crash 3_PhoenixAki:
   goal: neo cortex
   clear_gem_checks: {'true' if options_list[0] == 1 else 'false'}
   colored_gems: {'true' if options_list[1] == 1 else 'false'}
-  warp_unlock_items: {'true' if options_list[2] == 1 else 'false'}
+  warp_room_unlock_items: {'true' if options_list[2] == 1 else 'false'}
   level_unlock_items: {'true' if options_list[3] == 1 else 'false'}
   sapphire_relics: {'true' if options_list[4] == 1 else 'false'}
   gold_relic_checks: {relic_value if options_list[5] == 1 else 'off'}

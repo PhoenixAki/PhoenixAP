@@ -9,23 +9,23 @@
     },
     "Warp Room 1": {
         "connects_to": ["Toad Village", "Under Pressure", "Orient Express", "Bone Yard", "Makin' Waves", "Tiny Tiger"],
-        "requires": "({YamlEnabled(warp_unlock_items)} and |Warp Room 1 Unlock|) or {YamlDisabled(warp_unlock_items)}"
+        "requires": "({YamlEnabled(warp_room_unlock_items)} and |Warp Room 1 Unlock|) or {YamlDisabled(warp_room_unlock_items)}"
     },
     "Warp Room 2": {
         "connects_to": ["Gee Wiz", "Hang'em High", "Hog Ride", "Tomb Time", "Midnight Run", "Dingodile"],
-        "requires": "({YamlEnabled(warp_unlock_items)} and |Warp Room 2 Unlock|) or ({YamlDisabled(warp_unlock_items)} and |@Crystal Events:5| and |Crystal:5|)"
+        "requires": "({YamlEnabled(warp_room_unlock_items)} and |Warp Room 2 Unlock|) or ({YamlDisabled(warp_room_unlock_items)} and |@Crystal Events:5| and |Crystal:5|)"
     },
     "Warp Room 3": {
         "connects_to": ["Dino Might!", "Deep Trouble", "High Time", "Road Crash", "Double Header", "N. Tropy"],
-        "requires": "({YamlEnabled(warp_unlock_items)} and |Warp Room 3 Unlock|) or ({YamlDisabled(warp_unlock_items)} and |@Crystal Events:10| and |Crystal:10|)"
+        "requires": "({YamlEnabled(warp_room_unlock_items)} and |Warp Room 3 Unlock|) or ({YamlDisabled(warp_room_unlock_items)} and |@Crystal Events:10| and |Crystal:10|)"
     },
     "Warp Room 4": {
         "connects_to": ["Sphynxinator", "Bye Bye Blimps", "Tell No Tales", "Future Frenzy", "Tomb Wader", "N. Gin"],
-        "requires": "({YamlEnabled(warp_unlock_items)} and |Warp Room 4 Unlock|) or ({YamlDisabled(warp_unlock_items)} and |@Crystal Events:15| and |Crystal:15|)"
+        "requires": "({YamlEnabled(warp_room_unlock_items)} and |Warp Room 4 Unlock|) or ({YamlDisabled(warp_room_unlock_items)} and |@Crystal Events:15| and |Crystal:15|)"
     },
     "Warp Room 5": {
         "connects_to": ["Gone Tomorrow", "Orange Asphalt", "Flaming Passion", "Mad Bombers", "Bug Lite", "Neo Cortex"],
-        "requires": "({YamlEnabled(warp_unlock_items)} and |Warp Room 5 Unlock|) or ({YamlDisabled(warp_unlock_items)} and |@Crystal Events:20| and |Crystal:20|)"
+        "requires": "({YamlEnabled(warp_room_unlock_items)} and |Warp Room 5 Unlock|) or ({YamlDisabled(warp_room_unlock_items)} and |@Crystal Events:20| and |Crystal:20|)"
     },
     "Warp Room 6": {
         "connects_to": ["Ski Crazed", "Area 51?", "Rings of Power"],

@@ -60,892 +60,892 @@
         {
             "region": "Toad Village",
             "name": "Toad Village: Crystal",
-            "category": ["Warp Room 1", "Toad Village Checks", "Crystals"]
+            "category": ["Warp Room 1 Checks", "Toad Village Checks", "Crystal Checks"]
         },
         {
             "region": "Toad Village",
             "name": "Toad Village: Clear Gem (Box)",
-            "category": ["Warp Room 1", "Toad Village Checks", "Clear Gems"]
+            "category": ["Warp Room 1 Checks", "Toad Village Checks", "Clear Gem Checks", "Enable Clear Gems"]
         },
         {
             "region": "Toad Village",
             "name": "Toad Village: Sapphire Relic",
-            "category": ["Warp Room 1", "Toad Village Checks", "Sapphire Relics"]
+            "category": ["Warp Room 1 Checks", "Toad Village Checks", "Sapphire Relic Checks", "Enable Sapphire Relics"]
         },
         {
             "region": "Toad Village",
             "name": "Toad Village: Gold Relic",
-            "category": ["Warp Room 1", "Toad Village Checks", "Gold Relics"],
+            "category": ["Warp Room 1 Checks", "Toad Village Checks", "Gold Relic Checks", "Enable Gold Relics"],
             "requires": "({YamlCompare(gold_relic_checks == 1)} and |Running Shoes|) or {YamlCompare(gold_relic_checks == 2)}"
         },
         {
             "region": "Toad Village",
             "name": "Toad Village: Platinum Relic",
-            "category": ["Warp Room 1", "Toad Village Checks", "Platinum Relics"],
+            "category": ["Warp Room 1 Checks", "Toad Village Checks", "Platinum Relic Checks", "Enable Platinum Relics"],
             "requires": "({YamlCompare(platinum_relic_checks == 1)} and |Running Shoes|) or {YamlCompare(platinum_relic_checks == 2)}"
         },
         {
             "region": "Under Pressure",
             "name": "Under Pressure: Crystal",
-            "category": ["Warp Room 1", "Under Pressure Checks", "Crystals"]
+            "category": ["Warp Room 1 Checks", "Under Pressure Checks", "Crystal Checks"]
         },
         {
             "region": "Under Pressure",
             "name": "Under Pressure: Clear Gem (Box)",
-            "category": ["Warp Room 1", "Under Pressure Checks", "Clear Gems"]
+            "category": ["Warp Room 1 Checks", "Under Pressure Checks", "Clear Gem Checks", "Enable Clear Gems"]
         },
         {
             "region": "Under Pressure",
             "name": "Under Pressure: Sapphire Relic",
-            "category": ["Warp Room 1", "Under Pressure Checks", "Sapphire Relics"]
+            "category": ["Warp Room 1 Checks", "Under Pressure Checks", "Sapphire Relic Checks", "Enable Sapphire Relics"]
         },
         {
             "region": "Under Pressure",
             "name": "Under Pressure: Gold Relic",
-            "category": ["Warp Room 1", "Under Pressure Checks", "Gold Relics"]
+            "category": ["Warp Room 1 Checks", "Under Pressure Checks", "Gold Relic Checks", "Enable Gold Relics"]
         },
         {
             "region": "Under Pressure",
             "name": "Under Pressure: Platinum Relic",
-            "category": ["Warp Room 1", "Under Pressure Checks", "Platinum Relics"]
+            "category": ["Warp Room 1 Checks", "Under Pressure Checks", "Platinum Relic Checks", "Enable Platinum Relics"]
         },
         {
             "region": "Orient Express",
             "name": "Orient Express: Crystal",
-            "category": ["Warp Room 1", "Orient Express Checks", "Crystals"]
+            "category": ["Warp Room 1 Checks", "Orient Express Checks", "Crystal Checks"]
         },
         {
             "region": "Orient Express",
             "name": "Orient Express: Clear Gem (Box)",
-            "category": ["Warp Room 1", "Orient Express Checks", "Clear Gems"]
+            "category": ["Warp Room 1 Checks", "Orient Express Checks", "Clear Gem Checks", "Enable Clear Gems"]
         },
         {
             "region": "Orient Express",
             "name": "Orient Express: Sapphire Relic",
-            "category": ["Warp Room 1", "Orient Express Checks", "Sapphire Relics"]
+            "category": ["Warp Room 1 Checks", "Orient Express Checks", "Sapphire Relic Checks", "Enable Sapphire Relics"]
         },
         {
             "region": "Orient Express",
             "name": "Orient Express: Gold Relic",
-            "category": ["Warp Room 1", "Orient Express Checks", "Gold Relics"]
+            "category": ["Warp Room 1 Checks", "Orient Express Checks", "Gold Relic Checks", "Enable Gold Relics"]
         },
         {
             "region": "Orient Express",
             "name": "Orient Express: Platinum Relic",
-            "category": ["Warp Room 1", "Orient Express Checks", "Platinum Relics"]
+            "category": ["Warp Room 1 Checks", "Orient Express Checks", "Platinum Relic Checks", "Enable Platinum Relics"]
         },
         {
             "region": "Bone Yard",
             "name": "Bone Yard: Crystal",
-            "category": ["Warp Room 1", "Bone Yard Checks", "Crystals"]
+            "category": ["Warp Room 1 Checks", "Bone Yard Checks", "Crystal Checks"]
         },
         {
             "region": "Bone Yard",
             "name": "Bone Yard: Clear Gem (Box)",
-            "category": ["Warp Room 1", "Bone Yard Checks", "Clear Gems"]
+            "category": ["Warp Room 1 Checks", "Bone Yard Checks", "Clear Gem Checks", "Enable Clear Gems"]
         },
         {
             "region": "Bone Yard",
             "name": "Bone Yard: Clear Gem (Red Gem Path)",
-            "category": ["Warp Room 1", "Bone Yard Checks", "Clear Gems", "Colored Gems"],
+            "category": ["Warp Room 1 Checks", "Bone Yard Checks", "Clear Gem Checks", "Enable Clear Gems", "Enable Colored Gems"],
             "requires": "|Red Gem Event:1| and |Red Gem:1|"
         },
         {
             "region": "Bone Yard",
             "name": "Bone Yard: Sapphire Relic",
-            "category": ["Warp Room 1", "Bone Yard Checks", "Sapphire Relics"]
+            "category": ["Warp Room 1 Checks", "Bone Yard Checks", "Sapphire Relic Checks", "Enable Sapphire Relics"]
         },
         {
             "region": "Bone Yard",
             "name": "Bone Yard: Gold Relic",
-            "category": ["Warp Room 1", "Bone Yard Checks", "Gold Relics"],
+            "category": ["Warp Room 1 Checks", "Bone Yard Checks", "Gold Relic Checks", "Enable Gold Relics"],
             "requires": "({YamlCompare(gold_relic_checks == 1)} and |Running Shoes|) or {YamlCompare(gold_relic_checks == 2)}"
         },
         {
             "region": "Bone Yard",
             "name": "Bone Yard: Platinum Relic",
-            "category": ["Warp Room 1", "Bone Yard Checks", "Platinum Relics"],
+            "category": ["Warp Room 1 Checks", "Bone Yard Checks", "Platinum Relic Checks", "Enable Platinum Relics"],
             "requires": "({YamlCompare(platinum_relic_checks == 1)} and |Running Shoes|) or {YamlCompare(platinum_relic_checks == 2)}"
         },
         {
             "region": "Makin' Waves",
             "name": "Makin' Waves: Crystal",
-            "category": ["Warp Room 1", "Makin' Waves Checks", "Crystals"]
+            "category": ["Warp Room 1 Checks", "Makin' Waves Checks", "Crystal Checks"]
         },
         {
             "region": "Makin' Waves",
             "name": "Makin' Waves: Clear Gem (Box)",
-            "category": ["Warp Room 1", "Makin' Waves Checks", "Clear Gems"]
+            "category": ["Warp Room 1 Checks", "Makin' Waves Checks", "Clear Gem Checks", "Enable Clear Gems"]
         },
         {
             "region": "Makin' Waves",
             "name": "Makin' Waves: Sapphire Relic",
-            "category": ["Warp Room 1", "Makin' Waves Checks", "Sapphire Relics"]
+            "category": ["Warp Room 1 Checks", "Makin' Waves Checks", "Sapphire Relic Checks", "Enable Sapphire Relics"]
         },
         {
             "region": "Makin' Waves",
             "name": "Makin' Waves: Gold Relic",
-            "category": ["Warp Room 1", "Makin' Waves Checks", "Gold Relics"]
+            "category": ["Warp Room 1 Checks", "Makin' Waves Checks", "Gold Relic Checks", "Enable Gold Relics"]
         },
         {
             "region": "Makin' Waves",
             "name": "Makin' Waves: Platinum Relic",
-            "category": ["Warp Room 1", "Makin' Waves Checks", "Platinum Relics"]
+            "category": ["Warp Room 1 Checks", "Makin' Waves Checks", "Platinum Relic Checks", "Enable Platinum Relics"]
         },
         {
             "region": "Tiny Tiger",
             "name": "Tiny Tiger Defeated",
-            "category": ["Warp Room 1", "Boss Checks"]
+            "category": ["Warp Room 1 Checks", "Boss Checks"]
         },
         {
             "region": "Tiny Tiger",
             "name": "Tiny Tiger",
-            "category": ["Warp Room 1", "Goal Checks"],
+            "category": ["Warp Room 1 Checks", "Goal Checks"],
             "victory": true
         },
         {
             "region": "Gee Wiz",
             "name": "Gee Wiz: Crystal",
-            "category": ["Warp Room 2", "Gee Wiz Checks", "Crystals"]
+            "category": ["Warp Room 2 Checks", "Gee Wiz Checks", "Crystal Checks"]
         },
         {
             "region": "Gee Wiz",
             "name": "Gee Wiz: Clear Gem (Box)",
-            "category": ["Warp Room 2", "Gee Wiz Checks", "Clear Gems"]
+            "category": ["Warp Room 2 Checks", "Gee Wiz Checks", "Clear Gem Checks", "Enable Clear Gems"]
         },
         {
             "region": "Gee Wiz",
             "name": "Gee Wiz: Sapphire Relic",
-            "category": ["Warp Room 2", "Gee Wiz Checks", "Sapphire Relics"]
+            "category": ["Warp Room 2 Checks", "Gee Wiz Checks", "Sapphire Relic Checks", "Enable Sapphire Relics"]
         },
         {
             "region": "Gee Wiz",
             "name": "Gee Wiz: Gold Relic",
-            "category": ["Warp Room 2", "Gee Wiz Checks", "Gold Relics"],
+            "category": ["Warp Room 2 Checks", "Gee Wiz Checks", "Gold Relic Checks", "Enable Gold Relics"],
             "requires": "({YamlCompare(gold_relic_checks == 1)} and |Running Shoes|) or {YamlCompare(gold_relic_checks == 2)}"
         },
         {
             "region": "Gee Wiz",
             "name": "Gee Wiz: Platinum Relic",
-            "category": ["Warp Room 2", "Gee Wiz Checks", "Platinum Relics"],
+            "category": ["Warp Room 2 Checks", "Gee Wiz Checks", "Platinum Relic Checks", "Enable Platinum Relics"],
             "requires": "({YamlCompare(platinum_relic_checks == 1)} and |Running Shoes|) or {YamlCompare(platinum_relic_checks == 2)}"
         },
         {
             "region": "Hang'em High",
             "name": "Hang'em High: Crystal",
-            "category": ["Warp Room 2", "Hang'em High Checks", "Crystals"]
+            "category": ["Warp Room 2 Checks", "Hang'em High Checks", "Crystal Checks"]
         },
         {
             "region": "Hang'em High",
             "name": "Hang'em High: Clear Gem (Box)",
-            "category": ["Warp Room 2", "Hang'em High Checks", "Clear Gems"]
+            "category": ["Warp Room 2 Checks", "Hang'em High Checks", "Clear Gem Checks", "Enable Clear Gems"]
         },
         {
             "region": "Hang'em High",
             "name": "Hang'em High: Yellow Gem",
-            "category": ["Warp Room 2", "Hang'em High Checks", "Colored Gems", "Warp Room 6"],
+            "category": ["Warp Room 2 Checks", "Warp Room 6 Checks", "Hang'em High Checks", "Colored Gem Checks", "Enable Colored Gems", "Enable Sapphire Relics"],
             "requires": "|@Sapphire Relic Events:10| and |Sapphire Relic:10|"
         },
         {
             "region": "Hang'em High",
             "name": "Hang'em High: Sapphire Relic",
-            "category": ["Warp Room 2", "Hang'em High Checks", "Sapphire Relics"]
+            "category": ["Warp Room 2 Checks", "Hang'em High Checks", "Sapphire Relic Checks", "Enable Sapphire Relics"]
         },
         {
             "region": "Hang'em High",
             "name": "Hang'em High: Gold Relic",
-            "category": ["Warp Room 2", "Hang'em High Checks", "Gold Relics"],
+            "category": ["Warp Room 2 Checks", "Hang'em High Checks", "Gold Relic Checks", "Enable Gold Relics"],
             "requires": "({YamlCompare(gold_relic_checks == 1)} and |Running Shoes|) or {YamlCompare(gold_relic_checks == 2)}"
         },
         {
             "region": "Hang'em High",
             "name": "Hang'em High: Platinum Relic",
-            "category": ["Warp Room 2", "Hang'em High Checks", "Platinum Relics"],
+            "category": ["Warp Room 2 Checks", "Hang'em High Checks", "Platinum Relic Checks", "Enable Platinum Relics"],
             "requires": "({YamlCompare(platinum_relic_checks == 1)} and |Running Shoes|) or {YamlCompare(platinum_relic_checks == 2)}"
         },
         {
             "region": "Hog Ride",
             "name": "Hog Ride: Crystal",
-            "category": ["Warp Room 2", "Hog Ride Checks", "Crystals"]
+            "category": ["Warp Room 2 Checks", "Hog Ride Checks", "Crystal Checks"]
         },
         {
             "region": "Hog Ride",
             "name": "Hog Ride: Clear Gem (Box)",
-            "category": ["Warp Room 2", "Hog Ride Checks", "Clear Gems"]
+            "category": ["Warp Room 2 Checks", "Hog Ride Checks", "Clear Gem Checks", "Enable Clear Gems"]
         },
         {
             "region": "Hog Ride",
             "name": "Hog Ride: Sapphire Relic",
-            "category": ["Warp Room 2", "Hog Ride Checks", "Sapphire Relics"]
+            "category": ["Warp Room 2 Checks", "Hog Ride Checks", "Sapphire Relic Checks", "Enable Sapphire Relics"]
         },
         {
             "region": "Hog Ride",
             "name": "Hog Ride: Gold Relic",
-            "category": ["Warp Room 2", "Hog Ride Checks", "Gold Relics"]
+            "category": ["Warp Room 2 Checks", "Hog Ride Checks", "Gold Relic Checks", "Enable Gold Relics"]
         },
         {
             "region": "Hog Ride",
             "name": "Hog Ride: Platinum Relic",
-            "category": ["Warp Room 2", "Hog Ride Checks", "Platinum Relics"]
+            "category": ["Warp Room 2 Checks", "Hog Ride Checks", "Platinum Relic Checks", "Enable Platinum Relics"]
         },
         {
             "region": "Tomb Time",
             "name": "Tomb Time: Crystal",
-            "category": ["Warp Room 2", "Tomb TIme Checks", "Crystals"]
+            "category": ["Warp Room 2 Checks", "Tomb Time Checks", "Crystal Checks"]
         },
         {
             "region": "Tomb Time",
             "name": "Tomb Time: Clear Gem (Box)",
-            "category": ["Warp Room 2", "Tomb TIme Checks", "Clear Gems", "Colored Gems"],
+            "category": ["Warp Room 2 Checks", "Tomb Time Checks", "Clear Gem Checks", "Enable Clear Gems", "Enable Colored Gems"],
             "requires": "|Purple Gem Event:1| and |Purple Gem:1|"
         },
         {
             "region": "Tomb Time",
             "name": "Tomb Time: Clear Gem (Purple Gem Path)",
-            "category": ["Warp Room 2", "Tomb TIme Checks", "Clear Gems", "Colored Gems"],
+            "category": ["Warp Room 2 Checks", "Tomb Time Checks", "Clear Gem Checks", "Enable Clear Gems", "Enable Colored Gems"],
             "requires": "|Purple Gem Event:1| and |Purple Gem:1|"
         },
         {
             "region": "Tomb Time",
             "name": "Tomb Time: Sapphire Relic",
-            "category": ["Warp Room 2", "Tomb TIme Checks", "Sapphire Relics"]
+            "category": ["Warp Room 2 Checks", "Tomb Time Checks", "Sapphire Relic Checks", "Enable Sapphire Relics"]
         },
         {
             "region": "Tomb Time",
             "name": "Tomb Time: Gold Relic",
-            "category": ["Warp Room 2", "Tomb TIme Checks", "Gold Relics"],
+            "category": ["Warp Room 2 Checks", "Tomb Time Checks", "Gold Relic Checks", "Enable Gold Relics"],
             "requires": "({YamlCompare(gold_relic_checks == 1)} and |Running Shoes|) or {YamlCompare(gold_relic_checks == 2)}"
         },
         {
             "region": "Tomb Time",
             "name": "Tomb Time: Platinum Relic",
-            "category": ["Warp Room 2", "Tomb TIme Checks", "Platinum Relics"],
+            "category": ["Warp Room 2 Checks", "Tomb Time Checks", "Platinum Relic Checks", "Enable Platinum Relics"],
             "requires": "({YamlCompare(platinum_relic_checks == 1)} and |Running Shoes|) or {YamlCompare(platinum_relic_checks == 2)}"
         },
         {
             "region": "Midnight Run",
             "name": "Midnight Run: Crystal",
-            "category": ["Warp Room 2", "Midnight Run Checks", "Crystals"]
+            "category": ["Warp Room 2 Checks", "Midnight Run Checks", "Crystal Checks"]
         },
         {
             "region": "Midnight Run",
             "name": "Midnight Run: Clear Gem (Box)",
-            "category": ["Warp Room 2", "Midnight Run Checks", "Clear Gems"]
+            "category": ["Warp Room 2 Checks", "Midnight Run Checks", "Clear Gem Checks", "Enable Clear Gems"]
         },
         {
             "region": "Midnight Run",
             "name": "Midnight Run: Sapphire Relic",
-            "category": ["Warp Room 2", "Midnight Run Checks", "Sapphire Relics"]
+            "category": ["Warp Room 2 Checks", "Midnight Run Checks", "Sapphire Relic Checks", "Enable Sapphire Relics"]
         },
         {
             "region": "Midnight Run",
             "name": "Midnight Run: Gold Relic",
-            "category": ["Warp Room 2", "Midnight Run Checks", "Gold Relics"]
+            "category": ["Warp Room 2 Checks", "Midnight Run Checks", "Gold Relic Checks", "Enable Gold Relics"]
         },
         {
             "region": "Midnight Run",
             "name": "Midnight Run: Platinum Relic",
-            "category": ["Warp Room 2", "Midnight Run Checks", "Platinum Relics"]
+            "category": ["Warp Room 2 Checks", "Midnight Run Checks", "Platinum Relic Checks", "Enable Platinum Relics"]
         },
         {
             "region": "Dingodile",
             "name": "Dingodile Defeated",
-            "category": ["Warp Room 2", "Boss Checks"]
+            "category": ["Warp Room 2 Checks", "Boss Checks"]
         },
         {
             "region": "Dingodile",
             "name": "Dingodile",
-            "category": ["Warp Room 2", "Goal Checks"],
+            "category": ["Warp Room 2 Checks", "Goal Checks"],
             "victory": true
         },
         {
             "region": "Dino Might!",
             "name": "Dino Might!: Crystal",
-            "category": ["Warp Room 3", "Dino Might! Checks", "Crystals"]
+            "category": ["Warp Room 3 Checks", "Dino Might! Checks", "Crystal Checks"]
         },
         {
             "region": "Dino Might!",
             "name": "Dino Might!: Clear Gem (Box)",
-            "category": ["Warp Room 3", "Dino Might! Checks", "Clear Gems", "Colored Gems", "Warp Room 6"],
+            "category": ["Warp Room 3 Checks", "Dino Might! Checks", "Clear Gem Checks", "Enable Clear Gems", "Enable Colored Gems", "Enable Sapphire Relics"],
             "requires": "|Yellow Gem Event:1| and |Yellow Gem:1|"
         },
         {
             "region": "Dino Might!",
             "name": "Dino Might!: Clear Gem (Yellow Gem Path)",
-            "category": ["Warp Room 3", "Dino Might! Checks", "Clear Gems", "Colored Gems", "Warp Room 6"],
+            "category": ["Warp Room 3 Checks", "Dino Might! Checks", "Clear Gem Checks", "Enable Clear Gems", "Enable Colored Gems", "Enable Sapphire Relics"],
             "requires": "|Yellow Gem Event:1| and |Yellow Gem:1|"
         },
         {
             "region": "Dino Might!",
             "name": "Dino Might!: Sapphire Relic",
-            "category": ["Warp Room 3", "Dino Might! Checks", "Sapphire Relics"]
+            "category": ["Warp Room 3 Checks", "Dino Might! Checks", "Sapphire Relic Checks", "Enable Sapphire Relics"]
         },
         {
             "region": "Dino Might!",
             "name": "Dino Might!: Gold Relic",
-            "category": ["Warp Room 3", "Dino Might! Checks", "Gold Relics"],
+            "category": ["Warp Room 3 Checks", "Dino Might! Checks", "Gold Relic Checks", "Enable Gold Relics"],
             "requires": "({YamlCompare(gold_relic_checks == 1)} and |Running Shoes|) or {YamlCompare(gold_relic_checks == 2)}"
         },
         {
             "region": "Dino Might!",
             "name": "Dino Might!: Platinum Relic",
-            "category": ["Warp Room 3", "Dino Might! Checks", "Platinum Relics"],
+            "category": ["Warp Room 3 Checks", "Dino Might! Checks", "Platinum Relic Checks", "Enable Platinum Relics"],
             "requires": "({YamlCompare(platinum_relic_checks == 1)} and |Running Shoes|) or {YamlCompare(platinum_relic_checks == 2)}"
         },
         {
             "region": "Eggipus Rex",
             "name": "Eggipus Rex: Clear Gem",
-            "category": ["Warp Room 3", "Eggipus Rex", "Eggipus Rex Checks", "Clear Gems"]
+            "category": ["Warp Room 3 Checks", "Eggipus Rex Checks", "Clear Gem Checks", "Enable Clear Gems", "Enable Colored Gems", "Enable Sapphire Relics"]
         },
         {
             "region": "Eggipus Rex",
             "name": "Eggipus Rex: Sapphire Relic",
-            "category": ["Warp Room 3", "Eggipus Rex", "Eggipus Rex Checks", "Sapphire Relics"]
+            "category": ["Warp Room 3 Checks", "Eggipus Rex Checks", "Sapphire Relic Checks", "Enable Colored Gems", "Enable Sapphire Relics"]
         },
         {
             "region": "Eggipus Rex",
             "name": "Eggipus Rex: Gold Relic",
-            "category": ["Warp Room 3", "Eggipus Rex", "Eggipus Rex Checks", "Gold Relics"]
+            "category": ["Warp Room 3 Checks", "Eggipus Rex Checks", "Gold Relic Checks", "Enable Colored Gems", "Enable Sapphire Relics", "Enable Gold Relics"]
         },
         {
             "region": "Eggipus Rex",
             "name": "Eggipus Rex: Platinum Relic",
-            "category": ["Warp Room 3", "Eggipus Rex", "Eggipus Rex Checks", "Platinum Relics"]
+            "category": ["Warp Room 3 Checks", "Eggipus Rex Checks", "Platinum Relic Checks", "Enable Colored Gems", "Enable Sapphire Relics", "Enable Platinum Relics"]
         },
         {
             "region": "Deep Trouble",
             "name": "Deep Trouble: Crystal",
-            "category": ["Warp Room 3", "Deep Trouble Checks", "Crystals"]
+            "category": ["Warp Room 3 Checks", "Deep Trouble Checks", "Crystal Checks"]
         },
         {
             "region": "Deep Trouble",
             "name": "Deep Trouble: Clear Gem (Box)",
-            "category": ["Warp Room 3", "Deep Trouble Checks", "Clear Gems"]
+            "category": ["Warp Room 3 Checks", "Deep Trouble Checks", "Clear Gem Checks", "Enable Clear Gems"]
         },
         {
             "region": "Deep Trouble",
             "name": "Deep Trouble: Red Gem",
-            "category": ["Warp Room 3", "Deep Trouble Checks", "Colored Gems"]
+            "category": ["Warp Room 3 Checks", "Deep Trouble Checks", "Colored Gem Checks", "Enable Colored Gems"]
         },
         {
             "region": "Deep Trouble",
             "name": "Deep Trouble: Sapphire Relic",
-            "category": ["Warp Room 3", "Deep Trouble Checks", "Sapphire Relics"]
+            "category": ["Warp Room 3 Checks", "Deep Trouble Checks", "Sapphire Relic Checks", "Enable Sapphire Relics"]
         },
         {
             "region": "Deep Trouble",
             "name": "Deep Trouble: Gold Relic",
-            "category": ["Warp Room 3", "Deep Trouble Checks", "Gold Relics"]
+            "category": ["Warp Room 3 Checks", "Deep Trouble Checks", "Gold Relic Checks", "Enable Gold Relics"]
         },
         {
             "region": "Deep Trouble",
             "name": "Deep Trouble: Platinum Relic",
-            "category": ["Warp Room 3", "Deep Trouble Checks", "Platinum Relics"]
+            "category": ["Warp Room 3 Checks", "Deep Trouble Checks", "Platinum Relic Checks", "Enable Platinum Relics"]
         },
         {
             "region": "High Time",
             "name": "High Time: Crystal",
-            "category": ["Warp Room 3", "High Time Checks", "Crystals"]
+            "category": ["Warp Room 3 Checks", "High Time Checks", "Crystal Checks"]
         },
         {
             "region": "High Time",
             "name": "High Time: Clear Gem (Box)",
-            "category": ["Warp Room 3", "High Time Checks", "Clear Gems"]
+            "category": ["Warp Room 3 Checks", "High Time Checks", "Clear Gem Checks", "Enable Clear Gems"]
         },
         {
             "region": "High Time",
             "name": "High Time: Purple Gem",
-            "category": ["Warp Room 3", "High Time Checks", "Colored Gems"]
+            "category": ["Warp Room 3 Checks", "High Time Checks", "Colored Gem Checks", "Enable Colored Gems"]
         },
         {
             "region": "High Time",
             "name": "High Time: Sapphire Relic",
-            "category": ["Warp Room 3", "High Time Checks", "Sapphire Relics"]
+            "category": ["Warp Room 3 Checks", "High Time Checks", "Sapphire Relic Checks", "Enable Sapphire Relics"]
         },
         {
             "region": "High Time",
             "name": "High Time: Gold Relic",
-            "category": ["Warp Room 3", "High Time Checks", "Gold Relics"],
+            "category": ["Warp Room 3 Checks", "High Time Checks", "Gold Relic Checks", "Enable Gold Relics"],
             "requires": "({YamlCompare(gold_relic_checks == 1)} and |Running Shoes|) or {YamlCompare(gold_relic_checks == 2)}"
         },
         {
             "region": "High Time",
             "name": "High Time: Platinum Relic",
-            "category": ["Warp Room 3", "High Time Checks", "Platinum Relics"],
+            "category": ["Warp Room 3 Checks", "High Time Checks", "Platinum Relic Checks", "Enable Platinum Relics"],
             "requires": "({YamlCompare(platinum_relic_checks == 1)} and |Running Shoes|) or {YamlCompare(platinum_relic_checks == 2)}"
         },
         {
             "region": "Road Crash",
             "name": "Road Crash: Crystal",
-            "category": ["Warp Room 3", "Road Crash Checks", "Crystals"]
+            "category": ["Warp Room 3 Checks", "Road Crash Checks", "Crystal Checks"]
         },
         {
             "region": "Road Crash",
             "name": "Road Crash: Clear Gem (Box)",
-            "category": ["Warp Room 3", "Road Crash Checks", "Clear Gems"]
+            "category": ["Warp Room 3 Checks", "Road Crash Checks", "Clear Gem Checks", "Enable Clear Gems"]
         },
         {
             "region": "Road Crash",
             "name": "Road Crash: Sapphire Relic",
-            "category": ["Warp Room 3", "Road Crash Checks", "Sapphire Relics"]
+            "category": ["Warp Room 3 Checks", "Road Crash Checks", "Sapphire Relic Checks", "Enable Sapphire Relics"]
         },
         {
             "region": "Road Crash",
             "name": "Road Crash: Gold Relic",
-            "category": ["Warp Room 3", "Road Crash Checks", "Gold Relics"]
+            "category": ["Warp Room 3 Checks", "Road Crash Checks", "Gold Relic Checks", "Enable Gold Relics"]
         },
         {
             "region": "Road Crash",
             "name": "Road Crash: Platinum Relic",
-            "category": ["Warp Room 3", "Road Crash Checks", "Platinum Relics"]
+            "category": ["Warp Room 3 Checks", "Road Crash Checks", "Platinum Relic Checks", "Enable Platinum Relics"]
         },
         {
             "region": "Hot Coco",
             "name": "Hot Coco: Clear Gem (Box)",
-            "category": ["Warp Room 3", "Hot Coco Checks", "Clear Gems"]
+            "category": ["Warp Room 3 Checks", "Hot Coco Checks", "Clear Gem Checks", "Enable Clear Gems"]
         },
         {
             "region": "Hot Coco",
             "name": "Hot Coco: Sapphire Relic",
-            "category": ["Warp Room 3", "Hot Coco Checks", "Sapphire Relics"]
+            "category": ["Warp Room 3 Checks", "Hot Coco Checks", "Sapphire Relic Checks", "Enable Sapphire Relics"]
         },
         {
             "region": "Hot Coco",
             "name": "Hot Coco: Gold Relic",
-            "category": ["Warp Room 3", "Hot Coco Checks", "Gold Relics"]
+            "category": ["Warp Room 3 Checks", "Hot Coco Checks", "Gold Relic Checks", "Enable Gold Relics"]
         },
         {
             "region": "Hot Coco",
             "name": "Hot Coco: Platinum Relic",
-            "category": ["Warp Room 3", "Hot Coco Checks", "Platinum Relics"]
+            "category": ["Warp Room 3 Checks", "Hot Coco Checks", "Platinum Relic Checks", "Enable Platinum Relics"]
         },
         {
             "region": "Double Header",
             "name": "Double Header: Crystal",
-            "category": ["Warp Room 3", "Double Header Checks", "Crystals"]
+            "category": ["Warp Room 3 Checks", "Double Header Checks", "Crystal Checks"]
         },
         {
             "region": "Double Header",
             "name": "Double Header: Clear Gem (Box)",
-            "category": ["Warp Room 3", "Double Header Checks", "Clear Gems"]
+            "category": ["Warp Room 3 Checks", "Double Header Checks", "Clear Gem Checks", "Enable Clear Gems"]
         },
         {
             "region": "Double Header",
             "name": "Double Header: Sapphire Relic",
-            "category": ["Warp Room 3", "Double Header Checks", "Sapphire Relics"]
+            "category": ["Warp Room 3 Checks", "Double Header Checks", "Sapphire Relic Checks", "Enable Sapphire Relics"]
         },
         {
             "region": "Double Header",
             "name": "Double Header: Gold Relic",
-            "category": ["Warp Room 3", "Double Header Checks", "Gold Relics"],
+            "category": ["Warp Room 3 Checks", "Double Header Checks", "Gold Relic Checks", "Enable Gold Relics"],
             "requires": "({YamlCompare(gold_relic_checks == 1)} and |Running Shoes|) or {YamlCompare(gold_relic_checks == 2)}"
         },
         {
             "region": "Double Header",
             "name": "Double Header: Platinum Relic",
-            "category": ["Warp Room 3", "Double Header Checks", "Platinum Relics"],
+            "category": ["Warp Room 3 Checks", "Double Header Checks", "Platinum Relic Checks", "Enable Platinum Relics"],
             "requires": "({YamlCompare(platinum_relic_checks == 1)} and |Running Shoes|) or {YamlCompare(platinum_relic_checks == 2)}"
         },
         {
             "region": "N. Tropy",
             "name": "N. Tropy Defeated",
-            "category": ["Warp Room 3", "Boss Checks"]
+            "category": ["Warp Room 3 Checks", "Boss Checks"]
         },
         {
             "region": "N. Tropy",
             "name": "N. Tropy",
-            "category": ["Warp Room 3", "Goal Checks"],
+            "category": ["Warp Room 3 Checks", "Goal Checks"],
             "victory": true
         },
         {
             "region": "Sphynxinator",
             "name": "Sphynxinator: Crystal",
-            "category": ["Warp Room 4", "Sphynxinator Checks", "Crystals"]
+            "category": ["Warp Room 4 Checks", "Sphynxinator Checks", "Crystal Checks"]
         },
         {
             "region": "Sphynxinator",
             "name": "Sphynxinator: Clear Gem (Box)",
-            "category": ["Warp Room 4", "Sphynxinator Checks", "Clear Gems"]
+            "category": ["Warp Room 4 Checks", "Sphynxinator Checks", "Clear Gem Checks", "Enable Clear Gems"]
         },
         {
             "region": "Sphynxinator",
             "name": "Sphynxinator: Clear Gem (Blue Gem Path)",
-            "category": ["Warp Room 4", "Sphynxinator Checks", "Clear Gems", "Colored Gems"],
+            "category": ["Warp Room 4 Checks", "Sphynxinator Checks", "Clear Gem Checks", "Enable Clear Gems", "Enable Colored Gems"],
             "requires": "|Blue Gem Event:1| and |Blue Gem:1|"
         },
         {
             "region": "Sphynxinator",
             "name": "Sphynxinator: Sapphire Relic",
-            "category": ["Warp Room 4", "Sphynxinator Checks", "Sapphire Relics"]
+            "category": ["Warp Room 4 Checks", "Sphynxinator Checks", "Sapphire Relic Checks", "Enable Sapphire Relics"]
         },
         {
             "region": "Sphynxinator",
             "name": "Sphynxinator: Gold Relic",
-            "category": ["Warp Room 4", "Sphynxinator Checks", "Gold Relics"],
+            "category": ["Warp Room 4 Checks", "Sphynxinator Checks", "Gold Relic Checks", "Enable Gold Relics"],
             "requires": "({YamlCompare(gold_relic_checks == 1)} and |Running Shoes|) or {YamlCompare(gold_relic_checks == 2)}"
         },
         {
             "region": "Sphynxinator",
             "name": "Sphynxinator: Platinum Relic",
-            "category": ["Warp Room 4", "Sphynxinator Checks", "Platinum Relics"],
+            "category": ["Warp Room 4 Checks", "Sphynxinator Checks", "Platinum Relic Checks", "Enable Platinum Relics"],
             "requires": "({YamlCompare(platinum_relic_checks == 1)} and |Running Shoes|) or {YamlCompare(platinum_relic_checks == 2)}"
         },
         {
             "region": "Bye Bye Blimps",
             "name": "Bye Bye Blimps: Crystal",
-            "category": ["Warp Room 4", "Bye Bye Blimps Checks", "Crystals"]
+            "category": ["Warp Room 4 Checks", "Bye Bye Blimps Checks", "Crystal Checks"]
         },
         {
             "region": "Bye Bye Blimps",
             "name": "Bye Bye Blimps: Clear Gem (Box)",
-            "category": ["Warp Room 4", "Bye Bye Blimps Checks", "Clear Gems"]
+            "category": ["Warp Room 4 Checks", "Bye Bye Blimps Checks", "Clear Gem Checks", "Enable Clear Gems"]
         },
         {
             "region": "Bye Bye Blimps",
             "name": "Bye Bye Blimps: Sapphire Relic",
-            "category": ["Warp Room 4", "Bye Bye Blimps Checks", "Sapphire Relics"]
+            "category": ["Warp Room 4 Checks", "Bye Bye Blimps Checks", "Sapphire Relic Checks", "Enable Sapphire Relics"]
         },
         {
             "region": "Bye Bye Blimps",
             "name": "Bye Bye Blimps: Gold Relic",
-            "category": ["Warp Room 4", "Bye Bye Blimps Checks", "Gold Relics"]
+            "category": ["Warp Room 4 Checks", "Bye Bye Blimps Checks", "Gold Relic Checks", "Enable Gold Relics"]
         },
         {
             "region": "Bye Bye Blimps",
             "name": "Bye Bye Blimps: Platinum Relic",
-            "category": ["Warp Room 4", "Bye Bye Blimps Checks", "Platinum Relics"]
+            "category": ["Warp Room 4 Checks", "Bye Bye Blimps Checks", "Platinum Relic Checks", "Enable Platinum Relics"]
         },
         {
             "region": "Tell No Tales",
             "name": "Tell No Tales: Crystal",
-            "category": ["Warp Room 4", "Tell No Tales Checks", "Crystals"]
+            "category": ["Warp Room 4 Checks", "Tell No Tales Checks", "Crystal Checks"]
         },
         {
             "region": "Tell No Tales",
             "name": "Tell No Tales: Clear Gem (Box)",
-            "category": ["Warp Room 4", "Tell No Tales Checks", "Clear Gems"]
+            "category": ["Warp Room 4 Checks", "Tell No Tales Checks", "Clear Gem Checks", "Enable Clear Gems"]
         },
         {
             "region": "Tell No Tales",
             "name": "Tell No Tales: Sapphire Relic",
-            "category": ["Warp Room 4", "Tell No Tales Checks", "Sapphire Relics"]
+            "category": ["Warp Room 4 Checks", "Tell No Tales Checks", "Sapphire Relic Checks", "Enable Sapphire Relics"]
         },
         {
             "region": "Tell No Tales",
             "name": "Tell No Tales: Gold Relic",
-            "category": ["Warp Room 4", "Tell No Tales Checks", "Gold Relics"]
+            "category": ["Warp Room 4 Checks", "Tell No Tales Checks", "Gold Relic Checks", "Enable Gold Relics"]
         },
         {
             "region": "Tell No Tales",
             "name": "Tell No Tales: Platinum Relic",
-            "category": ["Warp Room 4", "Tell No Tales Checks", "Platinum Relics"]
+            "category": ["Warp Room 4 Checks", "Tell No Tales Checks", "Platinum Relic Checks", "Enable Platinum Relics"]
         },
         {
             "region": "Future Frenzy",
             "name": "Future Frenzy: Crystal",
-            "category": ["Warp Room 4", "Future Frenzy Checks", "Crystals"]
+            "category": ["Warp Room 4 Checks", "Future Frenzy Checks", "Crystal Checks"]
         },
         {
             "region": "Future Frenzy",
             "name": "Future Frenzy: Clear Gem (Box)",
-            "category": ["Warp Room 4", "Future Frenzy Checks", "Clear Gems", "Warp Room 6"],
+            "category": ["Warp Room 4 Checks", "Warp Room 6 Checks", "Future Frenzy Checks", "Clear Gem Checks", "Enable Clear Gems", "Enable Sapphire Relics"],
             "requires": "|@Sapphire Relic Events:20| and |Sapphire Relic:20|"
         },
         {
             "region": "Future Frenzy",
             "name": "Future Frenzy: Clear Gem (Secret Entrance)",
-            "category": ["Warp Room 4", "Future Frenzy Checks", "Clear Gems", "Warp Room 6"],
+            "category": ["Warp Room 4 Checks", "Warp Room 6 Checks", "Future Frenzy Checks", "Clear Gem Checks", "Enable Clear Gems", "Enable Sapphire Relics"],
             "requires": "|@Sapphire Relic Events:20| and |Sapphire Relic:20|"
         },
         {
             "region": "Future Frenzy",
             "name": "Future Frenzy: Sapphire Relic",
-            "category": ["Warp Room 4", "Future Frenzy Checks", "Sapphire Relics"]
+            "category": ["Warp Room 4 Checks", "Future Frenzy Checks", "Sapphire Relic Checks", "Enable Sapphire Relics"]
         },
         {
             "region": "Future Frenzy",
             "name": "Future Frenzy: Gold Relic",
-            "category": ["Warp Room 4", "Future Frenzy Checks", "Gold Relics"],
+            "category": ["Warp Room 4 Checks", "Future Frenzy Checks", "Gold Relic Checks", "Enable Gold Relics"],
             "requires": "({YamlCompare(gold_relic_checks == 1)} and |Running Shoes|) or {YamlCompare(gold_relic_checks == 2)}"
         },
         {
             "region": "Future Frenzy",
             "name": "Future Frenzy: Platinum Relic",
-            "category": ["Warp Room 4", "Future Frenzy Checks", "Platinum Relics"],
+            "category": ["Warp Room 4 Checks", "Future Frenzy Checks", "Platinum Relic Checks", "Enable Platinum Relics"],
             "requires": "({YamlCompare(platinum_relic_checks == 1)} and |Running Shoes|) or {YamlCompare(platinum_relic_checks == 2)}"
         },
         {
             "region": "Tomb Wader",
             "name": "Tomb Wader: Crystal",
-            "category": ["Warp Room 4", "Tomb Wader Checks", "Crystals"]
+            "category": ["Warp Room 4 Checks", "Tomb Wader Checks", "Crystal Checks"]
         },
         {
             "region": "Tomb Wader",
             "name": "Tomb Wader: Clear Gem (Box)",
-            "category": ["Warp Room 4", "Tomb Wader Checks", "Clear Gems"]
+            "category": ["Warp Room 4 Checks", "Tomb Wader Checks", "Clear Gem Checks", "Enable Clear Gems"]
         },
         {
             "region": "Tomb Wader",
             "name": "Tomb Wader: Blue Gem",
-            "category": ["Warp Room 4", "Tomb Wader Checks", "Colored Gems"]
+            "category": ["Warp Room 4 Checks", "Tomb Wader Checks", "Colored Gem Checks", "Enable Colored Gems"]
         },
         {
             "region": "Tomb Wader",
             "name": "Tomb Wader: Sapphire Relic",
-            "category": ["Warp Room 4", "Tomb Wader Checks", "Sapphire Relics"]
+            "category": ["Warp Room 4 Checks", "Tomb Wader Checks", "Sapphire Relic Checks", "Enable Sapphire Relics"]
         },
         {
             "region": "Tomb Wader",
             "name": "Tomb Wader: Gold Relic",
-            "category": ["Warp Room 4", "Tomb Wader Checks", "Gold Relics"],
+            "category": ["Warp Room 4 Checks", "Tomb Wader Checks", "Gold Relic Checks", "Enable Gold Relics"],
             "requires": "({YamlCompare(gold_relic_checks == 1)} and |Running Shoes|) or {YamlCompare(gold_relic_checks == 2)}"
         },
         {
             "region": "Tomb Wader",
             "name": "Tomb Wader: Platinum Relic",
-            "category": ["Warp Room 4", "Tomb Wader Checks", "Platinum Relics"],
+            "category": ["Warp Room 4 Checks", "Tomb Wader Checks", "Platinum Relic Checks", "Enable Platinum Relics"],
             "requires": "({YamlCompare(platinum_relic_checks == 1)} and |Running Shoes|) or {YamlCompare(platinum_relic_checks == 2)}"
         },
         {
             "region": "N. Gin",
             "name": "N. Gin Defeated",
-            "category": ["Warp Room 4", "Boss Checks"]
+            "category": ["Warp Room 4 Checks", "Boss Checks"]
         },
         {
             "region": "N. Gin",
             "name": "N. Gin",
-            "category": ["Warp Room 4", "Goal Checks"],
+            "category": ["Warp Room 4 Checks", "Goal Checks"],
             "victory": true
         },
         {
             "region": "Gone Tomorrow",
             "name": "Gone Tomorrow: Crystal",
-            "category": ["Warp Room 5", "Gone Tomorrow Checks", "Crystals"]
+            "category": ["Warp Room 5 Checks", "Gone Tomorrow Checks", "Crystal Checks"]
         },
         {
             "region": "Gone Tomorrow",
             "name": "Gone Tomorrow: Clear Gem (Box)",
-            "category": ["Warp Room 5", "Gone Tomorrow Checks", "Clear Gems", "Colored Gems"],
+            "category": ["Warp Room 5 Checks", "Gone Tomorrow Checks", "Clear Gem Checks", "Enable Clear Gems", "Enable Colored Gems"],
             "requires": "|Green Gem Event:1| and |Green Gem:1|"
         },
         {
             "region": "Gone Tomorrow",
             "name": "Gone Tomorrow: Clear Gem (Green Gem Path)",
-            "category": ["Warp Room 5", "Gone Tomorrow Checks", "Clear Gems", "Colored Gems"],
+            "category": ["Warp Room 5 Checks", "Gone Tomorrow Checks", "Clear Gem Checks", "Enable Clear Gems", "Enable Colored Gems"],
             "requires": "|Green Gem Event:1| and |Green Gem:1|"
         },
         {
             "region": "Gone Tomorrow",
             "name": "Gone Tomorrow: Sapphire Relic",
-            "category": ["Warp Room 5", "Gone Tomorrow Checks", "Sapphire Relics"]
+            "category": ["Warp Room 5 Checks", "Gone Tomorrow Checks", "Sapphire Relic Checks", "Enable Sapphire Relics"]
         },
         {
             "region": "Gone Tomorrow",
             "name": "Gone Tomorrow: Gold Relic",
-            "category": ["Warp Room 5", "Gone Tomorrow Checks", "Gold Relics"],
+            "category": ["Warp Room 5 Checks", "Gone Tomorrow Checks", "Gold Relic Checks", "Enable Gold Relics"],
             "requires": "({YamlCompare(gold_relic_checks == 1)} and |Running Shoes|) or {YamlCompare(gold_relic_checks == 2)}"
         },
         {
             "region": "Gone Tomorrow",
             "name": "Gone Tomorrow: Platinum Relic",
-            "category": ["Warp Room 5", "Gone Tomorrow Checks", "Platinum Relics"],
+            "category": ["Warp Room 5 Checks", "Gone Tomorrow Checks", "Platinum Relic Checks", "Enable Platinum Relics"],
             "requires": "({YamlCompare(platinum_relic_checks == 1)} and |Running Shoes|) or {YamlCompare(platinum_relic_checks == 2)}"
         },
         {
             "region": "Orange Asphalt",
             "name": "Orange Asphalt: Crystal",
-            "category": ["Warp Room 5", "Orange Asphalt Checks", "Crystals"]
+            "category": ["Warp Room 5 Checks", "Orange Asphalt Checks", "Crystal Checks"]
         },
         {
             "region": "Orange Asphalt",
             "name": "Orange Asphalt: Clear Gem (Box)",
-            "category": ["Warp Room 5", "Orange Asphalt Checks", "Clear Gems"]
+            "category": ["Warp Room 5 Checks", "Orange Asphalt Checks", "Clear Gem Checks", "Enable Clear Gems"]
         },
         {
             "region": "Orange Asphalt",
             "name": "Orange Asphalt: Sapphire Relic",
-            "category": ["Warp Room 5", "Orange Asphalt Checks", "Sapphire Relics"]
+            "category": ["Warp Room 5 Checks", "Orange Asphalt Checks", "Sapphire Relic Checks", "Enable Sapphire Relics"]
         },
         {
             "region": "Orange Asphalt",
             "name": "Orange Asphalt: Gold Relic",
-            "category": ["Warp Room 5", "Orange Asphalt Checks", "Gold Relics"]
+            "category": ["Warp Room 5 Checks", "Orange Asphalt Checks", "Gold Relic Checks", "Enable Gold Relics"]
         },
         {
             "region": "Orange Asphalt",
             "name": "Orange Asphalt: Platinum Relic",
-            "category": ["Warp Room 5", "Orange Asphalt Checks", "Platinum Relics"]
+            "category": ["Warp Room 5 Checks", "Orange Asphalt Checks", "Platinum Relic Checks", "Enable Platinum Relics"]
         },
         {
             "region": "Flaming Passion",
             "name": "Flaming Passion: Crystal",
-            "category": ["Warp Room 5", "Flaming Passion Checks", "Crystals"]
+            "category": ["Warp Room 5 Checks", "Flaming Passion Checks", "Crystal Checks"]
         },
         {
             "region": "Flaming Passion",
             "name": "Flaming Passion: Clear Gem (Box)",
-            "category": ["Warp Room 5", "Flaming Passion Checks", "Clear Gems"]
+            "category": ["Warp Room 5 Checks", "Flaming Passion Checks", "Clear Gem Checks", "Enable Clear Gems"]
         },
         {
             "region": "Flaming Passion",
             "name": "Flaming Passion: Green Gem",
-            "category": ["Warp Room 5", "Flaming Passion Checks", "Colored Gems"]
+            "category": ["Warp Room 5 Checks", "Flaming Passion Checks", "Colored Gem Checks", "Enable Colored Gems"]
         },
         {
             "region": "Flaming Passion",
             "name": "Flaming Passion: Sapphire Relic",
-            "category": ["Warp Room 5", "Flaming Passion Checks", "Sapphire Relics"]
+            "category": ["Warp Room 5 Checks", "Flaming Passion Checks", "Sapphire Relic Checks", "Enable Sapphire Relics"]
         },
         {
             "region": "Flaming Passion",
             "name": "Flaming Passion: Gold Relic",
-            "category": ["Warp Room 5", "Flaming Passion Checks", "Gold Relics"],
+            "category": ["Warp Room 5 Checks", "Flaming Passion Checks", "Gold Relic Checks", "Enable Gold Relics"],
             "requires": "({YamlCompare(gold_relic_checks == 1)} and |Running Shoes|) or {YamlCompare(gold_relic_checks == 2)}"
         },
         {
             "region": "Flaming Passion",
             "name": "Flaming Passion: Platinum Relic",
-            "category": ["Warp Room 5", "Flaming Passion Checks", "Platinum Relics"],
+            "category": ["Warp Room 5 Checks", "Flaming Passion Checks", "Platinum Relic Checks", "Enable Platinum Relics"],
             "requires": "({YamlCompare(platinum_relic_checks == 1)} and |Running Shoes|) or {YamlCompare(platinum_relic_checks == 2)}"
         },
         {
             "region": "Mad Bombers",
             "name": "Mad Bombers: Crystal",
-            "category": ["Warp Room 5", "Mad Bombers Checks", "Crystals"]
+            "category": ["Warp Room 5 Checks", "Mad Bombers Checks", "Crystal Checks"]
         },
         {
             "region": "Mad Bombers",
             "name": "Mad Bombers: Clear Gem (Box)",
-            "category": ["Warp Room 5", "Mad Bombers Checks", "Clear Gems"]
+            "category": ["Warp Room 5 Checks", "Mad Bombers Checks", "Clear Gem Checks", "Enable Clear Gems"]
         },
         {
             "region": "Mad Bombers",
             "name": "Mad Bombers: Sapphire Relic",
-            "category": ["Warp Room 5", "Mad Bombers Checks", "Sapphire Relics"]
+            "category": ["Warp Room 5 Checks", "Mad Bombers Checks", "Sapphire Relic Checks", "Enable Sapphire Relics"]
         },
         {
             "region": "Mad Bombers",
             "name": "Mad Bombers: Gold Relic",
-            "category": ["Warp Room 5", "Mad Bombers Checks", "Gold Relics"]
+            "category": ["Warp Room 5 Checks", "Mad Bombers Checks", "Gold Relic Checks", "Enable Gold Relics"]
         },
         {
             "region": "Mad Bombers",
             "name": "Mad Bombers: Platinum Relic",
-            "category": ["Warp Room 5", "Mad Bombers Checks", "Platinum Relics"]
+            "category": ["Warp Room 5 Checks", "Mad Bombers Checks", "Platinum Relic Checks", "Enable Platinum Relics"]
         },
         {
             "region": "Bug Lite",
             "name": "Bug Lite: Crystal",
-            "category": ["Warp Room 5", "Bug Lite Checks", "Crystals"]
+            "category": ["Warp Room 5 Checks", "Bug Lite Checks", "Crystal Checks"]
         },
         {
             "region": "Bug Lite",
             "name": "Bug Lite: Clear Gem (Box)",
-            "category": ["Warp Room 5", "Bug Lite Checks", "Clear Gems"]
+            "category": ["Warp Room 5 Checks", "Bug Lite Checks", "Clear Gem Checks", "Enable Clear Gems"]
         },
         {
             "region": "Bug Lite",
             "name": "Bug Lite: Clear Gem (Colored Gem Path)",
-            "category": ["Warp Room 5", "Bug Lite Checks", "Clear Gems", "Colored Gems", "Warp Room 6"],
-            "requires": "|@Colored Gem Events:5| and |@Colored Gems:5|"
+            "category": ["Warp Room 5 Checks", "Bug Lite Checks", "Clear Gem Checks", "Enable Clear Gems", "Enable Colored Gems", "Enable Sapphire Relics"],
+            "requires": "|@Colored Gem Events:5| and |@Colored Gem Items:5|"
         },
         {
             "region": "Bug Lite",
             "name": "Bug Lite: Sapphire Relic",
-            "category": ["Warp Room 5", "Bug Lite Checks", "Sapphire Relics"]
+            "category": ["Warp Room 5 Checks", "Bug Lite Checks", "Sapphire Relic Checks", "Enable Sapphire Relics"]
         },
         {
             "region": "Bug Lite",
             "name": "Bug Lite: Gold Relic",
-            "category": ["Warp Room 5", "Bug Lite Checks", "Gold Relics"],
+            "category": ["Warp Room 5 Checks", "Bug Lite Checks", "Gold Relic Checks", "Enable Gold Relics"],
             "requires": "({YamlCompare(gold_relic_checks == 1)} and |Running Shoes|) or {YamlCompare(gold_relic_checks == 2)}"
         },
         {
             "region": "Bug Lite",
             "name": "Bug Lite: Platinum Relic",
-            "category": ["Warp Room 5", "Bug Lite Checks", "Platinum Relics"],
+            "category": ["Warp Room 5 Checks", "Bug Lite Checks", "Platinum Relic Checks", "Enable Platinum Relics"],
             "requires": "({YamlCompare(platinum_relic_checks == 1)} and |Running Shoes|) or {YamlCompare(platinum_relic_checks == 2)}"
         },
         {
             "region": "Neo Cortex",
             "name": "Neo Cortex Defeated",
-            "category": ["Warp Room 5", "Boss Checks"]
+            "category": ["Warp Room 5 Checks", "Boss Checks"]
         },
         {
             "region": "Neo Cortex",
             "name": "Neo Cortex",
-            "category": ["Warp Room 5", "Goal Checks"],
+            "category": ["Warp Room 5 Checks", "Goal Checks"],
             "victory": true
         },
         {
             "region": "Ski Crazed",
             "name": "Ski Crazed: Clear Gem (Box)",
-            "category": ["Warp Room 6", "Ski Crazed", "Ski Crazed Checks", "Clear Gems"]
+            "category": ["Warp Room 6 Checks", "Ski Crazed Checks", "Clear Gem Checks", "Enable Clear Gems", "Enable Sapphire Relics"]
         },
         {
             "region": "Ski Crazed",
             "name": "Ski Crazed: Sapphire Relic",
-            "category": ["Warp Room 6", "Ski Crazed", "Ski Crazed Checks", "Sapphire Relics"]
+            "category": ["Warp Room 6 Checks", "Ski Crazed Checks", "Sapphire Relic Checks", "Enable Sapphire Relics"]
         },
         {
             "region": "Ski Crazed",
             "name": "Ski Crazed: Gold Relic",
-            "category": ["Warp Room 6", "Ski Crazed", "Ski Crazed Checks", "Gold Relics"]
+            "category": ["Warp Room 6 Checks", "Ski Crazed Checks", "Gold Relic Checks", "Enable Gold Relics", "Enable Sapphire Relics"]
         },
         {
             "region": "Ski Crazed",
             "name": "Ski Crazed: Platinum Relic",
-            "category": ["Warp Room 6", "Ski Crazed", "Ski Crazed Checks", "Platinum Relics"]
+            "category": ["Warp Room 6 Checks", "Ski Crazed Checks", "Platinum Relic Checks", "Enable Platinum Relics", "Enable Sapphire Relics"]
         },
         {
             "region": "Area 51?",
             "name": "Area 51?: Clear Gem (Win)",
-            "category": ["Warp Room 6", "Area 51?", "Area 51? Checks", "Clear Gems"]
+            "category": ["Warp Room 6 Checks", "Area 51? Checks", "Clear Gem Checks", "Enable Clear Gems", "Enable Sapphire Relics"]
         },
         {
             "region": "Area 51?",
             "name": "Area 51?: Clear Gem (Box)",
-            "category": ["Warp Room 6", "Area 51?", "Area 51? Checks", "Clear Gems"]
+            "category": ["Warp Room 6 Checks", "Area 51? Checks", "Clear Gem Checks", "Enable Clear Gems", "Enable Sapphire Relics"]
         },
         {
             "region": "Area 51?",
             "name": "Area 51?: Sapphire Relic",
-            "category": ["Warp Room 6", "Area 51?", "Area 51? Checks", "Sapphire Relics"]
+            "category": ["Warp Room 6 Checks", "Area 51? Checks", "Sapphire Relic Checks", "Enable Sapphire Relics"]
         },
         {
             "region": "Area 51?",
             "name": "Area 51?: Gold Relic",
-            "category": ["Warp Room 6", "Area 51?", "Area 51? Checks", "Gold Relics"]
+            "category": ["Warp Room 6 Checks", "Area 51? Checks", "Gold Relic Checks", "Enable Gold Relics", "Enable Sapphire Relics"]
         },
         {
             "region": "Area 51?",
             "name": "Area 51?: Platinum Relic",
-            "category": ["Warp Room 6", "Area 51?", "Area 51? Checks", "Platinum Relics"]
+            "category": ["Warp Room 6 Checks", "Area 51? Checks", "Platinum Relic Checks", "Enable Platinum Relics", "Enable Sapphire Relics"]
         },
         {
             "region": "Rings of Power",
             "name": "Rings of Power: Clear Gem (Win)",
-            "category": ["Warp Room 6", "Rings of Power", "Rings of Power Checks", "Clear Gems"]
+            "category": ["Warp Room 6 Checks", "Rings of Power Checks", "Clear Gem Checks", "Enable Clear Gems", "Enable Sapphire Relics"]
         },
         {
             "region": "Rings of Power",
             "name": "Rings of Power: Clear Gem (Box)",
-            "category": ["Warp Room 6", "Rings of Power", "Rings of Power Checks", "Clear Gems"]
+            "category": ["Warp Room 6 Checks", "Rings of Power Checks", "Clear Gem Checks", "Enable Clear Gems", "Enable Sapphire Relics"]
         },
         {
             "region": "Rings of Power",
             "name": "Rings of Power: Sapphire Relic",
-            "category": ["Warp Room 6", "Rings of Power", "Rings of Power Checks", "Sapphire Relics"]
+            "category": ["Warp Room 6 Checks", "Rings of Power Checks", "Sapphire Relic Checks", "Enable Sapphire Relics"]
         },
         {
             "region": "Rings of Power",
             "name": "Rings of Power: Gold Relic",
-            "category": ["Warp Room 6", "Rings of Power", "Rings of Power Checks", "Gold Relics"]
+            "category": ["Warp Room 6 Checks", "Rings of Power Checks", "Gold Relic Checks", "Enable Gold Relics", "Enable Sapphire Relics"]
         },
         {
             "region": "Rings of Power",
             "name": "Rings of Power: Platinum Relic",
-            "category": ["Warp Room 6", "Rings of Power", "Rings of Power Checks", "Platinum Relics"]
+            "category": ["Warp Room 6 Checks", "Rings of Power Checks", "Platinum Relic Checks", "Enable Platinum Relics", "Enable Sapphire Relics"]
         }
     ]
 }

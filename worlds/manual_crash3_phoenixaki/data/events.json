@@ -89,7 +89,7 @@
         {
             "name": "Bone Yard Clear Gem Event 2",
             "copy_location": "Bone Yard: Clear Gem (Red Gem Path)",
-            "category": ["Clear Gem Events", "Colored Gems"]
+            "category": ["Clear Gem Events", "Enable Colored Gems"]
         },
         {
             "name": "Bone Yard Sapphire Relic Event",
@@ -174,7 +174,7 @@
         {
             "name": "Yellow Gem Event",
             "copy_location": "Hang'em High: Yellow Gem",
-            "category": ["Warp Room 2", "Warp Room 6", "Hang'em High", "Colored Gems", "Colored Gem Events"]
+            "category": ["Warp Room 2", "Warp Room 6", "Hang'em High", "Enable Colored Gems", "Colored Gem Events"]
         },
         {
             "name": "Hang'em High Sapphire Relic Event",
@@ -224,12 +224,12 @@
         {
             "name": "Tomb Time Clear Gem Event 1",
             "copy_location": "Tomb Time: Clear Gem (Box)",
-            "category": ["Clear Gem Events", "Colored Gems"]
+            "category": ["Clear Gem Events", "Enable Colored Gems"]
         },
         {
             "name": "Tomb Time Clear Gem Event 2",
             "copy_location": "Tomb Time: Clear Gem (Box)",
-            "category": ["Clear Gem Events", "Colored Gems"]
+            "category": ["Clear Gem Events", "Enable Colored Gems"]
         },
         {
             "name": "Tomb Time Sapphire Relic Event",
@@ -284,12 +284,12 @@
         {
             "name": "Dino Might! Clear Gem Event 1",
             "copy_location": "Dino Might!: Clear Gem (Box)",
-            "category": ["Clear Gem Events", "Colored Gems", "Warp Room 6"]
+            "category": ["Clear Gem Events", "Enable Colored Gems", "Warp Room 6"]
         },
         {
             "name": "Dino Might! Clear Gem Event 2",
             "copy_location": "Dino Might!: Clear Gem (Box)",
-            "category": ["Clear Gem Events", "Colored Gems", "Warp Room 6"]
+            "category": ["Clear Gem Events", "Enable Colored Gems", "Warp Room 6"]
         },
         {
             "name": "Dino Might! Sapphire Relic Event",
@@ -478,7 +478,7 @@
                 {
             "name": "Sphynxinator Clear Gem Event 2",
             "copy_location": "Sphynxinator: Clear Gem (Blue Gem Path)",
-            "category": ["Clear Gem Events", "Colored Gems"]
+            "category": ["Clear Gem Events", "Enable Colored Gems"]
         },
         {
             "name": "Sphynxinator Sapphire Relic Event",
@@ -618,12 +618,12 @@
         {
             "name": "Gone Tomorrow Clear Gem Event 1",
             "copy_location": "Gone Tomorrow: Clear Gem (Box)",
-            "category": ["Clear Gem Events", "Colored Gems"]
+            "category": ["Clear Gem Events", "Enable Colored Gems"]
         },
         {
             "name": "Gone Tomorrow Clear Gem Event 2",
             "copy_location": "Gone Tomorrow: Clear Gem (Green Gem Path)",
-            "category": ["Clear Gem Events", "Colored Gems"]
+            "category": ["Clear Gem Events", "Enable Colored Gems"]
         },
         {
             "name": "Gone Tomorrow Sapphire Relic Event",
@@ -733,7 +733,7 @@
         {
             "name": "Bug Lite Clear Gem Event 2",
             "copy_location": "Bug Lite: Clear Gem (Colored Gem Path)",
-            "category": ["Clear Gem Events", "Colored Gems", "Warp Room 6"]
+            "category": ["Clear Gem Events", "Enable Colored Gems", "Warp Room 6"]
         },
         {
             "name": "Bug Lite Sapphire Relic Event",
