@@ -19,7 +19,7 @@
             "region": "Goals",
             "name": "Colored Gem Goal",
             "victory": true,
-            "requires": "{OptionCount(@Colored Gems, colored_gem_goal_count)}",
+            "requires": "{OptionCount(@Colored Gem Items, colored_gem_goal_count)}",
             "category": ["Goal Checks"]
         },
         {
@@ -54,7 +54,7 @@
             "region": "Goals",
             "name": "Pick and Mix",
             "victory": true,
-            "requires": "{OptionCount(Crystal, crystal_goal_count)} and {OptionCount(@Colored Gems, colored_gem_goal_count)} and {OptionCount(@Sapphire Relic Events, sapphire_relic_goal_count)} and {OptionCount(@Gold Relic Events, gold_relic_goal_count)} and {OptionCount(@Platinum Relic Events, platinum_relic_goal_count)} and {OptionCount(@Boss Events, boss_goal_count)}",
+            "requires": "{OptionCount(Crystal, crystal_goal_count)} and {OptionCount(@Clear Gem Events, clear_gem_goal_count)} and {OptionCount(@Colored Gem Items, colored_gem_goal_count)} and {OptionCount(@Sapphire Relic Events, sapphire_relic_goal_count)} and {OptionCount(@Gold Relic Events, gold_relic_goal_count)} and {OptionCount(@Platinum Relic Events, platinum_relic_goal_count)} and {OptionCount(@Boss Events, boss_goal_count)}",
             "category": ["Goal Checks"]
         },
         {
