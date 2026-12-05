@@ -19,6 +19,9 @@
     "Warp Room 5 Checks": {
         "hidden": true
     },
+    "Warp Room 6 Checks": {
+        "hidden": true
+    },
     "Toad Village Checks": {
         "_comment": "This and the next 29 categories are per-level location groups."
     },
