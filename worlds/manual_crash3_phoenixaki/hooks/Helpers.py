@@ -31,6 +31,10 @@ def before_is_category_enabled(multiworld: MultiWorld, player: int, category_nam
     elif category_name == "Boss Events":
         return get_option_value(multiworld, player, "goal") == 6 or (get_option_value(multiworld, player, "goal") == 7 and get_option_value(multiworld, player, "boss_goal_count") > 0)
     
+    # 3) Running Shoes should be disabled if no appropriate relic checks enabled.
+    if category_name == "Enable Running Shoes":
+        return get_option_value(multiworld, player, "gold_relic_checks") == 1 or get_option_value(multiworld, player, "platinum_goal_checks") == 1
+    
     return None
 
 # Use this if you want to override the default behavior of is_option_enabled

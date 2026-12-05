@@ -5,7 +5,7 @@
     },
     "Warp Room 1 Checks": {
         "hidden": true,
-        "_comment": "Location group for warp room checks (as well as the next 4)."
+        "_comment": "This and the next 4 categories are per-warp location groups."
     },
     "Warp Room 2 Checks": {
         "hidden": true
@@ -20,7 +20,7 @@
         "hidden": true
     },
     "Toad Village Checks": {
-        "_comment": "Location group for Toad Village checks (as well as the next 26 for other level groups)."
+        "_comment": "This and the next 29 categories are per-level location groups."
     },
     "Under Pressure Checks": {
     },
@@ -82,7 +82,8 @@
     },
     
     "Crystal Checks": {
-        "hidden": true
+        "hidden": true,
+        "_comment": "This and the next 6 categories are per-type location groups."
     },
     "Clear Gem Checks": {
         "hidden": true
@@ -105,7 +106,8 @@
     
     "Enable Clear Gems": {
         "hidden": true,
-        "yaml_option": ["clear_gem_checks"]
+        "yaml_option": ["clear_gem_checks"],
+        "_comment": "This and the next 4 options conditionally enable/disable various things based on YAML options."
     },
     "Enable Colored Gems": {
         "hidden": true,
@@ -125,7 +127,8 @@
     },
     
     "Crystal Events": {
-        "hidden": true
+        "hidden": true,
+        "_comment": "This and the next 6 categories groups together types of checks for logic evaluation."
     },
     "Clear Gem Events": {
         "hidden": true,
@@ -152,9 +155,15 @@
     },
     
     "Collectibles": {
+        "_comment": "This and the next 4 categories are item groups." 
     },
     "Colored Gem Items": {
     },
+    "Warp Room Unlock Items": {
+    },
+    "Level Unlock Items": {
+    },
+    
     "Enable Running Shoes": {
         "hidden": true,
         "_comment": "Enabling logic is done via hook since it involves Choice options instead of Toggle options."
@@ -163,12 +172,8 @@
         "hidden": true,
         "yaml_option": ["warp_room_unlock_items"]
     },
-    "Warp Room Unlock Items": {
-    },
     "Enable Level Unlock Items": {
         "hidden": true,
         "yaml_option": ["level_unlock_items"]
-    },
-    "Level Unlock Items": {
     }
 }
