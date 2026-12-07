@@ -922,9 +922,11 @@ class SpyroAHTWorld(World):
             for realm in consts.REALM_LEVEL_LISTS.keys():
                 aht_items.append(self.create_item(f"{realm} - Shop Unlock"))
         
-        # other unlocks
+        # cannon unlock is made either way. Either for finding later, or for immediately having so its ability flag is set
         if self.options.cannon_lock.value == 1:
             aht_items.append(self.create_item("Cannon Unlock"))
+        else:
+            self.push_precollected(self.create_item("Cannon Unlock", "start inventory"))
         
         # Filler and Traps
         self.log("Setting up filler and trap items.", consts.LoggingLevel.LOW)
