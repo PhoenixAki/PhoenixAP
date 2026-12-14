@@ -252,6 +252,15 @@ class SpyroAHTContext(SuperContext):
         self._checked_gadgets = set()
 
         self._scouted_locations: set[int] = set()
+        self._disabled_minigame_locations: set[int] = set()
+    
+    def populate_disabled_minigame_set(self):
+        pairs = {"Sgt. Byrd": consts.BYRD_IDS, "Blink": consts.BLINK_IDS, "Cannon": consts.CANNON_IDS, "Sparx": consts.SPARX_IDS}
+        for minigame_type, id_list in pairs.items():
+            if self.slot_data["minigame_checks"][minigame_type] == 1:
+                self._disabled_minigame_locations.update(id_list[1::2])  # add only odd indices (the light gem locations) because only partially disabled
+            elif self.slot_data["minigame_checks"][minigame_type] == 0:
+                self._disabled_minigame_locations.update(id_list)  # add full id list because fully disabled
     
     def make_gui(self) -> type[GameManager]:
         ui = super().make_gui()
@@ -270,7 +279,7 @@ class SpyroAHTContext(SuperContext):
         match cmd:
             case 'Connected':
                 self.slot_data = args['slot_data']
-                # TODO: try messing with this to see if able to prevent connection if version mismatch?
+                self.populate_disabled_minigame_set()
                 if self.slot_data['death_link'] != 0:
                     self.tags.add("DeathLink")
                     Utils.async_start(self.send_msgs([{"cmd": "ConnectUpdate", "tags": self.tags}]))
@@ -610,8 +619,9 @@ class SpyroAHTContext(SuperContext):
         if self.slot_data['auto_hinting']["Shop Items"] == 1 and not self.shop_hinted:
             locations.update(consts.SHOP_ITEM_IDS[:self.slot_data['shop_item_count']])
             self.shop_hinted = True
-                
+        
         locations -= self._scouted_locations
+        locations -= self._disabled_minigame_locations
         if locations:
             self._scouted_locations.update(locations)
             await self.send_msgs([{"cmd":"LocationScouts","locations":locations,"create_as_hint":2}])
