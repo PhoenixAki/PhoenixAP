@@ -66,6 +66,22 @@
             "type": "Toggle",
             "default": false
         },
+        "randomize_base_abilities": {
+            "description": [
+                "Adds unlock items for Crash's 3 base movement abilities: jump, slide, and spin.",
+                "Move which combine them together (such as slide jumping) requires each individual part to be unlocked."
+            ],
+            "type": "Toggle",
+            "default": false
+        },
+        "randomize_boss_abilities": {
+            "description": [
+                "Adds unlock items for Crash's first 4 boss movement abilities: super body slam, double jump, tornado spin, and fruit bazooka.",
+                "Running Shoes is handled separately (see gold_relic_checks and platinum_relic_checks)."
+            ],
+            "type": "Toggle",
+            "default": false
+        },
         "sapphire_relics": {
             "description": [
                 "Adds 29 or 30 Sapphire Relic checks and items, depending on colored_gems (due to Eggipus Rex needing the Yellow Gem to access).",
