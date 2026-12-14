@@ -1,5 +1,11 @@
 Changelog is abbreviated at times to save space. GitHub release pages always have unabbreviated changelogs.
 
+2.3.2
+- Fixed Light Gem minigame being hinted when they are disabled and using auto_hinting, resulting in the client error'ing and getting disconnected.
+
+2.3.1
+- Fixed cannons staying locked in-game even when cannon_lock is disabled in YAML.
+
 2.3.0
 - Added support for 31 "tricks" which give alternate ways of accessing out-of-logic things.
   - Along with this, "glitched logic" is now supported on the tracker page. Things that are possible to do, but only through a trick you don't have enabled, will display as "glitched".
